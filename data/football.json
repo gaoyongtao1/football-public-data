@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28 18:23",
+  "updatedAt": "2026-11-29 03:41",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-11-28",
   "plans": [
@@ -1846,9 +1846,12 @@
           "away": "巴列卡诺",
           "pick": "主胜",
           "odds": 1.37,
-          "score": null,
+          "score": [
+            0,
+            1
+          ],
           "kickoff": "2026-11-28 21:00",
-          "source": "",
+          "source": "https://www.laliga.com/en-EG/match/temporada-2026-2027-laliga-ea-sports-real-betis-rayo-vallecano-14",
           "handicap": null,
           "finishedAt": null
         },
@@ -1858,9 +1861,12 @@
           "away": "法兰克福",
           "pick": "主胜",
           "odds": 1.6,
-          "score": null,
+          "score": [
+            2,
+            2
+          ],
           "kickoff": "2026-11-29 01:30",
-          "source": "",
+          "source": "https://www.welt.de/regionales/baden-wuerttemberg/article6b0b2af2741a4ef94784bc33/zwei-fuehrungen-reichen-nicht-2-2-zwischen-vfb-und-eintracht.html",
           "handicap": null,
           "finishedAt": null
         }
