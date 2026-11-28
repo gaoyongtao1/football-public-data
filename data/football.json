@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29 03:41",
+  "updatedAt": "2026-11-29 06:14",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-11-28",
   "plans": [
@@ -1812,9 +1812,12 @@
           "away": "热那亚",
           "pick": "主胜",
           "odds": 1.13,
-          "score": null,
+          "score": [
+            4,
+            0
+          ],
           "kickoff": "2026-11-29 03:45",
-          "source": "",
+          "source": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/inter-genoa/risultato-gol",
           "handicap": null,
           "finishedAt": null
         },
@@ -1824,9 +1827,12 @@
           "away": "里尔",
           "pick": "客胜",
           "odds": 1.67,
-          "score": null,
+          "score": [
+            2,
+            1
+          ],
           "kickoff": "2026-11-29 03:45",
-          "source": "",
+          "source": "https://www.losc.fr/match/2026-2027/ligue-1/le-mans-vs-lille",
           "handicap": null,
           "finishedAt": null
         }
