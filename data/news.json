@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-11-28T08:09:28+08:00",
+  "updatedAt": "2026-11-29T08:00:51+08:00",
   "issues": [
     {
       "id": "2026-11-06",
@@ -6007,6 +6007,224 @@
           "sourceNote": "议程11月26日公布；本期存疑的是首场实际进度，不是议程真实性。",
           "publishedAt": null,
           "id": "2026-11-28-16",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2026-11-29",
+      "date": "2026-11-29",
+      "title": "2026年11月29日｜AI早报",
+      "summary": "今日最值得关注：OpenAI 就 AI 硬件商业秘密和供应商争议反诉 Apple；提交诉状已确认，双方指控尚未裁决。",
+      "note": "时间均为北京时间。报道时间不等同于产品上线、实际发言或签约时刻。未把窗口外的模型或政策发布算作本期新增。",
+      "windowStart": "2026-11-28T00:00:00+08:00",
+      "windowEnd": "2026-11-29T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-11-29-01",
+          "category": "企业诉讼",
+          "title": "OpenAI 就 AI 硬件争议反诉 Apple",
+          "what": "OpenAI 在加州联邦法院提出反诉，指称 Apple 获取其硬件商业秘密、向共同供应商施压；Apple 回应称反诉意在转移对原案的注意。",
+          "why": "可以确认的是反诉已经提交，不是指控成立，也不是 OpenAI 公布了硬件上市时间。",
+          "sources": [
+            {
+              "name": "案件公开索引",
+              "url": "https://casemagic.ai/case/cand/5-26-cv-07078"
+            },
+            {
+              "name": "《金融时报》",
+              "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+            }
+          ],
+          "sourceNote": "11月28日02:20《金融时报》报道；当地11月27日提交。",
+          "publishedAt": "2026-11-28T02:20:05+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-11-29-02",
+          "category": "产业应用",
+          "title": "深圳高交会闭幕，AI 展项对接实际业务",
+          "what": "11月28日，高交会闭幕。新华社从会方获悉，展会专业观众逾48万人次，意向成交额超过1750亿元；中新社现场采访了文旅大模型和燃气安全预警等应用。",
+          "why": "成交意向是全展会口径，不是 AI 成交额；垂直应用的价值还要看实际接入和运营效果。",
+          "sources": [
+            {
+              "name": "新华社",
+              "url": "https://www.xinhuanet.com.cn/20261128/8dcbc6f1adbf4c43897cdf59b1e462b2/c.html"
+            },
+            {
+              "name": "中新社现场报道",
+              "url": "https://www.chinanews.com/cj/2026/11-28/10739365.shtml"
+            }
+          ],
+          "sourceNote": "11月28日闭幕；中新社19:58发稿。",
+          "publishedAt": "2026-11-28T19:58:15+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-11-29-03",
+          "category": "开发工具",
+          "title": "LiteLLM 长期支持版修正流式调用计费",
+          "what": "LiteLLM v1.108.20 修复 OpenAI 与 Azure Responses 流取消后未计费或按估算计费的问题，并修正发往 Anthropic 的部分异常工具消息处理。",
+          "why": "对于通过统一网关调用多家模型的团队，用户提前终止流式调用后，应按供应商回传用量核账，而非把用量当作零。",
+          "sources": [
+            {
+              "name": "LiteLLM 发行说明",
+              "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.20"
+            }
+          ],
+          "sourceNote": "11月28日05:37发布，属 LTS 补丁。",
+          "publishedAt": "2026-11-28T05:37:18+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-11-29-04",
+          "category": "智能体框架",
+          "title": "Pydantic AI 为会话存储增加三种后端",
+          "what": "Pydantic AI v2.77.0 为会话存储增加 SQLite、Postgres 和 MongoDB 后端，并更名 Pax 会话存储的部分接口；旧名称暂时保留，调用会出现弃用警告。",
+          "why": "智能体会话可以从本地原型迁到团队已有的数据库；升级前宜检查会话恢复和旧接口依赖。",
+          "sources": [
+            {
+              "name": "Pydantic AI 发行说明",
+              "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0"
+            }
+          ],
+          "sourceNote": "11月28日07:32发布。",
+          "publishedAt": "2026-11-28T07:32:31+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-11-29-05",
+          "category": "开源生态",
+          "title": "MCP Registry 更新包归属检查",
+          "what": "MCP Registry v1.8.19 给发布和编辑时执行的不同软件包归属检查加了上限，并将上一版本的一项更新推进至生产环境。",
+          "why": "这是目录服务的维护更新，影响工具发布流程，不是 MCP 协议或消费端功能换代。",
+          "sources": [
+            {
+              "name": "MCP Registry 发行说明",
+              "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.19"
+            }
+          ],
+          "sourceNote": "11月28日01:20发布。",
+          "publishedAt": "2026-11-28T01:20+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-11-29-06",
+          "category": "端侧应用",
+          "title": "Pinky 更新手机智能体控制工具",
+          "what": "Pinky 2026.1128.4 为 Claude Desktop 提供扩展包，项目仍处预早期，面向通过 MCP 操作 iPhone 或 Android 真机的场景，支持查看镜像与人工审批。",
+          "why": "移动端测试不再只依赖桌面网页，但手机中的账号、消息与付款权限仍宜交给人工控制。",
+          "sources": [
+            {
+              "name": "Pinky 发布记录",
+              "url": "https://github.com/DIYgod/pinky/releases/tag/v2026.1128.4"
+            },
+            {
+              "name": "项目说明",
+              "url": "https://github.com/DIYgod/pinky"
+            }
+          ],
+          "sourceNote": "11月29日00:13发布；版本标签日期不是北京时间。",
+          "publishedAt": "2026-11-29T00:13+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-11-29-07",
+          "category": "AI人物发言",
+          "title": "Musk 称 Google 有意增租 SpaceX 算力",
+          "what": "SpaceX 首席执行官 Elon Musk 在 X 表示，Google 对租用更多 SpaceX 算力表达了兴趣；路透社称，Google 与 SpaceX 未立即回应其置评请求。",
+          "why": "两家公司已有云服务合同；本次只是 Musk 描述的意向，没有披露新增规模、签约或上线时间。",
+          "sources": [
+            {
+              "name": "Elon Musk 原帖",
+              "url": "https://x.com/elonmusk/status/2126569877221621795"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/"
+            }
+          ],
+          "sourceNote": "11月28日14:52发帖；路透社17:18发稿。",
+          "publishedAt": "2026-11-28T14:52:23+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-11-29-08",
+          "category": "AI人物发言",
+          "title": "Sakana AI 首席执行官谈自研模型 Sawara",
+          "what": "Sakana AI 联合创始人兼首席执行官 David Ha 在专访中称，Sawara 除了安全需求，也瞄准日本制造业与本地部署，团队计划在2027年初推出较小版本。",
+          "why": "这给出了训练和部署方向；版本时间表仍是团队目标，尚无上线结果或独立性能验证。",
+          "sources": [
+            {
+              "name": "TechCrunch 对 David Ha 的专访",
+              "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+            }
+          ],
+          "sourceNote": "11月28日22:00刊出；采访实际录制时间未披露。",
+          "publishedAt": "2026-11-28T22:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-11-29-09",
+          "category": "社交热点追踪",
+          "title": "冯骥文章引发对 AI 创作与收入分配的讨论",
+          "what": "延续话题：游戏科学创始人冯骥11月27日在微博介绍其公众号文章，讨论 AI 降低创作门槛后的收入分配；11月28日仍可见微博账号围绕创作与分配新增讨论。",
+          "why": "这是创作者对产业变化的判断，不是就业或收入预测已兑现；未据个别帖子推断全网热度。",
+          "sources": [
+            {
+              "name": "冯骥认证微博及相关讨论",
+              "url": "https://www.sina.cn/news/detail/5369946143461178.html"
+            },
+            {
+              "name": "11月28日微博讨论样本",
+              "url": "https://www.sina.cn/news/detail/5370197717287463.html"
+            }
+          ],
+          "sourceNote": "11月29日约08:00观察；原文在窗口外，跟踪窗内讨论，不计累计互动为新增。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-11-29-10",
+          "category": "公司治理",
+          "title": "未证实：《华盛顿邮报》追踪黄仁勋复职幕后",
+          "what": "《华盛顿邮报》援引知情人士称，部分科技界人士曾联系美国副总统 JD Vance，试图推动黄仁勋复职；报道说副总统办公室未回应其置评请求。",
+          "why": "NVIDIA 向 SEC 提交的文件只确认董事会11月22日决定恢复任职。有关斡旋及其影响仍是媒体报道，不能视为已证实原因。",
+          "sources": [
+            {
+              "name": "《华盛顿邮报》",
+              "url": "https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/"
+            },
+            {
+              "name": "NVIDIA 的 SEC 披露",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+            }
+          ],
+          "sourceNote": "11月28日18:00报道；11月23日公开披露为背景。存疑项为幕后经过。",
+          "publishedAt": "2026-11-28T18:00:00+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-11-29-11",
+          "category": "开源模型",
+          "title": "GigaChat 3.5 Omni 权重可见，首发时刻待核",
+          "what": "Sber 团队模型卡列出 GigaChat 3.5 Omni 的 MIT 权重、4320亿总参数和280亿激活参数，支持图像、音频和带声视频输入，输出文本。",
+          "why": "这是与上期 GigaChat 4 不同的多模态版本。模型卡可核，但本次未查实权重首次公开时间是否落在本期窗口内。",
+          "sources": [
+            {
+              "name": "Sber 模型卡",
+              "url": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B"
+            }
+          ],
+          "sourceNote": "首发时刻未核实，不计入已确认新发布。",
+          "publishedAt": null,
           "timeStatus": "uncertain"
         }
       ],
