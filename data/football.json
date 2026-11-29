@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29 18:25",
+  "updatedAt": "2026-11-30 00:36",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-11-29",
   "plans": [
@@ -1892,9 +1892,12 @@
           "away": "那不勒斯",
           "pick": "客胜",
           "odds": 1.48,
-          "score": null,
+          "score": [
+            0,
+            0
+          ],
           "kickoff": "2026-11-29 22:00",
-          "source": "",
+          "source": "https://www.eurosport.it/calcio/serie-a/2026-2027/sassuolo-napoli_mtc21874289/live-commentary.shtml",
           "handicap": null,
           "finishedAt": null
         },
@@ -1904,9 +1907,12 @@
           "away": "伯恩茅斯",
           "pick": "让负",
           "odds": 1.28,
-          "score": null,
+          "score": [
+            1,
+            2
+          ],
           "kickoff": "2026-11-29 22:05",
-          "source": "",
+          "source": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
           "handicap": -1,
           "finishedAt": null
         }
