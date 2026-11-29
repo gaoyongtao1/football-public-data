@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29 06:14",
+  "updatedAt": "2026-11-29 18:25",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-11-28",
+  "coverageEnd": "2026-11-29",
   "plans": [
     {
       "id": "20261102-0",
@@ -1873,6 +1873,74 @@
           ],
           "kickoff": "2026-11-29 01:30",
           "source": "https://www.welt.de/regionales/baden-wuerttemberg/article6b0b2af2741a4ef94784bc33/zwei-fuehrungen-reichen-nicht-2-2-zwischen-vfb-und-eintracht.html",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261129-0",
+      "date": "2026-11-29",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-11-29 18:23读取500彩票网国内固定奖金记录；懂球帝交叉核对编号和开赛。体彩官方更新时间、终端即时可售未核实，竞彩雷达页面状态未必及时。周日009记录为11月29日17:45，周日011记录为11月29日17:59。",
+      "note": "组合参考1.8944。萨索洛联赛六连败，但那不勒斯本季联赛客场2胜1平3负。伯恩茅斯上轮联赛取胜，但周中赴客场踢欧联；富勒姆赛前五轮不败。两场预计北京时间11月30日00:00、00:05结束；补时、延迟或延期可能影响结束时间，最终首发未核实。",
+      "legs": [
+        {
+          "number": "周日009",
+          "home": "萨索洛",
+          "away": "那不勒斯",
+          "pick": "客胜",
+          "odds": 1.48,
+          "score": null,
+          "kickoff": "2026-11-29 22:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周日011",
+          "home": "富勒姆",
+          "away": "伯恩茅斯",
+          "pick": "让负",
+          "odds": 1.28,
+          "score": null,
+          "kickoff": "2026-11-29 22:05",
+          "source": "",
+          "handicap": -1,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261129-1",
+      "date": "2026-11-29",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-11-29 18:23读取500彩票网国内固定奖金记录；懂球帝交叉核对编号和开赛。体彩官方更新时间、终端即时可售未核实，竞彩雷达页面状态未必及时。周日018记录为11月29日16:49，周日023记录为11月29日16:15。",
+      "note": "组合参考2.1895，与主推不共用比赛。霍芬海姆周中欧联逆转，但对手本季有7个定位球进球；科林蒂安近四场不败，格雷米奥同积41分且上轮取胜。两场预计北京时间11月30日02:30、07:30结束；补时、延迟或延期可能影响结束时间，最终首发未核实。",
+      "legs": [
+        {
+          "number": "周日018",
+          "home": "霍芬海姆",
+          "away": "奥格斯堡",
+          "pick": "主胜",
+          "odds": 1.51,
+          "score": null,
+          "kickoff": "2026-11-30 00:30",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周日023",
+          "home": "科林蒂安",
+          "away": "格雷米奥",
+          "pick": "主胜",
+          "odds": 1.45,
+          "score": null,
+          "kickoff": "2026-11-30 05:30",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
