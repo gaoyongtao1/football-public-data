@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-11-29T08:00:51+08:00",
+  "updatedAt": "2026-11-30T08:08:07+08:00",
   "issues": [
     {
       "id": "2026-11-06",
@@ -6224,6 +6224,136 @@
             }
           ],
           "sourceNote": "首发时刻未核实，不计入已确认新发布。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "title": "2026年11月30日｜AI早报",
+      "summary": "今日最值得关注：银河航天两颗智能 SAR 卫星入轨，星载算力用于在轨处理；中国电信公开课补充了国产集群训练细节。",
+      "windowStart": "2026-11-29T00:00:00+08:00",
+      "windowEnd": "2026-11-30T08:00:00+08:00",
+      "note": "时间口径：北京时间；钟点未见可靠来源时不补写。NVIDIA 官方新闻室与可读监管信息未核实窗口内新的董事会或 CEO 变动，11月23日公开的复任不算本期新消息。可追溯但尚无正式公告的展出计划单列。未见足够的可比社交指标，不据个别转发断言全网热度。配图均为AI生成示意图，非新闻现场。",
+      "items": [
+        {
+          "id": "2026-11-30-01",
+          "category": "星载算力",
+          "title": "银河航天两颗智能 SAR 卫星入轨",
+          "what": "11月29日11:53，长征六号丙遥三发射并将4颗卫星送入预定轨道；其中两颗由银河航天研制，公司称单星星载算力超过200 TOPS。",
+          "why": "算力可用于在轨筛选与压缩雷达图像，减少待下传的数据量；200 TOPS 是公司给出的单星指标，并非对地解译任务的实测速度。",
+          "sources": [
+            {
+              "name": "新华社发射消息",
+              "url": "https://app.xinhuanet.com/news/article.html?articleId=20261129efa8d9a2f59249778c752d2d56373b84"
+            },
+            {
+              "name": "澎湃新闻引述银河航天",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34587566"
+            }
+          ],
+          "sourceNote": "11月29日11:53发射；澎湃新闻13:37报道。",
+          "publishedAt": "2026-11-29T13:37:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-11-30-02",
+          "category": "星载算力",
+          "title": "延续话题｜北京公开在轨服务器试验结果",
+          "what": "北京市政府网站11月29日介绍，位于约700公里轨道的辰光一号01星已稳定运行超4个月，完成66项在轨测试；依托该星的技术试验平台在11月27日已开始对外提供科研服务。",
+          "why": "本期是对在轨验证与科研服务的公开梳理，不是新发射，也不意味着规模化太空数据中心已经建成。",
+          "sources": [
+            {
+              "name": "北京市政府网站",
+              "url": "https://www.beijing.gov.cn/fuwu/lqfw/gggs/202611/t20261129_4959979.html"
+            },
+            {
+              "name": "北京日报对科研团队的采访",
+              "url": "https://news.bjd.com.cn/2026/11/27/12046416.shtml"
+            }
+          ],
+          "sourceNote": "政府网站11月29日刊载；11月27日平台上线仅为背景。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-11-30-03",
+          "category": "训练工程",
+          "title": "延续话题｜星辰直播公开国产集群训练细节",
+          "what": "量子位根据联合直播和技术报告整理了中国电信 Xing4.1-Preview 的训练过程：模型总参数2850亿，团队披露使用8192张昇腾910C训练。",
+          "why": "本期新增的是直播现场与训练工程解读，不是权重首次开放；公开报告和模型卡也不代表外部团队已经复现实验。",
+          "sources": [
+            {
+              "name": "量子位联合直播报道",
+              "url": "https://www.qbitai.com/2026/11/513535.html"
+            },
+            {
+              "name": "星辰团队模型卡",
+              "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview"
+            }
+          ],
+          "sourceNote": "量子位11月29日报道；未核到全部场次的可用回放。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-11-30-04",
+          "category": "开源推理",
+          "title": "Inkling 2 Mini 的 Vulkan 移植披露新测试",
+          "what": "一位 llama.cpp 社区贡献者11月29日补报 Radeon 780M 测试：移植实验较主分支的提示处理性能提高约26%，生成阶段与其对照分支仍有差距。",
+          "why": "这是单硬件、自测、未合入的结果，值得复测但不适合作为所有 AMD 设备的升级预期。",
+          "sources": [
+            {
+              "name": "llama.cpp 原始讨论",
+              "url": "https://github.com/ggml-org/llama.cpp/discussions/33183"
+            }
+          ],
+          "sourceNote": "原讨论11月27日；本期增量为11月29日的补测，页面仅列日期。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-11-30-05",
+          "category": "AI人物发言",
+          "title": "Musk 建议把高难任务交给 Grok Bot 测试",
+          "what": "xAI 创始人 Elon Musk 在 X 上建议用户把自己最难的任务交给 Grok Bot，而不是只用简单提示试用。",
+          "why": "这是面向用户的试用建议，不是经独立验证的能力承诺；在真实业务中仍应限制权限并核对输出。",
+          "sources": [
+            {
+              "name": "Musk 本人 X 原帖",
+              "url": "https://x.com/elonmusk/status/2126964230603612423"
+            },
+            {
+              "name": "Seems News 原帖追踪",
+              "url": "https://seemsnews.com/stories/musk-returns-to-usaid-in-26-posts-tells-users-to-give-grok-bot-their-hardest-jobs-and-proposes-a-karenbench-for-ai.html"
+            }
+          ],
+          "sourceNote": "原帖北京时间11月29日16:59，按原帖编号校时；原页未能直接读取，措辞由带原帖链接的报道交叉核对。",
+          "publishedAt": "2026-11-29T16:59:24+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-11-30-06",
+          "category": "热门消息｜未证实",
+          "title": "未证实：三星拟在 CES 展出首款自研人形机器人",
+          "what": "路透社和韩联社11月29日报道三星电子筹备在 CES 2027 展示人形机器人，相关报道将其定位为制造场景的设备。",
+          "why": "发布计划、展品能力、部署时间及量产安排不能混同；截至窗口未见可核对的三星正式展品公告。",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/"
+            },
+            {
+              "name": "韩联社",
+              "url": "https://en.yna.co.kr/view/AEN20261129001300320"
+            }
+          ],
+          "sourceNote": "11月29日报道；厂商正式发布及落地范围待核。",
           "publishedAt": null,
           "timeStatus": "uncertain"
         }
