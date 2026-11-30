@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30 00:36",
+  "updatedAt": "2026-11-30 08:36",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-11-29",
   "plans": [
@@ -1932,9 +1932,12 @@
           "away": "奥格斯堡",
           "pick": "主胜",
           "odds": 1.51,
-          "score": null,
+          "score": [
+            0,
+            4
+          ],
           "kickoff": "2026-11-30 00:30",
-          "source": "",
+          "source": "https://datencenter.dfb.de/en/data-center/bundesliga/2026-2027/11-matchday/2419442",
           "handicap": null,
           "finishedAt": null
         },
@@ -1944,9 +1947,12 @@
           "away": "格雷米奥",
           "pick": "主胜",
           "odds": 1.45,
-          "score": null,
+          "score": [
+            3,
+            1
+          ],
           "kickoff": "2026-11-30 05:30",
-          "source": "",
+          "source": "https://www.neoquimicaarena.com.br/noticias/timao-vence-o-gremio-em-casa-e-soma-tres-pontos-importantes-no-brasileirao-arena",
           "handicap": null,
           "finishedAt": null
         }
