@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01 18:23",
+  "updatedAt": "2026-12-02 04:18",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-01",
   "plans": [
@@ -2052,9 +2052,12 @@
           "away": "叻武里",
           "pick": "主胜",
           "odds": 1.28,
-          "score": null,
+          "score": [
+            0,
+            1
+          ],
           "kickoff": "2026-12-01 20:15",
-          "source": "",
+          "source": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md6-beijing-fc-chn-0-1-ratchaburi-fc-tha",
           "handicap": null,
           "finishedAt": null
         },
@@ -2064,9 +2067,12 @@
           "away": "科隆",
           "pick": "客胜",
           "odds": 1.5,
-          "score": null,
+          "score": [
+            5,
+            2
+          ],
           "kickoff": "2026-12-02 01:00",
-          "source": "",
+          "source": "https://www.welt.de/article6b0f195a39eb86163fa32632",
           "handicap": null,
           "finishedAt": null
         }
