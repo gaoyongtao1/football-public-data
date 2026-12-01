@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01 06:25",
+  "updatedAt": "2026-12-01 18:23",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-11-30",
+  "coverageEnd": "2026-12-01",
   "plans": [
     {
       "id": "20261102-0",
@@ -2033,6 +2033,74 @@
           ],
           "kickoff": "2026-12-01 02:00",
           "source": "https://www.fotball.no/fotballdata/kamp/?fiksId=8986348",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261201-0",
+      "date": "2026-12-01",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-01 18:23所读竞彩猫页面快照，足彩网同期国内奖金交叉核对。单条奖金记录时间、体彩官方更新时间与终端实时可售未核实。",
+      "note": "参考乘积1.9200。国安回到工体，亚冠积7分；此前两轮客场丢10球，叻武里刚逼平柔佛。科隆是德甲第10，基尔在德乙下游但上轮已淘汰霍芬海姆。预计北京时间2026-12-01 22:15、2026-12-02 03:00结束；补时、延迟和延期会影响时间，杯赛只计常规时间。",
+      "legs": [
+        {
+          "number": "周二003",
+          "home": "北京国安",
+          "away": "叻武里",
+          "pick": "主胜",
+          "odds": 1.28,
+          "score": null,
+          "kickoff": "2026-12-01 20:15",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周二004",
+          "home": "基尔",
+          "away": "科隆",
+          "pick": "客胜",
+          "odds": 1.5,
+          "score": null,
+          "kickoff": "2026-12-02 01:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261201-1",
+      "date": "2026-12-01",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-01 18:23所读竞彩猫页面快照，足彩网同期国内奖金交叉核对。单条奖金记录时间、体彩官方更新时间与终端实时可售未核实。",
+      "note": "参考乘积1.9266。SBV精英联赛连赢费耶诺德、特尔斯达，本季曾在同一客场3:0胜威廉二世；近期联赛两胜均在主场。国米刚在同场地4:0胜热那亚，短期再战有轮换和调整风险。预计北京时间2026-12-02 05:00、06:00结束；补时、延迟和延期会影响时间，杯赛只计常规时间。",
+      "legs": [
+        {
+          "number": "周二005",
+          "home": "威廉二世",
+          "away": "SBV精英",
+          "pick": "客胜",
+          "odds": 1.69,
+          "score": null,
+          "kickoff": "2026-12-02 03:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周二007",
+          "home": "国际米兰",
+          "away": "热那亚",
+          "pick": "主胜",
+          "odds": 1.14,
+          "score": null,
+          "kickoff": "2026-12-02 04:00",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
