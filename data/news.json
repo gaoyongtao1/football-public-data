@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-11-30T08:08:07+08:00",
+  "updatedAt": "2026-12-01T08:13:10+08:00",
   "issues": [
     {
       "id": "2026-11-06",
@@ -6355,6 +6355,260 @@
           ],
           "sourceNote": "11月29日报道；厂商正式发布及落地范围待核。",
           "publishedAt": null,
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "title": "2026年12月1日｜AI早报",
+      "summary": "今日最值得关注：国内细化部分腿式机器人出口许可，NVIDIA 扩大芯片出口合规安排，Anthropic 披露前沿模型训练延期与14天试验。",
+      "note": "时间均按北京时间标示；官方只列日期时不补写时刻。已核对 NVIDIA 新闻室、投资者关系与既有监管披露，本期确认的是合规机制调整，未见新的 CEO 更换或调查结论。社交讨论用于发现线索，不据样本推断全网热度。配图均为 AI 生成示意图，非新闻现场。",
+      "windowStart": "2026-11-30T00:00:00+08:00",
+      "windowEnd": "2026-12-01T08:10:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-01-01",
+          "category": "出口政策",
+          "title": "商务部、海关总署发布部分腿式机器人出口管制公告",
+          "what": "第63号公告对符合条件的部分腿式机器人、关节及所列专用软件和技术实施出口许可管理，12月29日起实施。",
+          "why": "企业需逐项比对物项和技术范围；这不是对所有双足机器人整机一律禁运。",
+          "sources": [
+            {
+              "name": "商务部与海关总署公告",
+              "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html"
+            },
+            {
+              "name": "商务部答记者问",
+              "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html"
+            }
+          ],
+          "sourceNote": "公告北京时间11月30日20:00发布；实施日期为12月29日。",
+          "publishedAt": "2026-11-30T20:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-01-02",
+          "category": "公司治理",
+          "title": "NVIDIA 扩大出口合规机制，合规主管仍在物色",
+          "what": "NVIDIA 宣布合规主管将向 CEO 和董事会报告，并拟要求美国境外的新兴专业云服务商使用 Fleet Intelligence 核验相关设备。",
+          "why": "这是治理和客户合规要求的新增变化；不等于人选已定，也不替代尚在进行的调查。",
+          "sources": [
+            {
+              "name": "NVIDIA 投资者关系公告",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx"
+            },
+            {
+              "name": "路透社校时",
+              "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/"
+            }
+          ],
+          "sourceNote": "公告标注11月30日；路透社同日14:06 UTC报道。",
+          "publishedAt": "2026-11-30T22:06:18+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-01-03",
+          "category": "模型治理",
+          "title": "Anthropic 延后下一代模型预训练，试行14天等待期",
+          "what": "Dario Amodei 称，下一代模型预训练从11月推迟到最早1月；新前沿模型训练完成后，首14天不用于提升后续模型能力。",
+          "why": "延期用于提高安全和对齐标准；等待期是公司试验，不是暂停全部研发，也不是行业法规。",
+          "sources": [
+            {
+              "name": "Dario Amodei 原文",
+              "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+            },
+            {
+              "name": "路透社校时",
+              "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
+            }
+          ],
+          "sourceNote": "原文仅列月份；路透社北京时间11月30日21:57报道。",
+          "publishedAt": "2026-11-30T21:57:40+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-01-04",
+          "category": "办公应用",
+          "title": "AWS 公布 Quick 文档、表格和幻灯片工具",
+          "what": "AWS 展示人与智能体在同一文件内协作的三款产品；文档已见预览说明，表格和幻灯片拟于2027年1月预览。",
+          "why": "带来源的修改建议方便人工复核；预览节奏不同，不能写成三款全部正式可用。",
+          "sources": [
+            {
+              "name": "亚马逊产品公告",
+              "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+            },
+            {
+              "name": "AWS 文档预览说明",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/"
+            }
+          ],
+          "sourceNote": "AWS 文档预览页标注11月29日；三款合并公告标注11月30日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-01-05",
+          "category": "算力基建",
+          "title": "NVIDIA 在以色列披露逾20万张 GPU 的分期计划",
+          "what": "NVIDIA 宣布与 Crusoe、Highrise AI、Nebius、SDS AI 合作，多处设施计划到2030年分批上线。",
+          "why": "20万张是跨伙伴、跨阶段的计划规模，并非本期已经安装或交付。",
+          "sources": [
+            {
+              "name": "NVIDIA 项目公告",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx"
+            }
+          ],
+          "sourceNote": "NVIDIA 公告标注当地11月30日，未列钟点。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-01-06",
+          "category": "国内应用",
+          "title": "腾讯发布语音助手 Chatterfly",
+          "what": "Chatterfly 将语音转写接入写稿、邮件润色和会议纪要等任务，腾讯公布移动端和桌面端入口。",
+          "why": "语音输入向任务执行扩展；不同终端的商店上架与权限仍以各端实际可用状态为准。",
+          "sources": [
+            {
+              "name": "腾讯产品官网",
+              "url": "https://chatterfly.tencent.com/"
+            },
+            {
+              "name": "IT之家发布报道",
+              "url": "https://www.ithome.com/1/034/393.htm"
+            }
+          ],
+          "sourceNote": "IT之家北京时间11月30日12:56报道，官网可访问。",
+          "publishedAt": "2026-11-30T12:56:32+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-01-07",
+          "category": "芯片融资",
+          "title": "NUVACORE 超2亿美元 A 轮处于收尾",
+          "what": "公司称 Coatue 领投，Arm 计划参与，预计交割后估值超22亿美元，资金用于数据中心 CPU 研发。",
+          "why": "AI 基建的投资也在流向通用处理器；这是公司公布的拟融资，不写作已到账。",
+          "sources": [
+            {
+              "name": "NUVACORE 融资公告",
+              "url": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era"
+            }
+          ],
+          "sourceNote": "公司公告标注11月30日，未列钟点。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-01-08",
+          "category": "模型开源",
+          "title": "千问音频团队公开决策型模型 Qwen-Audio-Jev",
+          "what": "团队公开代码与模型入口，输入音频、问题和指定答案空间后，直接返回选项概率或评分。",
+          "why": "可用于质检等结构化判断；采用前应分别核对代码与权重的许可及适用任务。",
+          "sources": [
+            {
+              "name": "QwenAudio 原始项目",
+              "url": "https://github.com/QwenAudio/Qwen-Audio-Jev"
+            },
+            {
+              "name": "DoNews 发布报道",
+              "url": "https://www.donews.com/news/detail/1/6785782.html"
+            }
+          ],
+          "sourceNote": "项目文档已公开；DoNews 北京时间11月30日15:59报道。",
+          "publishedAt": "2026-11-30T15:59:46+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-01-09",
+          "category": "研究评测",
+          "title": "METR 用固定任务对比两种 AI 辅助研发",
+          "what": "在优化同一训练脚本的试验中，Fable 5 人机组约4.4小时达到 Opus 4.6 人机组8小时的表现。",
+          "why": "结果限于一个试点任务，速度比的95%置信区间为0.98至3.7，不能外推到整家实验室。",
+          "sources": [
+            {
+              "name": "METR 研究札记",
+              "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/"
+            }
+          ],
+          "sourceNote": "METR 研究札记标注11月30日，未列钟点。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-01-10",
+          "category": "开源评测",
+          "title": "NVIDIA 公开评测失败分析工具 AutoFA",
+          "what": "NVIDIA 研究团队公布 AutoFA，将失败样本按错误类型分组，可区别模型误读与参考答案问题。",
+          "why": "定位错误比只盯总分更能指导改进；自动分类本身也需要抽样复核。",
+          "sources": [
+            {
+              "name": "NVIDIA 团队发布页",
+              "url": "https://huggingface.co/blog/nvidia/autofa"
+            }
+          ],
+          "sourceNote": "项目发布页标注11月30日，未列钟点。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-01-11",
+          "category": "平台安全",
+          "title": "Google Cloud 修复 Agent Studio 旧版应用安全问题",
+          "what": "Google Cloud 公告称，9月2日前通过 Agent Studio 生成的相关 Web 应用受影响，并建议从平台重新生成及部署。",
+          "why": "团队宜核对旧应用的创建时间和部署状态，按供应商说明更新；公告不代表所有应用受影响。",
+          "sources": [
+            {
+              "name": "Google Cloud 官方更新日志",
+              "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+            }
+          ],
+          "sourceNote": "官方更新日志标注11月30日，未列钟点。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-01-12",
+          "category": "AI人物发言",
+          "title": "OpenAI 联署提议用安全门槛约束前沿能力",
+          "what": "Sam Altman、Greg Brockman 与 OpenAI 联署提出，超过逐级能力门槛前应证明有充分防护，并讨论以可监测性作为首道门槛的关注点。",
+          "why": "这是政策主张和公司立场，不代表各家已经同意，也没有公布通行的统一阈值。",
+          "sources": [
+            {
+              "name": "OpenAI 联署原文",
+              "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+            },
+            {
+              "name": "OpenAI 官方 X 帖",
+              "url": "https://x.com/OpenAI/status/2127474840118702200"
+            }
+          ],
+          "sourceNote": "OpenAI 页面标注11月30日；官方 X 转发编号校时为北京时间12月1日02:48。",
+          "publishedAt": "2026-12-01T02:48:23+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-01-13",
+          "category": "热门消息｜未证实",
+          "title": "未证实：Anthropic 被报道将披露密码学安全研究",
+          "what": "路透社援引知情人士报道 Anthropic 拟公布与后量子加密安全有关的内容；在窗口内未见可核验的正式研究全文。",
+          "why": "媒体报道与社交讨论只说明消息在传播；没有足够证据支持流传的 RSA 已被破解的说法。",
+          "sources": [
+            {
+              "name": "路透社首报",
+              "url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/"
+            },
+            {
+              "name": "路透社后续核查",
+              "url": "https://www.reuters.com/legal/government/ai-encryption-scare-ebbs-new-security-fears-emerge-2026-11-30/"
+            }
+          ],
+          "sourceNote": "路透社北京时间11月30日23:01首报、12月1日06:34跟进；技术结论未证实。",
+          "publishedAt": "2026-11-30T23:01:15+08:00",
           "timeStatus": "uncertain"
         }
       ],
