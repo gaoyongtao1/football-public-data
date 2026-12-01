@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02 04:18",
+  "updatedAt": "2026-12-02 06:46",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-01",
   "plans": [
@@ -2092,9 +2092,12 @@
           "away": "SBV精英",
           "pick": "客胜",
           "odds": 1.69,
-          "score": null,
+          "score": [
+            1,
+            1
+          ],
           "kickoff": "2026-12-02 03:00",
-          "source": "",
+          "source": "https://m.cpbao.com/jc/jcResult%21getJczcResultNew.action?matchDate=20261201&playType=FSPF&t=1",
           "handicap": null,
           "finishedAt": null
         },
@@ -2104,9 +2107,12 @@
           "away": "热那亚",
           "pick": "主胜",
           "odds": 1.14,
-          "score": null,
+          "score": [
+            1,
+            0
+          ],
           "kickoff": "2026-12-02 04:00",
-          "source": "",
+          "source": "https://www.inter.it/it/notizie/inter-genoa-coppa-italia-2026-27",
           "handicap": null,
           "finishedAt": null
         }
