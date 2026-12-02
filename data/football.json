@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02 18:20",
+  "updatedAt": "2026-12-03 05:30",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-02",
   "plans": [
@@ -2132,11 +2132,14 @@
           "away": "莱比锡",
           "pick": "主胜",
           "odds": 1.7,
-          "score": null,
+          "score": [
+            3,
+            3
+          ],
           "kickoff": "2026-12-03 01:00",
-          "source": "",
+          "source": "https://datencenter.dfb.de/en/data-center/dfb-pokal/2026-27/round-of-16/2431932",
           "handicap": null,
-          "finishedAt": null
+          "finishedAt": "2026-12-03 02:53"
         },
         {
           "number": "周三003",
@@ -2144,9 +2147,12 @@
           "away": "桑德兰",
           "pick": "主胜",
           "odds": 1.16,
-          "score": null,
+          "score": [
+            2,
+            1
+          ],
           "kickoff": "2026-12-03 03:30",
-          "source": "",
+          "source": "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live",
           "handicap": null,
           "finishedAt": null
         }
@@ -2166,9 +2172,12 @@
           "away": "水晶宫",
           "pick": "主胜",
           "odds": 1.39,
-          "score": null,
+          "score": [
+            2,
+            1
+          ],
           "kickoff": "2026-12-03 03:30",
-          "source": "",
+          "source": "https://www.thesun.co.uk/sport/41245762/chelsea-crystal-palace-jean-philippe-mateta/",
           "handicap": null,
           "finishedAt": null
         },
@@ -2178,11 +2187,14 @@
           "away": "利兹联",
           "pick": "主胜",
           "odds": 1.4,
-          "score": null,
+          "score": [
+            2,
+            0
+          ],
           "kickoff": "2026-12-03 03:30",
-          "source": "",
+          "source": "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live",
           "handicap": null,
-          "finishedAt": null
+          "finishedAt": "2026-12-03 05:22"
         }
       ]
     }
