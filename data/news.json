@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-01T08:13:10+08:00",
+  "updatedAt": "2026-12-02T08:08:00+08:00",
   "issues": [
     {
       "id": "2026-11-06",
@@ -6609,6 +6609,400 @@
           ],
           "sourceNote": "路透社北京时间11月30日23:01首报、12月1日06:34跟进；技术结论未证实。",
           "publishedAt": "2026-11-30T23:01:15+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2026-12-02",
+      "date": "2026-12-02",
+      "title": "AI早报｜2026年12月2日",
+      "summary": "今日最值得关注：Amazon 把 1.1 万亿参数 Ergo 以开放权重和每百万词元 1／3 美元的价格推向市场；AWS 与 NVIDIA 的新方案同时瞄准推理成本和生成速度。",
+      "note": "19 条确认内容（含 3 条人物发言），另列 2 条未证实热点。日期按来源标注，未获时分不补写；预览、路线图、厂商测试值及媒体报道不等同于普遍可用、独立实测或公司确认。上期腿式机器人政策不重复；本期未核实到足以另列的跨平台新增热度。",
+      "windowStart": "2026-12-01T00:00:00+08:00",
+      "windowEnd": "2026-12-02T08:07:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-02-01",
+          "category": "模型发布",
+          "title": "Amazon 发布开放权重 Ergo，Bedrock 每百万词元 1／3 美元",
+          "what": "Amazon 发布面向编程和长任务智能体的 Ergo：总参数 1.1 万亿、每词元激活 550 亿，上下文 100 万词元；Bedrock 按每百万输入 1 美元、输出 3 美元计费。",
+          "why": "可自部署，也可按量调用；权重采用 Amazon 自有许可，性能榜单和速度不等于所有生产负载的表现。",
+          "sources": [
+            {
+              "name": "Amazon 模型公告",
+              "url": "https://www.aboutamazon.com/amazon-ergo"
+            },
+            {
+              "name": "Amazon 模型卡",
+              "url": "https://huggingface.co/Amazon-FMR/Ergo"
+            },
+            {
+              "name": "AWS 定价",
+              "url": "https://aws.amazon.com/products/ergo/pricing/"
+            }
+          ],
+          "sourceNote": "12 月 1 日公告；价格为全球跨区域推理标准费率。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-02",
+          "category": "公司治理",
+          "title": "黄仁勋在美国国会闭门作证，出口合规仍受审视",
+          "what": "NVIDIA CEO 黄仁勋 12 月 1 日接受美国众议院委员会闭门问询，并在会前声明称不认为自己曾分享敏感或保密信息；CFO Colette Kress 同日称公司增长计划不变。",
+          "why": "复任是 11 月 22 日的既有事实；此次问询是新进展，当事人陈述不等于国会结论。",
+          "sources": [
+            {
+              "name": "众议院外交委员会",
+              "url": "https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp"
+            },
+            {
+              "name": "路透社报道",
+              "url": "https://www.reuters.com/legal/transactional/nvidia-cfo-says-everything-is-intact-ceo-huang-denies-sharing-secrets-2026-12-01/"
+            },
+            {
+              "name": "SEC 披露",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+            }
+          ],
+          "sourceNote": "委员会公布的问询时间为美东 12 月 1 日 09:00；11 月 SEC 文件仅作背景。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-03",
+          "category": "算力",
+          "title": "NVIDIA 与 Cerebras 分工处理提示和生成",
+          "what": "两家公司宣布多年合作，首套方案由 NVIDIA GB300 NVL72 处理提示、Cerebras CS-3 生成词元，Dynamo 负责协调；客户数据中心已开始部署。",
+          "why": "不同芯片可针对推理阶段分别优化；Cerebras Cloud 预计年内上线，不等于所有用户都已可用。",
+          "sources": [
+            {
+              "name": "NVIDIA 新闻室",
+              "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+            },
+            {
+              "name": "Cerebras 新闻稿",
+              "url": "https://www.cerebras.ai/press-release/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+            }
+          ],
+          "sourceNote": "12 月 1 日双方公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-04",
+          "category": "算力",
+          "title": "AWS 发布 Trainium3SR，并上调 Trainium4 目标",
+          "what": "AWS 宣布 Trainium3SR 限量预览：由 Trainium3 处理提示，新芯片负责输出，Ergo 在该配置下官方测试最高每秒 2,200 个输出词元；Trainium4 预计 2027 年下半年供应。",
+          "why": "两级芯片分工把竞争推向输出延迟与吞吐；2,200 是指定模式的峰值，不能视作普通 Bedrock 用户的常规速度。",
+          "sources": [
+            {
+              "name": "Amazon 芯片公告",
+              "url": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
+            }
+          ],
+          "sourceNote": "12 月 1 日 Amazon 公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-05",
+          "category": "算力",
+          "title": "NVIDIA 与 SpaceX 公布轨道计算参考架构",
+          "what": "两家公司合作设计 Kyber Galaxy，按公告以 72 颗 Rubin GPU 和 36 颗 Vera CPU 组成计算系统，拟搭配低轨卫星的太阳能供电和辐射散热。",
+          "why": "架构既面向卫星原位处理，也探索把推理搬到轨道；公告不是现役商业算力或在轨验证报告。",
+          "sources": [
+            {
+              "name": "NVIDIA 新闻室",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+            }
+          ],
+          "sourceNote": "12 月 1 日 GTC Washington 公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-06",
+          "category": "企业应用",
+          "title": "OpenAI 与 AWS 扩展 Bedrock 防御安全合作",
+          "what": "OpenAI 和 AWS 在 re:Invent 宣布扩大 Daybreak 在 Bedrock 的合格客户访问；面向符合条件的关键服务机构，补贴总额最高 2,500 万美元、每家 5 万美元。",
+          "why": "企业可在现有云环境内开展防御评估；补贴有门槛，GPT-6.2 Cyber 仍属后续计划。",
+          "sources": [
+            {
+              "name": "OpenAI 公告",
+              "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+            },
+            {
+              "name": "Amazon 公告",
+              "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai"
+            }
+          ],
+          "sourceNote": "12 月 1 日双方公告；额度至 2027 年 3 月 31 日到期。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-07",
+          "category": "开发工具",
+          "title": "Cursor 与 Grok Build 统一品牌",
+          "what": "官方论坛宣布 Cursor 桌面端改名 Grok Build，原 Grok Build 终端版接入 Cursor 智能体底层和第三方模型，新的 Agents Window 已开放测试。",
+          "why": "已有 IDE、会话和第三方模型保留；团队自 12 月 7 日起需把外部协作平台的 @Cursor 改为 @Build，CLI 和 API 现有调用不变。",
+          "sources": [
+            {
+              "name": "Cursor 官方论坛",
+              "url": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623"
+            }
+          ],
+          "sourceNote": "官方论坛 11 月 30 日发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-08",
+          "category": "国产模型",
+          "title": "字节 Seed Audio 1.5 单次生成延长到 6 分钟",
+          "what": "ByteDance Seed 发布 Seed Audio 1.5，允许以文字、音频或视频作参考生成对白、音效和音乐，单次由 2 分钟延长到 6 分钟，已在即梦等平台提供。",
+          "why": "从一次配音扩展到较长视频的完整音轨，时间戳可约束声音出现位置。",
+          "sources": [
+            {
+              "name": "ByteDance Seed",
+              "url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production"
+            }
+          ],
+          "sourceNote": "官方稿标注 11 月 30 日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-09",
+          "category": "开源模型",
+          "title": "Mistral 发布 12 亿参数多模态嵌入 Clipstral",
+          "what": "Clipstral 把图像、视频和多语种文本映射到同一向量空间；权重与推理代码采用 Apache 2.0，支持原始画面比例及分辨率。",
+          "why": "可在同一索引里查找不同媒体素材，适用于检索而非直接代替生成式大模型。",
+          "sources": [
+            {
+              "name": "Mistral 研究博客",
+              "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+            }
+          ],
+          "sourceNote": "官方发布稿标注 11 月 30 日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-10",
+          "category": "研究与评测",
+          "title": "SafeWorld 与 NVIDIA 公布机器人安全评测",
+          "what": "SafeWorld 与 NVIDIA 公布基于 Isaac Lab-Arena 的公开评测，重点观察机器人能否完成任务、识别人并及时制动，并公告 OpenShell 集成。",
+          "why": "模拟场景可反复用于版本回归；模拟通过不等于真实车间安全合规或通过认证。",
+          "sources": [
+            {
+              "name": "SafeWorld 新闻稿",
+              "url": "https://www.webwire.com/ViewPressRel.asp?aId=364886"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/safeworld-nvidia-robot-safety-benchmark"
+            }
+          ],
+          "sourceNote": "12 月 1 日发布，媒体原报道为北京时间 18:00。",
+          "publishedAt": "2026-12-01T18:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-11",
+          "category": "开源模型",
+          "title": "NVIDIA 公布 GR00T 2，Nemotron 4 Super 指向 2027 年",
+          "what": "NVIDIA 在 GTC 公布基于 Cosmos 的机器人世界行动模型 GR00T 2，并预告面向编程与知识工作的 Nemotron 4 Super 将于 2027 年初推出。",
+          "why": "机器人示范学习和企业长任务各有专门模型；把预告与即时开放区分开。",
+          "sources": [
+            {
+              "name": "NVIDIA 投资者关系",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx"
+            }
+          ],
+          "sourceNote": "12 月 1 日 NVIDIA 投资者关系公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-12",
+          "category": "企业应用",
+          "title": "AWS 预览智能体规则检查和集中管控工具",
+          "what": "AWS 宣布 Greenlight 预览及 Bedrock Gateway 限量预览，分别用于把业务政策转成可检查规则，以及对模型访问、团队预算和成本做集中管理。",
+          "why": "实际落地需要管理权限与成本；规则检查只覆盖已定义的范围，不等于保证所有运行行为安全。",
+          "sources": [
+            {
+              "name": "AWS News Blog",
+              "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+            }
+          ],
+          "sourceNote": "12 月 1 日 AWS 技术博客。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-13",
+          "category": "知识产权",
+          "title": "Apple 提议修订诉状，称涉及至少 481 项商业秘密",
+          "what": "Apple 在 11 月 30 日提交的拟修订诉状中，称 OpenAI 等被告涉嫌不当获取至少 481 项商业秘密，争议涉及消费硬件开发。",
+          "why": "新文件扩充了指控范围，但不是法院认定；原告指控与判决应分开看。",
+          "sources": [
+            {
+              "name": "法院文件副本",
+              "url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/Apple_Inc_v_Liu_et_al__candce-26-07078__0218.1.pdf"
+            },
+            {
+              "name": "Business Insider 原报道",
+              "url": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12"
+            }
+          ],
+          "sourceNote": "美国联邦法院案号 5:26-cv-07078-EJD，文件 218-1；当地 11 月 30 日提交。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-14",
+          "category": "政策监管",
+          "title": "英国提议在 G20 推进前沿 AI 安全共同原则",
+          "what": "英国首相 Andy Burnham 提议推动 Manchester Compact，主张人类保持控制、及时披露重大风险和事故、引入独立核验，并开放英国 AI 安全研究所能力支持合作。",
+          "why": "这是谈判提案，而不是已达成的国际协定；接下来要看各国是否同意共同评估安排。",
+          "sources": [
+            {
+              "name": "英国政府",
+              "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
+            }
+          ],
+          "sourceNote": "英国政府 11 月 30 日发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-15",
+          "category": "监管动向",
+          "title": "FTC 提名听证会上，学校搜索的 AI 开关受质询",
+          "what": "美国 FTC 委员提名人 Chris Mufarrige 在参议院听证会上说，Google 搜索内置、不能关闭的 AI 功能可能涉及儿童在线隐私法律；Google 未就听证评论。",
+          "why": "学校账户默认关闭 Gemini 并不等于搜索内置功能关闭；公开听证未确认正式立案。",
+          "sources": [
+            {
+              "name": "路透社听证报道",
+              "url": "https://www.reuters.com/legal/litigation/trumps-latest-ftc-commissioner-pick-faces-senate-hearing-2026-12-01/"
+            }
+          ],
+          "sourceNote": "路透社北京时间 12 月 1 日 19:05 报道。",
+          "publishedAt": "2026-12-01T19:05:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-16",
+          "category": "国产算力",
+          "title": "小鹏称在售车型采用图灵芯片，计划外供",
+          "what": "小鹏总裁顾宏地在 CNBC 首发的访谈里称，目前销售的车型都使用自研图灵芯片，并计划向其他车企与机器人企业供应技术。",
+          "why": "这是潜在的新业务线，访谈未公布外部签约订单，不等于客户已量产。",
+          "sources": [
+            {
+              "name": "IT之家采访报道",
+              "url": "https://www.ithome.com/1/035/025.htm"
+            },
+            {
+              "name": "小鹏技术背景",
+              "url": "https://www.xiaopeng.com/news/company_news/5628.html"
+            }
+          ],
+          "sourceNote": "访谈 11 月 13 日录制，12 月 1 日首发；作为新披露业务信息，不计当日人物发言。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-17",
+          "category": "AI人物发言",
+          "title": "Microsoft AI 负责人主张：不可控的模型不应继续开发",
+          "what": "Mustafa Suleyman 在 11 月 30 日接受 Axios 采访时提出，如果无法可靠控制超人类能力的模型，就不应继续构建。",
+          "why": "这是高管针对前沿模型开发阈值的主张，不是微软发布的产品承诺或监管义务。",
+          "sources": [
+            {
+              "name": "Axios 原采访",
+              "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show"
+            }
+          ],
+          "sourceNote": "Axios 12 月 1 日 18:00 北京时间刊出。",
+          "publishedAt": "2026-12-01T18:00:09+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-18",
+          "category": "AI人物发言",
+          "title": "Google 算力负责人：缩短芯片、机房和供电交付周期",
+          "what": "Google AI 与基础设施负责人 Amin Vahdat 在 Reuters NEXT 表示，公司正设法缩短芯片、数据中心和电力交付的等待时间。",
+          "why": "算力交付不只由芯片数量决定，也受电力和建设速度制约；发言没有公布新的量化交付承诺。",
+          "sources": [
+            {
+              "name": "路透社现场采访",
+              "url": "https://www.reuters.com/business/media-telecom/google-seeks-shorter-lead-times-infrastructure-buildout-2026-12-01/"
+            }
+          ],
+          "sourceNote": "路透社北京时间 12 月 2 日 01:40 报道。",
+          "publishedAt": "2026-12-02T01:40:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-02-19",
+          "category": "AI人物发言",
+          "title": "UNICEF 执行主任呼吁加强儿童 AI 使用保护",
+          "what": "Catherine Russell 在 Reuters NEXT 指出，儿童未经监管接触 AI 存在风险，政府应加强规则，不能只指望社交平台自行管理。",
+          "why": "针对儿童的适龄设计、内容分发与监管责任仍待落实；这不是已出台的新规。",
+          "sources": [
+            {
+              "name": "路透社现场采访",
+              "url": "https://www.reuters.com/business/media-telecom/unicef-chief-warns-ai-risks-children-calls-regulation-2026-12-01/"
+            }
+          ],
+          "sourceNote": "路透社北京时间 12 月 2 日 01:09 报道。",
+          "publishedAt": "2026-12-02T01:09:00+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-02-20",
+          "category": "热门消息｜未证实",
+          "title": "未证实：OpenAI 约 200 亿美元融资仍难落定",
+          "what": "《金融时报》援引多位知情人士称 OpenAI 下调筹资目标后，仍在寻求完成约 200 亿美元融资，路透社跟进转述。",
+          "why": "尚无公司公告确认最终金额、估值或完成时间；转述不构成另一份独立证据。",
+          "sources": [
+            {
+              "name": "金融时报原报道",
+              "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26"
+            },
+            {
+              "name": "路透社转述",
+              "url": "https://www.reuters.com/legal/transactional/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-2026-12-01/"
+            }
+          ],
+          "sourceNote": "12 月 1 日首报；事实未获公司确认，未把媒体传播当全网热度。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-02-21",
+          "category": "热门消息｜未证实",
+          "title": "未证实：媒体称智元新增数十亿元融资",
+          "what": "《财经》与《科创板日报》等报道智元近期完成数十亿元融资，投后估值超过 600 亿元；截至原报道发稿，公司暂无官方回应。",
+          "why": "融资规模反映具身智能的资本关注，但条款、实际交割日和估值尚未独立核实。",
+          "sources": [
+            {
+              "name": "财经原报道转载",
+              "url": "https://finance.sina.com.cn/wm/2026-12-01/doc-inkarhhe3064967.shtml"
+            },
+            {
+              "name": "科创板日报",
+              "url": "https://api3.cls.cn/share/article/2549541?app=&os=harmony&sv=867"
+            }
+          ],
+          "sourceNote": "《科创板日报》12 月 1 日发布；只记录公开报道。",
+          "publishedAt": null,
           "timeStatus": "uncertain"
         }
       ],
