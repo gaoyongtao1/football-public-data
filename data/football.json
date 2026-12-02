@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02 06:46",
+  "updatedAt": "2026-12-02 18:20",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-01",
+  "coverageEnd": "2026-12-02",
   "plans": [
     {
       "id": "20261102-0",
@@ -2113,6 +2113,74 @@
           ],
           "kickoff": "2026-12-02 04:00",
           "source": "https://www.inter.it/it/notizie/inter-genoa-coppa-italia-2026-27",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261202-0",
+      "date": "2026-12-02",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-02 18:18竞彩猫国内奖金页面快照，足彩网交叉核对编号和赛程。逐场奖金记录时间、体彩官方更新时间、终端可售及首发未核实。",
+      "note": "参考乘积1.9720。勒沃库森上轮客胜多特，莱比锡上轮客场两球落后追平；杯赛只计常规时间。利物浦回到主场，但上轮与埃弗顿打平，须防低位守平。预计北京时间2026-12-03 03:00、05:30结束，补时、延迟或延期可能影响时间。",
+      "legs": [
+        {
+          "number": "周三002",
+          "home": "勒沃库森",
+          "away": "莱比锡",
+          "pick": "主胜",
+          "odds": 1.7,
+          "score": null,
+          "kickoff": "2026-12-03 01:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周三003",
+          "home": "利物浦",
+          "away": "桑德兰",
+          "pick": "主胜",
+          "odds": 1.16,
+          "score": null,
+          "kickoff": "2026-12-03 03:30",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261202-1",
+      "date": "2026-12-02",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-02 18:18竞彩猫国内奖金页面快照，足彩网交叉核对编号和赛程。逐场奖金记录时间、体彩官方更新时间、终端可售及首发未核实。",
+      "note": "参考乘积1.9460。切尔西回到主场但联赛三连败，若昂·佩德罗缺席；曼城上轮客平阿森纳但联赛五轮不胜，利兹此前客场4:1胜切尔西。两场均预计北京时间2026-12-03 05:30结束，补时、延迟或延期可能影响时间。",
+      "legs": [
+        {
+          "number": "周三005",
+          "home": "切尔西",
+          "away": "水晶宫",
+          "pick": "主胜",
+          "odds": 1.39,
+          "score": null,
+          "kickoff": "2026-12-03 03:30",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周三006",
+          "home": "曼城",
+          "away": "利兹联",
+          "pick": "主胜",
+          "odds": 1.4,
+          "score": null,
+          "kickoff": "2026-12-03 03:30",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
