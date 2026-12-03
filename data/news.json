@@ -1,8 +1,438 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-02T08:08:00+08:00",
+  "updatedAt": "2026-12-03T08:05:00+08:00",
   "issues": [
+    {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "title": "AI早报｜2026年12月3日",
+      "summary": "今日最值得关注：智谱 GLM-5.4 开放按量调用、阶跃星辰推出 Step 5，Anthropic 则把 Claude 推理带入企业自有数据中心。",
+      "windowStart": "2026-12-02T00:00:00+08:00",
+      "windowEnd": "2026-12-03T08:05:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-03-01",
+          "category": "国产模型",
+          "title": "智谱 GLM-5.4 开放按量 API，与上代同价",
+          "what": "智谱把此前已进 Coding Plan 的 GLM-5.4 开放给按量 API 用户；模型用循环 Transformer，支持 100 万词元上下文和 12.8 万词元输出。Z.ai 按每百万输入 1.40 美元、输出 4.40 美元计费。",
+          "why": "这次是接入渠道扩大，不是首次发布；循环计算加深推理，但不等于所有任务都更快。",
+          "sources": [
+            {
+              "name": "智谱模型说明",
+              "url": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4"
+            },
+            {
+              "name": "Z.ai 定价",
+              "url": "https://docs.z.ai/guides/overview/pricing"
+            },
+            {
+              "name": "IT之家上线记录",
+              "url": "https://www.ithome.com/1/035/646.htm"
+            }
+          ],
+          "sourceNote": "12 月 2 日公开上线；美元费率为 Z.ai 口径。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-02",
+          "category": "国产模型",
+          "title": "阶跃星辰发布 Step 5 正式版",
+          "what": "Step 5 上线 API，定价沿用 Preview；公司披露 Terminal-Bench 4.0 的 12 道机器学习任务中，成功率从预览版的 30.8% 升至 63.9%。",
+          "why": "值得同时看任务成功率和消耗；12 道题是子集，不是整个基准，也不是独立复测。",
+          "sources": [
+            {
+              "name": "阶跃星辰发布页",
+              "url": "https://www.stepfun.com/step-5/"
+            },
+            {
+              "name": "IT之家发布时间",
+              "url": "https://www.ithome.com/1/034/836.htm"
+            }
+          ],
+          "sourceNote": "12 月 1 日发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-03",
+          "category": "产品应用",
+          "title": "OpenAI 将 dots 扩至 ChatGPT Plus",
+          "what": "OpenAI 公布 Plus 可使用 dots，并向欧洲经济区、英国和瑞士扩区；移动端将增加便于进入 dots 的布局，美国 Plus 和 Pro 用户可用 Wallet。",
+          "why": "个人助手覆盖面扩大；Wallet 并非全球开放，调用 Work 或 Codex 仍计入相应额度。",
+          "sources": [
+            {
+              "name": "OpenAI 公告",
+              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+            },
+            {
+              "name": "OpenAI 部署说明",
+              "url": "https://deploymentsafety.openai.com/expanding-dots-to-chatgpt-plus"
+            }
+          ],
+          "sourceNote": "OpenAI 12 月 2 日公告；可用范围按计划和地区区分。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-04",
+          "category": "企业部署",
+          "title": "Anthropic 与 AWS 首次提供本地运行 Claude 的方案",
+          "what": "Claude 可经 AWS AI Factories 在客户自有数据中心推理；Claude Managed Agents for Amazon Bedrock 另进入公开预览。",
+          "why": "本地推理和托管智能体是两项不同服务；本地方案面向有数据驻留要求的组织，不等同于可下载开放权重。",
+          "sources": [
+            {
+              "name": "Anthropic 产品介绍",
+              "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws"
+            },
+            {
+              "name": "Amazon 公告",
+              "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+            }
+          ],
+          "sourceNote": "Anthropic 12 月 2 日介绍；AWS 预览发布页标 12 月 1 日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-05",
+          "category": "融资",
+          "title": "Jeff Dean 创办的 Discovery Loop 完成 12 亿美元种子轮",
+          "what": "Discovery Loop 称已完成 12 亿美元融资，Radical Ventures 与 Khosla Ventures 共同领投，Alphabet 等参投；公司称团队已有 43 人。",
+          "why": "以公益公司形式推进科研和工程 AI；巨额种子轮是已披露融资，不是科研突破或估值。",
+          "sources": [
+            {
+              "name": "Discovery Loop 公告",
+              "url": "https://www.discoveryloop.com/blog/our-seed-round/"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/"
+            }
+          ],
+          "sourceNote": "公司 12 月 2 日披露；路透社同期报道。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-06",
+          "category": "公司治理",
+          "title": "Groq 任命 Sachin Gupta 为 CEO",
+          "what": "Groq 任命前 Google Cloud 基础设施高管 Sachin Gupta 即刻掌舵；他表示公司计划于 2027 年扩展 NVIDIA Groq 3 LPX 与 Vera Rubin 系统。",
+          "why": "管理层变动已确认，硬件扩张计划尚未交付；公司自报现有约 54 兆瓦在运容量。",
+          "sources": [
+            {
+              "name": "Groq 任命公告",
+              "url": "https://www.prnewswire.com/news-releases/groq-names-sachin-gupta-as-ceo-302954766.html"
+            },
+            {
+              "name": "Groq 公开信",
+              "url": "https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud"
+            }
+          ],
+          "sourceNote": "Groq 12 月 2 日公告及新任 CEO 公开信。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-07",
+          "category": "公司治理",
+          "title": "NVIDIA 总法律顾问赴国会，黄仁勋再收到作证请求",
+          "what": "Tim Teter 12 月 2 日出席众议院闭门访谈；情报委员会主席 Rick Crawford 另发函，请黄仁勋于 12 月 9 日出席涉密听证。",
+          "why": "问询延续至出口合规和企业安全；发函是请求，不能当成已举行听证或认定公司违法。",
+          "sources": [
+            {
+              "name": "美国众议院情报委员会函件",
+              "url": "https://intelligence.house.gov/wp-content/uploads/2026/12/Jensen-Huang-Letter-Request-Classified-Hearing-120226.pdf"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/8772e75cc4e79ade3701c82ce4a9f697"
+            }
+          ],
+          "sourceNote": "12 月 2 日委员会函件与现场报道；12 月 1 日黄仁勋的访谈仅作背景。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-08",
+          "category": "产业数据",
+          "title": "我国 AI 核心产业规模超过 1.2 万亿元",
+          "what": "央视从北京举行的“人工智能+”产业生态大会获悉，我国人工智能核心产业规模超过 1.2 万亿元，企业超过 6,600 家。",
+          "why": "该口径只指核心产业，并非所有采用 AI 的行业产值，也不是单季收入。",
+          "sources": [
+            {
+              "name": "数字中国建设峰会转央视",
+              "url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261202_5398982.htm"
+            }
+          ],
+          "sourceNote": "数字中国建设峰会网站 12 月 2 日 09:55 转载央视新闻。",
+          "publishedAt": "2026-12-02T09:55:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-09",
+          "category": "国际产业",
+          "title": "欧洲在巴黎启动 EFAI，拟共享前沿 AI 科研算力",
+          "what": "法国和德国发起、欧委会支持的 European Future AI Initiative 在巴黎启动，拟汇集公共与私营算力、研究人才和资源，支持前沿研究及工业应用。",
+          "why": "欧洲寻求将科研资源与工业落地接起来；启动声明不代表算力已经全部到位。",
+          "sources": [
+            {
+              "name": "法国总统府",
+              "url": "https://www.elysee.fr/emmanuel-macron/2026/12/02/leurope-lance-efai-une-initiative-public-prive-historique-pour-faire-progresser-la-recherche-europeenne-en-ia-souveraine"
+            },
+            {
+              "name": "巴黎共同声明",
+              "url": "https://www.presidentti.fi/en/paris-call-for-european-technological-and-industrial-leadership-and-competitiveness-on-2-december-2026/"
+            }
+          ],
+          "sourceNote": "法国总统府、芬兰总统府 12 月 2 日公布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-10",
+          "category": "平台规则",
+          "title": "Meta 限制未标注拟真 AI 内容进入推荐",
+          "what": "Meta 将拟真生成图片纳入披露要求；自公告日起，未正确标注的拟真 AI 内容，以及部分反复发布此类内容的账号，将不再符合 Facebook、Instagram 推荐资格。",
+          "why": "这限制的是推荐分发，不等于一律删除。平台也承认检测会出错。",
+          "sources": [
+            {
+              "name": "Meta 官方更新",
+              "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/"
+            }
+          ],
+          "sourceNote": "Meta 更新于 12 月 2 日 08:00 美西时间，即北京时间 12 月 3 日 00:00。",
+          "publishedAt": "2026-12-03T00:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-11",
+          "category": "政策监管",
+          "title": "欧盟既有生成式系统的标记过渡期到期",
+          "what": "欧盟《人工智能法》下，8 月 2 日前已投放市场的相关系统，按第 50(2) 条标记及可检测性义务的过渡期于 12 月 2 日结束。",
+          "why": "这是指定提供商与内容标记义务的节点，不是所有高风险系统同日适用。",
+          "sources": [
+            {
+              "name": "欧委会 AI 法案服务台",
+              "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/when-does-enforcement-start"
+            },
+            {
+              "name": "欧委会第 50 条说明",
+              "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+            }
+          ],
+          "sourceNote": "欧委会服务台与透明义务说明；12 月 2 日是适用日，不是网页发稿日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-12",
+          "category": "消费硬件",
+          "title": "Meta Muse Charm 开放订购，报道价格 299 美元",
+          "what": "Mark Zuckerberg 表示 Muse Charm 可下单；这款带屏幕的独立随身设备主打语音接入 Muse，报道所列售价为 299 美元。",
+          "why": "这是手机和眼镜以外的 AI 消费入口；开放下单并不代表各地区都已发货。",
+          "sources": [
+            {
+              "name": "Meta 硬件帮助",
+              "url": "https://www.meta.com/help/muse-charm/1841581116861280/"
+            },
+            {
+              "name": "TechCrunch 报道",
+              "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+            },
+            {
+              "name": "The Verge 价格报道",
+              "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
+            }
+          ],
+          "sourceNote": "TechCrunch 12 月 1 日 12:11 美西时间报道，即北京时间 12 月 2 日 04:11。",
+          "publishedAt": "2026-12-02T04:11:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-13",
+          "category": "语音模型",
+          "title": "火山引擎发布 Seed TTS 3.0，覆盖 100 多种语言和方言",
+          "what": "豆包 Seed TTS 3.0 加强情感控制、多语种合成及音色复刻；发布报道列出 17 种中文方言、80 多个情感标签和 1,000 多种官方音色。",
+          "why": "更适合多地区配音；语言、标签和音色的可用组合仍需以对应接口说明为准。",
+          "sources": [
+            {
+              "name": "火山引擎语种文档",
+              "url": "https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-language-support"
+            },
+            {
+              "name": "第一财经",
+              "url": "https://www.yicai.com/brief/103461642.html"
+            }
+          ],
+          "sourceNote": "12 月 1 日发布，同期报道；与上期 Seed Audio 1.5 不是同一产品。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-14",
+          "category": "语音研究",
+          "title": "Mistral 详解 Voxtral Transcribe 3 的多人转录",
+          "what": "Mistral 新发技术说明，披露在 50 多种语言评估中的转录、多说话人区分和专名提示方法，并开放多语种标准化工具。",
+          "why": "不只评字词对错，也关注把话归给正确的人；本次有新技术说明，不把整套产品当成当天首次推出。",
+          "sources": [
+            {
+              "name": "Mistral 技术说明",
+              "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+            }
+          ],
+          "sourceNote": "Mistral 官方技术文标 12 月 1 日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-15",
+          "category": "开源工具",
+          "title": "百度开放 Unlimited SVG，把位图转成可编辑矢量图",
+          "what": "百度文心开放 Unlimited SVG，可将照片或截图重绘为可编辑 SVG，激活参数约 5 亿；模型卡与代码公开。",
+          "why": "相比输出一张位图，结构化路径可改色和调整图层；重绘保真度和细节仍需人工检查。",
+          "sources": [
+            {
+              "name": "百度模型卡",
+              "url": "https://huggingface.co/baidu/Unlimited-SVG"
+            },
+            {
+              "name": "中国科学报",
+              "url": "https://news.sciencenet.cn/htmlnews/2026/12/575642.shtm"
+            }
+          ],
+          "sourceNote": "12 月 1 日发布；据百度模型卡及中国科学报。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-16",
+          "category": "开放研究",
+          "title": "Ai2 发布 40 亿参数深度研究智能体 DR Tulu 2",
+          "what": "Ai2 公开 DR Tulu 2；其报告中，40 亿参数版本在十项通用、财经和科研网页研究评测上，平均比带网页摘要的 Tongyi DeepResearch 高 9.7 分。",
+          "why": "模拟搜索环境可减少训练时对付费搜索的依赖；9.7 分是 Ai2 的对照结果，不代表所有真实业务。",
+          "sources": [
+            {
+              "name": "Ai2 发布说明",
+              "url": "https://allenai.org/blog/dr-tulu2"
+            }
+          ],
+          "sourceNote": "Ai2 12 月 1 日技术公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-17",
+          "category": "云端智能体",
+          "title": "Qoder 披露云端任务量超过每日 2,000 万",
+          "what": "Qoder 表示近三个月云端任务量约增百倍，并拆分任务接入、执行与会话状态，以应对并发和长任务。",
+          "why": "这说明运维瓶颈不只在模型；2,000 万是公司所称任务数，不是用户数。",
+          "sources": [
+            {
+              "name": "Qoder 工程博客",
+              "url": "https://blog.qoder.com/qoder-cloud-agents-serverless-harness"
+            },
+            {
+              "name": "阿里云社区",
+              "url": "https://www.alibabacloud.com/blog/serverless-harness-how-qoders-managed-cloud-agent-architecture-evolved-to-handle-20-million-tasks-a-day_603841"
+            }
+          ],
+          "sourceNote": "阿里云社区 12 月 2 日刊载技术复盘。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-18",
+          "category": "云服务",
+          "title": "AWS Context 正式可用，提供免费建图",
+          "what": "AWS 正式开放 Context，连接 S3、Redshift、SharePoint、Google Drive 等数据源，把来源、业务规则和关系组织成智能体可查询的图。",
+          "why": "减少每个团队重复给智能体接入和解释同一批数据；免费建图不等于查询及相关服务全免费。",
+          "sources": [
+            {
+              "name": "AWS 发布公告",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+            },
+            {
+              "name": "Amazon 功能说明",
+              "url": "https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation"
+            }
+          ],
+          "sourceNote": "AWS 发布页标 12 月 1 日；12 月 2 日大会持续介绍。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-19",
+          "category": "机器人融资",
+          "title": "Sunrise Robotics 完成 4,000 万美元 A 轮",
+          "what": "Sunrise Robotics 获 Atomico 领投，拟将以仿真训练的双臂机器人工作站扩展至欧洲制造客户。",
+          "why": "其方向是让小批量、多品类工厂减少每次换线的重新集成成本；部署速度为厂商表述。",
+          "sources": [
+            {
+              "name": "新闻稿 Heliad 刊载",
+              "url": "https://www.heliad.com/highlights/sunrise-robotics-raises-40-million-series-a-led-by-atomico-to-put-intelligent-robots-to-work-on-factory-floors-across-europe"
+            }
+          ],
+          "sourceNote": "12 月 1 日公司新闻稿。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-20",
+          "category": "AI人物发言",
+          "title": "Sonar CEO：软件工厂仍离不开人",
+          "what": "Sonar CEO Tariq Shaukat 在 TechCrunch 采访中称，自动化软件生产仍需要人制定规范、配置上下文并核查成果。",
+          "why": "这是开发工具厂商负责人的观察，不是所有自动化研发项目的独立结论。",
+          "sources": [
+            {
+              "name": "TechCrunch 原采访",
+              "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
+            }
+          ],
+          "sourceNote": "TechCrunch 12 月 2 日 09:02 美西时间刊发，即北京时间 12 月 3 日 01:02。",
+          "publishedAt": "2026-12-03T01:02:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-03-21",
+          "category": "AI人物发言",
+          "title": "Jeff Dean：Discovery Loop 按科研问题组织团队",
+          "what": "Discovery Loop 联合创始人兼 CEO Jeff Dean 在融资公开信中表示，团队把重点放在机器学习、科学与工程中的真实难题。",
+          "why": "这是创始人的研究方向声明；融资额和团队人数可同公司公告核对，科学成果要另看公开验证。",
+          "sources": [
+            {
+              "name": "Jeff Dean 公开信",
+              "url": "https://www.discoveryloop.com/blog/our-seed-round/"
+            }
+          ],
+          "sourceNote": "Jeff Dean 12 月 2 日署名公开信。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-03-22",
+          "category": "热门消息｜未证实",
+          "title": "未证实：Dyna Robotics 据称洽谈 3 亿美元融资",
+          "what": "Business Insider 援引一名知情人士称，Dyna Robotics 正商谈融资 3 亿美元，估值或为 30 亿美元；本期未见公司公告确认。",
+          "why": "报道反映具身智能行业对商业部署的融资关注，不能把拟议金额和估值写成已交割。",
+          "sources": [
+            {
+              "name": "Business Insider 原报道",
+              "url": "https://www.businessinsider.com/dyna-robotics-in-talks-for-3-billion-valuation-2026-12"
+            }
+          ],
+          "sourceNote": "原报道北京时间 12 月 3 日 04:08；存疑的是融资事实与条款，不是报道发布时间。",
+          "publishedAt": "2026-12-03T04:08:00+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期 19 条新闻、2 条人物发言、1 条未证实消息。厂商测试与计划均按原口径标注。"
+    },
     {
       "id": "2026-11-06",
       "date": "2026-11-06",
