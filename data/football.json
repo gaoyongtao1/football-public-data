@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03 18:20",
+  "updatedAt": "2026-12-04 06:08",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-03",
   "plans": [
@@ -2212,9 +2212,12 @@
           "away": "萨索洛",
           "pick": "主胜",
           "odds": 1.19,
-          "score": null,
+          "score": [
+            2,
+            1
+          ],
           "kickoff": "2026-12-04 04:00",
-          "source": "",
+          "source": "https://www.skysports.com/football/juventus-vs-sassuolo/577549",
           "handicap": null,
           "finishedAt": null
         },
@@ -2224,11 +2227,14 @@
           "away": "登博思",
           "pick": "让胜",
           "odds": 1.59,
-          "score": null,
+          "score": [
+            5,
+            2
+          ],
           "kickoff": "2026-12-04 04:00",
-          "source": "",
+          "source": "https://www.ajax.nl/liveblogs/liveblog-ajax-fc-den-bosch-knvb-beker/",
           "handicap": -2,
-          "finishedAt": null
+          "finishedAt": "2026-12-04 05:52"
         }
       ]
     }
