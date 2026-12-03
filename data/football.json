@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03 05:30",
+  "updatedAt": "2026-12-03 18:20",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-02",
+  "coverageEnd": "2026-12-03",
   "plans": [
     {
       "id": "20261102-0",
@@ -2195,6 +2195,40 @@
           "source": "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live",
           "handicap": null,
           "finishedAt": "2026-12-03 05:22"
+        }
+      ]
+    },
+    {
+      "id": "20261203-0",
+      "date": "2026-12-03",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-03 18:18竞彩猫同页国内奖金快照；足彩网核对编号、开球和玩法。阿贾克斯让胜两页为1.59、1.61，不视为价格变化。官方更新时间、各条报价记录时间、终端可售和首发未核实。",
+      "note": "组合乘积1.8921。尤文图斯有主场优势，萨索洛首回合联赛曾胜尤文，杯赛只算常规时间；阿贾克斯主队让−2须净胜至少三球，留意轮换。两腿均预计北京时间2026-12-04 06:00左右结束，伤停、延迟和延期可能影响时间。今日不另列备选。",
+      "legs": [
+        {
+          "number": "周四003",
+          "home": "尤文图斯",
+          "away": "萨索洛",
+          "pick": "主胜",
+          "odds": 1.19,
+          "score": null,
+          "kickoff": "2026-12-04 04:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周四004",
+          "home": "阿贾克斯",
+          "away": "登博思",
+          "pick": "让胜",
+          "odds": 1.59,
+          "score": null,
+          "kickoff": "2026-12-04 04:00",
+          "source": "",
+          "handicap": -2,
+          "finishedAt": null
         }
       ]
     }
