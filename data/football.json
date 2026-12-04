@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04 18:21",
+  "updatedAt": "2026-12-05 05:22",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-04",
   "plans": [
@@ -2286,9 +2286,12 @@
           "away": "维京",
           "pick": "客胜",
           "odds": 1.54,
-          "score": null,
+          "score": [
+            3,
+            5
+          ],
           "kickoff": "2026-12-05 02:00",
-          "source": "",
+          "source": "https://vglive.vg.no/fotball/event/molde-viking/731169",
           "handicap": null,
           "finishedAt": null
         },
@@ -2298,9 +2301,12 @@
           "away": "阿尔梅勒城",
           "pick": "客胜",
           "odds": 1.39,
-          "score": null,
+          "score": [
+            2,
+            0
+          ],
           "kickoff": "2026-12-05 03:00",
-          "source": "",
+          "source": "https://www.voetbalkrant.com/nederland/eerste-divisie/2026-2027/kalender/speeldag-18/fc-oss/almere-city",
           "handicap": null,
           "finishedAt": null
         }
