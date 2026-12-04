@@ -1,8 +1,378 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-03T08:05:00+08:00",
+  "updatedAt": "2026-12-04T08:09:38+08:00",
   "issues": [
+    {
+      "id": "2026-12-04",
+      "date": "2026-12-04",
+      "title": "AI早报｜2026年12月4日",
+      "summary": "今日最值得关注：美国参院听证把 NVIDIA 的芯片出口合规推到台前；多家 AI 企业催促升级加密，Gemini 4 Live 则把实时语音与翻译带到更多入口。",
+      "windowStart": "2026-12-03T00:00:00+08:00",
+      "windowEnd": "2026-12-04T08:08:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-04-01",
+          "category": "算力治理",
+          "title": "Jensen Huang 出席美国参院听证，NVIDIA 被要求保留记录",
+          "what": "美国参议院银行委员会就 AI 芯片出口管制举行听证；NVIDIA CEO Jensen Huang 表示，相信含该公司芯片的计算设备曾被走私至中国。委员会主席 Tim Scott 发函要求公司保存相关记录，并于12月10日前书面确认。",
+          "why": "芯片经销商如何核验终端去向，以及董事会如何监督出口合规，成了国会追问的重点。听证和保存记录要求不是违法认定。",
+          "sources": [
+            {
+              "name": "美国参议院银行委员会",
+              "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+            },
+            {
+              "name": "Tim Scott 公函",
+              "url": "https://www.scott.senate.gov/wp-content/uploads/12.3.2026-Document-Preservation-Letter-NVIDIA.pdf"
+            },
+            {
+              "name": "AP 听证报道",
+              "url": "https://apnews.com/article/da122cf25a7d0532bc2c5c2cf8b04634"
+            }
+          ],
+          "sourceNote": "听证于北京时间12月3日23:00开始；公司此前宣布的董事会调查未见最终结论。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-02",
+          "category": "数字安全",
+          "title": "美国机构与 AI 企业敦促加快后量子加密迁移",
+          "what": "美国白宫国家网络总监办公室、NSA 和 CISA 联合发布声明；OpenAI、Anthropic、Google、Cloudflare 等企业也呼吁尽快迁移到后量子密码标准。",
+          "why": "上一期的预警线索已有正式声明。企业可以先盘点证书、密钥和协议依赖；公开声明未披露足以证明 RSA 已被破解的证据。",
+          "sources": [
+            {
+              "name": "白宫",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/"
+            },
+            {
+              "name": "OpenAI 联合声明",
+              "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+            }
+          ],
+          "sourceNote": "机构与企业声明标注美国当地12月2日；Reuters 于北京时间12月3日13:28报道。",
+          "publishedAt": "2026-12-03T13:28:57+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-03",
+          "category": "实时语音",
+          "title": "Google 发布 Gemini 4 Live 和 Live Translate",
+          "what": "Google 称 Gemini 4 Live 首段音频延迟降至0.39秒；Live Translate 支持70多种语言，初始等待降到2秒以内。两款模型分别沿用各自前代的 API 单价。",
+          "why": "一个语音端点支持快速对话与可调推理；实时翻译的收益在于缩短开口等待，实际效果仍要按语种、网络和设备验证。",
+          "sources": [
+            {
+              "name": "Google 官方博客",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+            },
+            {
+              "name": "Gemini API 更新日志",
+              "url": "https://aistudio.google.com/docs/changelog"
+            }
+          ],
+          "sourceNote": "Google 博客北京时间12月3日01:00发布；数据为厂商测试，产品按入口逐步开放。",
+          "publishedAt": "2026-12-03T01:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-04",
+          "category": "产业合作",
+          "title": "OpenAI 与 SpaceX 达成新协议，Grok Build 保留 OpenAI 模型",
+          "what": "OpenAI 更新了8月计划结束模型供应的公告：原 Cursor、现 Grok Build 将继续提供 OpenAI 模型，并计划将 Astra 模型开放给更多开发者和企业。",
+          "why": "对依赖原 Cursor 模型的团队，避免切断供应是当下最大的变化；新开放范围、时间表和商业条款尚未公开。",
+          "sources": [
+            {
+              "name": "OpenAI 公告",
+              "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/"
+            }
+          ],
+          "sourceNote": "OpenAI 公告标注美国当地12月2日更新；Reuters 于北京时间12月3日报道。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-05",
+          "category": "企业应用",
+          "title": "Salesforce 与 OpenAI 推出 ChatGPTforce",
+          "what": "升级版 Salesforce 插件把销售、营销和营收流程接入 ChatGPT，可语音操作并把后续跟进交给 dots，操作沿用 Salesforce 的权限和审批。",
+          "why": "这次整合涵盖更新商机、生成报价并提交审批等具体业务动作；可用性仍取决于套餐、工作区设置和管理员权限。",
+          "sources": [
+            {
+              "name": "OpenAI 公告",
+              "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
+            },
+            {
+              "name": "Salesforce 亚太公告",
+              "url": "https://www.salesforce.com/ap/news/press-releases/2026/12/03/ph-salesforce-openai-introduce-chatgptforce-bringing-the-power-of-the-1-ai-crm-to-chatgpt/"
+            }
+          ],
+          "sourceNote": "OpenAI 标注美国当地12月2日；Salesforce 亚太公告标注12月3日。OpenAI 将增强插件标为 beta。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-06",
+          "category": "国内政策",
+          "title": "人民银行将完善 AI 企业融资支持体系",
+          "what": "中国人民银行行长潘功胜12月3日在“人工智能、货币政策和金融稳定”会议上表示，将进一步完善 AI 企业融资支持体系，提高对科技创新的融资支持强度与多元化水平。",
+          "why": "这是政策方向，不是新设基金或授信额度公告；企业还需等产品、适用对象与实施细则明确。",
+          "sources": [
+            {
+              "name": "新华社",
+              "url": "https://www.news.cn/20261203/6241be0b662948cfb9999b274ad1a0ac/c.html"
+            }
+          ],
+          "sourceNote": "新华社12月3日从人民银行获悉。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-07",
+          "category": "基础设施",
+          "title": "Google 宣布在佐治亚州投资170亿美元",
+          "what": "Google 计划在美国佐治亚州哥伦比亚县建设数据中心园区，预计带来450个长期运营岗位；并宣布将该州能源扶助资金扩大至1500万美元。",
+          "why": "大型园区会影响当地供电与就业。170亿美元是开发投资计划，不是已支出金额；450个岗位同样是项目预期。",
+          "sources": [
+            {
+              "name": "Google 投资及社区承诺",
+              "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/"
+            }
+          ],
+          "sourceNote": "Google 官方文章北京时间12月3日00:00发布。",
+          "publishedAt": "2026-12-03T00:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-08",
+          "category": "开发工具",
+          "title": "Gemini API 预览对话中途更新系统指令",
+          "what": "Google 为 Interactions API 的 Gemini 4 Carbon、Neon 和 Hydrogen 增加系统指令更新步骤；同一对话可增删函数工具，不必使提示词缓存失效。",
+          "why": "长流程可以在切换角色或工具时复用已有上下文；当前是公开预览，接入生产流程前仍需验证版本兼容性。",
+          "sources": [
+            {
+              "name": "Gemini API 更新日志",
+              "url": "https://aistudio.google.com/docs/changelog"
+            }
+          ],
+          "sourceNote": "Gemini API 更新日志标注12月3日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-09",
+          "category": "工业模型",
+          "title": "Mistral 预览15亿参数碰撞仿真模型 Crashtral",
+          "what": "Mistral 发布 Crashtral 的早期预览，最大版15亿参数，以8种车辆的约4万次仿真预训练；公司称可在数秒内预测车辆正面碰撞的结构变形。",
+          "why": "可用在前期方案筛选，不能代替高精度仿真、实车碰撞试验或安全认证。",
+          "sources": [
+            {
+              "name": "Mistral 研究公告",
+              "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+            }
+          ],
+          "sourceNote": "Mistral 于12月3日发布，计划2027年1月开放权重，尚未开放。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-10",
+          "category": "实际使用",
+          "title": "OpenAI 样本中前沿推理请求增至3.5倍",
+          "what": "OpenAI Economic Research 对 ChatGPT Business 与 Enterprise 样本分析显示，4月20日至11月22日，每名活跃商业用户每周前沿模型请求量增至3.5倍；全部模型请求量为1.4倍。",
+          "why": "高能力模型的使用增长快于整体，但这是 OpenAI 客户样本的调用行为，不能当作全行业需求，也不能直接推导生产率。",
+          "sources": [
+            {
+              "name": "OpenAI Economic Research",
+              "url": "https://openai.com/index/the-demand-for-frontier-intelligence/"
+            }
+          ],
+          "sourceNote": "OpenAI 研究发布页标注美国当地12月2日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-11",
+          "category": "听证后续",
+          "title": "众院委员会公开转述 Mellanox 收购相关证词",
+          "what": "众议院委员会主席 John Moolenaar 称，NVIDIA 总法律顾问 Tim Teter 在闭门问询中谈及2020年收购 Mellanox 时有关关键技术不迁入美国的条件。",
+          "why": "网络互联是当前 AI 数据中心的重要组成部分；公开的是议员对证词的转述，并非协议原件，具体范围尚不能独立核实。",
+          "sources": [
+            {
+              "name": "美国众议院委员会声明",
+              "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-nvidia-s-top-lawyer-deepens-national-security-concerns"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/"
+            }
+          ],
+          "sourceNote": "Reuters 北京时间12月3日14:08报道；这是闭门问询后的新公开说法。",
+          "publishedAt": "2026-12-03T14:08:28+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-12",
+          "category": "开源研究",
+          "title": "AscendInfraBench 公布9个编码智能体的昇腾测试",
+          "what": "作者在昇腾 NPU 上用24项任务评估9个编码智能体，共216次运行，每项限时2小时；任务覆盖预训练、强化学习训练和模型服务。",
+          "why": "代码产出只是第一关，能否在目标硬件上正确跑完训练和服务同样重要；结果不宜外推到所有芯片或生产系统。",
+          "sources": [
+            {
+              "name": "研究预印本",
+              "url": "https://arxiv.org/abs/2612.03065"
+            },
+            {
+              "name": "Hugging Face Papers",
+              "url": "https://huggingface.co/papers/2612.03065"
+            }
+          ],
+          "sourceNote": "预印本12月2日已提交；作者12月3日将该研究提交至 Hugging Face Papers。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-13",
+          "category": "国产开源",
+          "title": "ERNIE Research 更新 Beers 模型卡，补入预印本",
+          "what": "Beers 沿用预训练视觉语言模型的视觉编码器与语言骨干，在同一系统中处理图像理解、生成和编辑；ERNIE Research 在已公开的 SFT 模型卡中补入论文引文。",
+          "why": "研究尝试让同一视觉语言模型直接生成像素，而不用单独挂接扩散模型；论文所称的同规模性能优势仍属作者实验。",
+          "sources": [
+            {
+              "name": "ERNIE Research 模型卡",
+              "url": "https://huggingface.co/ernie-research/Beers-SFT"
+            },
+            {
+              "name": "版本记录",
+              "url": "https://huggingface.co/ernie-research/Beers-SFT/commits/main"
+            },
+            {
+              "name": "研究预印本",
+              "url": "https://arxiv.org/abs/2612.03216"
+            }
+          ],
+          "sourceNote": "预印本12月2日已提交；北京时间12月3日16:21更新引文，权重并非当日首发。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-14",
+          "category": "具身研究",
+          "title": "EmbodiVerse 用1000项任务测试143种机器人形态",
+          "what": "研究团队在仿真中纳入1000项任务、143种机器人形态，测试形态变化、配置信息缺失及传感器或执行器故障时的表现。",
+          "why": "比只测固定机械臂更贴近开放环境；仿真测试仍不能替代真实机器上的安全和可靠性验证。",
+          "sources": [
+            {
+              "name": "EmbodiVerse 预印本",
+              "url": "https://arxiv.org/abs/2612.04362"
+            }
+          ],
+          "sourceNote": "arXiv 首稿北京时间12月3日02:59提交。",
+          "publishedAt": "2026-12-03T02:59:55+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-15",
+          "category": "融资",
+          "title": "Aikido Security 获3.7亿美元 C 轮融资",
+          "what": "比利时网络安全企业 Aikido Security 宣布融资3.7亿美元，由 PSG 领投，本轮估值40亿美元。",
+          "why": "资金将支持软件安全检测和修复等防御产品；融资金额、估值和产品效果是不同指标。",
+          "sources": [
+            {
+              "name": "Aikido Security",
+              "url": "https://www.aikido.dev/blog/funding-series-c"
+            },
+            {
+              "name": "公司新闻稿",
+              "url": "https://www.globenewswire.com/news-release/2026/12/03/3415108/0/en/aikido-security-raises-370m-at-4b-valuation-to-advance-autonomous-cybersecurity-defense.html"
+            }
+          ],
+          "sourceNote": "公司新闻稿北京时间12月4日00:54发布。",
+          "publishedAt": "2026-12-04T00:54:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-16",
+          "category": "AI人物发言",
+          "title": "Jensen Huang：智能体能力与安全不必二选一",
+          "what": "NVIDIA CEO Jensen Huang 在 GTC 华盛顿站的智能体安全座谈中主张，继续提升能力可以和部署安全措施并行。",
+          "why": "这是他在产业圆桌上的判断，与国会证词是两个场合；不能据此认定某套安全措施已经在全部部署中有效。",
+          "sources": [
+            {
+              "name": "NVIDIA GTC 官方纪要",
+              "url": "https://blogs.nvidia.com/gtc-washington-dc-2026-news/"
+            }
+          ],
+          "sourceNote": "NVIDIA 会场报道于北京时间12月3日03:50发布。",
+          "publishedAt": "2026-12-03T03:50:45+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-04-17",
+          "category": "AI人物发言",
+          "title": "NVIDIA 高管谈让数据中心按电网负荷调节",
+          "what": "NVIDIA 的 Warren Barkley 和 Vladimir Troy 在 GTC 华盛顿站将下一代数据中心比作可调光开关，主张在电网吃紧时减少用电、资源宽松时增加计算。",
+          "why": "算力中心可以考虑调度一部分非实时任务来配合电网；会场给出的是厂商方案思路，不是独立验证的节电成效。",
+          "sources": [
+            {
+              "name": "NVIDIA GTC 官方纪要",
+              "url": "https://blogs.nvidia.com/gtc-washington-dc-2026-news/"
+            }
+          ],
+          "sourceNote": "NVIDIA 会场报道于北京时间12月4日07:41发布。",
+          "publishedAt": "2026-12-04T07:41:53+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-04-18",
+          "category": "算力传闻",
+          "title": "未证实：Meta 据报接近租用约375兆瓦 TPU 算力",
+          "what": "据 Bloomberg 报道，Meta 与 Crux AI 洽谈租赁约375兆瓦基于 Google TPU 的算力，期限约五年。The Information 与 DCD 跟进的是同一报道。",
+          "why": "若交易落定，Meta 将增加一条大规模算力来源；谈判阶段不足以确认签约，兆瓦也不是芯片数量。",
+          "sources": [
+            {
+              "name": "The Information",
+              "url": "https://www.theinformation.com/briefings/meta-said-near-deal-lease-tpus-google-blackstone-venture"
+            },
+            {
+              "name": "DCD",
+              "url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/"
+            }
+          ],
+          "sourceNote": "The Information 于北京时间12月3日08:29跟进；DCD 报道称，相关公司未确认交易。",
+          "publishedAt": "2026-12-03T08:29:00+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-04-19",
+          "category": "自研芯片",
+          "title": "未证实：OpenAI 据报洽谈 Jalapeño 芯片部署地点",
+          "what": "The Information 报道，OpenAI 正与 SB Energy 洽谈在得克萨斯州奥斯汀附近的数据中心部署代号 Jalapeño 的推理芯片。",
+          "why": "谈判或影响自研芯片的首批大规模部署；目前未见企业公布签约、投运时间或装机规模。",
+          "sources": [
+            {
+              "name": "The Information",
+              "url": "https://www.theinformation.com/articles/openai-talks-put-jalapeno-ai-chips-sb-energy-data-center"
+            }
+          ],
+          "sourceNote": "在本期来源扫查中核到有署名报道，未获当事方确认；不作已部署报道。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期15条已核实新闻、2条人物发言、2条未证实消息。厂商测试、规划与第三方报道分别标注。"
+    },
     {
       "id": "2026-12-03",
       "date": "2026-12-03",
