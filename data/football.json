@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04 06:08",
+  "updatedAt": "2026-12-04 18:21",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-03",
+  "coverageEnd": "2026-12-04",
   "plans": [
     {
       "id": "20261102-0",
@@ -2235,6 +2235,74 @@
           "source": "https://www.ajax.nl/liveblogs/liveblog-ajax-fc-den-bosch-knvb-beker/",
           "handicap": -2,
           "finishedAt": "2026-12-04 05:52"
+        }
+      ]
+    },
+    {
+      "id": "20261204-0",
+      "date": "2026-12-04",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-04 18:20读取竞彩猫同页国内固定奖金；懂球帝复核四场编号、开赛和报价，足彩网复核场次。官方接口未返回可用表格，奖金原始更新时间、终端实时可售及首发未核实。",
+      "note": "组合乘积2.0418。德累斯顿周中杯赛且多人缺阵，但近三轮拿7分；巴黎联赛九连胜，图卢兹近九轮只输一场且有定位球威胁。预计两腿分别在北京时间12月5日03:30、05:45左右结束。开球延迟、伤停补时和延期可改变预计时间。",
+      "legs": [
+        {
+          "number": "周五002",
+          "home": "比勒费尔德",
+          "away": "德累斯顿迪纳摩",
+          "pick": "主胜",
+          "odds": 1.66,
+          "score": null,
+          "kickoff": "2026-12-05 01:30",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周五008",
+          "home": "图卢兹",
+          "away": "巴黎圣日耳曼",
+          "pick": "客胜",
+          "odds": 1.23,
+          "score": null,
+          "kickoff": "2026-12-05 03:45",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261204-1",
+      "date": "2026-12-04",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-04 18:20读取竞彩猫同页国内固定奖金；懂球帝复核四场编号、开赛和报价，足彩网复核场次。官方接口未返回可用表格，奖金原始更新时间、终端实时可售及首发未核实。",
+      "note": "组合乘积2.1406。维京仍有争冠机会，莫尔德近两负均对阵前四；阿尔梅勒城连续21个联赛客场进球，但周中踢了杯赛，奥斯主场有反制能力。预计两腿分别在北京时间12月5日04:00、05:00左右结束。开球延迟、伤停补时和延期可改变预计时间。",
+      "legs": [
+        {
+          "number": "周五003",
+          "home": "莫尔德",
+          "away": "维京",
+          "pick": "客胜",
+          "odds": 1.54,
+          "score": null,
+          "kickoff": "2026-12-05 02:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周五005",
+          "home": "奥斯",
+          "away": "阿尔梅勒城",
+          "pick": "客胜",
+          "odds": 1.39,
+          "score": null,
+          "kickoff": "2026-12-05 03:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
         }
       ]
     }
