@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05 06:12",
+  "updatedAt": "2026-12-05 18:27",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-04",
+  "coverageEnd": "2026-12-05",
   "plans": [
     {
       "id": "20261102-0",
@@ -2313,6 +2313,74 @@
           ],
           "kickoff": "2026-12-05 03:00",
           "source": "https://www.voetbalkrant.com/nederland/eerste-divisie/2026-2027/kalender/speeldag-18/fc-oss/almere-city",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261205-0",
+      "date": "2026-12-05",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-05 18:26读取竞彩猫同页国内参考奖金；足彩网、懂球帝复核场次与开赛时间。官方接口未返回可核验奖金，官方更新时间、终端实时可售与首发未核实。",
+      "note": "组合乘积1.9817。莱比锡本季前5个联赛主场全胜、进23球；美因茨曾在该球场取胜。维拉联赛9场不败，水晶宫7连败，但维拉近5次联赛对水晶宫无胜。预计分别于北京时间12月6日00:30、01:00结束，开球延迟、补时或延期可改变预计时间。",
+      "legs": [
+        {
+          "number": "周六008",
+          "home": "RB莱比锡",
+          "away": "美因茨",
+          "pick": "主胜",
+          "odds": 1.33,
+          "score": null,
+          "kickoff": "2026-12-05 22:30",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周六015",
+          "home": "阿斯顿维拉",
+          "away": "水晶宫",
+          "pick": "主胜",
+          "odds": 1.49,
+          "score": null,
+          "kickoff": "2026-12-05 23:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261205-1",
+      "date": "2026-12-05",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-05 18:26读取竞彩猫同页国内参考奖金；足彩网、懂球帝复核场次与开赛时间。官方接口未返回可核验奖金，官方更新时间、终端实时可售与首发未核实。",
+      "note": "组合乘积1.9932。弗赖堡上轮2:2战平莱比锡，本季开局为队史最佳；霍芬海姆并非没有拿分能力。国际米兰两胜热那亚；弗洛西诺内高位逼抢突出，国米下周欧冠客战，存在轮换及平局风险。预计分别于北京时间12月6日00:30、03:00结束，开球延迟、补时或延期可改变预计时间。",
+      "legs": [
+        {
+          "number": "周六011",
+          "home": "弗赖堡",
+          "away": "霍芬海姆",
+          "pick": "主胜",
+          "odds": 1.51,
+          "score": null,
+          "kickoff": "2026-12-05 22:30",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周六017",
+          "home": "弗洛西诺内",
+          "away": "国际米兰",
+          "pick": "客胜",
+          "odds": 1.32,
+          "score": null,
+          "kickoff": "2026-12-06 01:00",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
