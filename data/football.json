@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06 01:26",
+  "updatedAt": "2026-12-06 03:20",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-05",
   "plans": [
@@ -2372,9 +2372,12 @@
           "away": "霍芬海姆",
           "pick": "主胜",
           "odds": 1.51,
-          "score": null,
+          "score": [
+            1,
+            1
+          ],
           "kickoff": "2026-12-05 22:30",
-          "source": "",
+          "source": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/12/sport-club-freiburg-vs-tsg-hoffenheim/liveticker",
           "handicap": null,
           "finishedAt": null
         },
@@ -2384,9 +2387,12 @@
           "away": "国际米兰",
           "pick": "客胜",
           "odds": 1.32,
-          "score": null,
+          "score": [
+            4,
+            4
+          ],
           "kickoff": "2026-12-06 01:00",
-          "source": "",
+          "source": "https://www.digisport.ro/fotbal/serie-a/frosinone-inter-4-4-meci-antologic-echipa-lui-cristi-chivu-a-revenit-de-la-1-4-la-pauza-4642791",
           "handicap": null,
           "finishedAt": null
         }
