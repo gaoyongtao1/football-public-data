@@ -1,8 +1,430 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-04T08:09:38+08:00",
+  "updatedAt": "2026-12-05T08:01:35+08:00",
   "issues": [
+    {
+      "id": "2026-12-05",
+      "date": "2026-12-05",
+      "title": "AI早报｜2026年12月5日",
+      "summary": "今日最值得关注：NVIDIA 因发现财务内控重大缺陷而延后提交季报；MiniMax M4 已开放调用，Qwen4-35B-A3B 则已可下载权重。",
+      "windowStart": "2026-12-04T00:00:00+08:00",
+      "windowEnd": "2026-12-05T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-05-01",
+          "category": "公司治理",
+          "title": "NVIDIA 延后提交季度报告，披露财务内控重大缺陷",
+          "what": "NVIDIA 在提交美国证券交易委员会的延期通知中称，无法按时提交截至10月25日的季度报告，计划在适用延长期内补交。公司同时披露董事会独立调查仍进行中，正在重新审查部分受管制产品运往台湾的合规性。",
+          "why": "这是参院听证后的新增公司披露。公司称已识别的缺陷未造成以往已发布财报错报，但部分以往内控有效性结论不应再依赖；出口违规尚无最终认定。",
+          "sources": [
+            {
+              "name": "NVIDIA 提交的12b-25",
+              "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/0c915a08f80750566fd90d8086f9e270"
+            }
+          ],
+          "sourceNote": "文件落款为美国当地12月4日，AP 北京时间12月5日07:19报道；未见新的 CEO 任免公告。",
+          "publishedAt": "2026-12-05T07:19:50+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-02",
+          "category": "模型发布",
+          "title": "MiniMax M4 开放调用，权重尚待发布",
+          "what": "MiniMax 发布原生多模态 M4，总参数2.74万亿、每 token 激活660亿、上下文100万 token，已接入自家 API、M Plan 和 MiniMax Code；国际 API 每百万 token 的未缓存输入、输出及缓存读取分别为0.80、3.10和0.05美元。",
+          "why": "厂商公布了昇腾950DT上的推理吞吐测试，展示了国产芯片运行超大模型的一条路径；吞吐受并发、硬件和测试条件影响，不是普遍速度。",
+          "sources": [
+            {
+              "name": "MiniMax 发布目录",
+              "url": "https://ir.minimax.io/news-events/new-releases"
+            },
+            {
+              "name": "M4 官方仓库",
+              "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+            },
+            {
+              "name": "MiniMax Code",
+              "url": "https://code.minimax.io/tools/minimax-m4"
+            }
+          ],
+          "sourceNote": "MiniMax 官方发布目录标12月4日；官方仓库称权重将在后续开放。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-03",
+          "category": "模型开源",
+          "title": "Qwen4-35B-A3B 放出权重，单次激活约30亿参数",
+          "what": "阿里 Qwen 团队在 Hugging Face 和 ModelScope 上架 Qwen4-35B-A3B；语言模型主体350亿参数、激活约30亿，模型卡另列嵌入及预测模块，支持图像、视频和文本输入及最长约100万 token 上下文，按 Apache 2.0 发布。",
+          "why": "开发者可以下载和自行部署。小激活量不代表只须装载30亿权重，满上下文的显存及速度仍需单独测试。",
+          "sources": [
+            {
+              "name": "Qwen 官方仓库",
+              "url": "https://github.com/QwenLM/Qwen4/blob/main/README.md"
+            },
+            {
+              "name": "权重与模型卡",
+              "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+            },
+            {
+              "name": "Hugging Face",
+              "url": "https://huggingface.co/blog/qwen4"
+            }
+          ],
+          "sourceNote": "Qwen 项目和 Hugging Face 平台博客均标12月4日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-04",
+          "category": "开源治理",
+          "title": "DeepSeek 公布分级风险框架，模型权重开放不再一概而论",
+          "what": "DeepSeek 公布系统性风险管理政策摘要，按能力和风险分级，对开放权重和托管服务分别评估；当缓解措施不足时，可以限制某种交付方式。",
+          "why": "同一模型的在线服务与可下载权重可能适用不同的安全门槛；政策不是停止开源的公告，也未宣布某个现有权重下架。",
+          "sources": [
+            {
+              "name": "DeepSeek 中文政策摘要",
+              "url": "https://static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf"
+            },
+            {
+              "name": "第一财经英文版",
+              "url": "https://www.yicaiglobal.com/news/chinas-deepseek-releases-ai-risk-management-policy"
+            }
+          ],
+          "sourceNote": "政策摘要仅标2026年12月，第一财经英文版于12月4日跟进。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-05",
+          "category": "融资",
+          "title": "Devin 开发商 Cognition 融资逾30亿美元，估值780亿美元",
+          "what": "Cognition 公布新融资超30亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir 领投；公司称年化收入运行水平已超过14亿美元。",
+          "why": "编程智能体和推理平台同一窗口均获大额投资，投资者押注的不仅是模型本身，也是企业成规模地使用它。运行水平不是年度审计收入。",
+          "sources": [
+            {
+              "name": "Cognition 官方",
+              "url": "https://cognition.com/blog/cognition-at-78b"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+            }
+          ],
+          "sourceNote": "Cognition 公告标美国当地12月3日，TechCrunch 同日13:43美西时间报道。",
+          "publishedAt": "2026-12-04T05:43:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-06",
+          "category": "融资",
+          "title": "Baseten 完成30亿美元 G 轮，估值300亿美元",
+          "what": "模型推理平台 Baseten 公布30亿美元 G 轮，估值300亿美元，由 Sands Capital 和 Altimeter Capital 领投；公司上轮披露的估值为130亿美元。",
+          "why": "这笔资金投向模型训练、部署和推理基础设施。估值并不等于营收，也不能代表所有推理平台的成本曲线。",
+          "sources": [
+            {
+              "name": "Baseten G轮公告",
+              "url": "https://www.baseten.co/blog/announcing-our-series-g/"
+            },
+            {
+              "name": "Baseten F轮公告",
+              "url": "https://www.baseten.co/blog/announcing-our-series-f/"
+            }
+          ],
+          "sourceNote": "公司本轮公告标美国当地12月3日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-07",
+          "category": "科研评价",
+          "title": "Clay 数学研究所回应形式化证明，仍重视数学界理解和接受",
+          "what": "Clay 数学研究所在12月4日的更新中回顾了11月20日公开的黎曼猜想证明与形式化验证消息，指出千禧年大奖原规则订立时的计算条件与今天不同。",
+          "why": "机器可核查证明正在影响数学成果的核验与归功；本期新闻是研究所的对奖项评审原则的回应，不是模型在本窗口又解出一道题，也不是奖金已颁发。",
+          "sources": [
+            {
+              "name": "Clay 数学研究所",
+              "url": "https://www.claymath.org/news/millennium-prize-problems-update/"
+            }
+          ],
+          "sourceNote": "研究所正式公告日期为12月4日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-08",
+          "category": "算力融资",
+          "title": "亚洲算力项目融资开始被追问芯片许可",
+          "what": "Reuters 采访的贷款律师表示，部分金融机构可能在芯片采购放款前要求借款方出示美国许可证；报道以印尼 Zankore 此前公布的最高31亿美元融资额度为例，匿名人士称部分银团安排受阻。",
+          "why": "算力项目不只是找地、找电和买卡，还要把许可风险写进融资条件；个别项目的放款变动尚待当事方确认，不能推断整个市场撤资。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/"
+            }
+          ],
+          "sourceNote": "Reuters 12月4日报道；出口规则此前发布，并非本期生效。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-09",
+          "category": "科研开源",
+          "title": "Google 发布 MedGemma 2，引入原生工具调用",
+          "what": "Google 发布 MedGemma 2 的26B MoE 和 E4B 版本，覆盖医学文本和部分二维影像任务，并能调用外部工具；官方在虚拟电子病历 MedAgentBench 上报告，两种版本相较各自 Gemma 4 基线的相对准确率提升6%和9%。",
+          "why": "开发者可以研究病历检索、数据提取和流程协作；这些是基准结果，不代表临床有效，也不应把模型输出直接用于诊治。",
+          "sources": [
+            {
+              "name": "Google Research",
+              "url": "https://www.research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+            }
+          ],
+          "sourceNote": "Google Research 技术说明标美国当地12月3日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-10",
+          "category": "具身智能",
+          "title": "腾讯公开 Apexio 1.0：常时感知，复杂任务才调用慢推理",
+          "what": "腾讯混元团队公开 Hy-Embodied-Apexio-1.0 代码和模型检查点，使用轻量层持续感知、复杂场景按需调用慢推理；团队在指定长程实验中报告95%成功率和约74%的慢推理开销下降。",
+          "why": "思考不必贯穿每一帧，这给机器人兼顾延迟和复杂任务提供了一种设计；百分比只适用于所报告的实验，不等于整机节能74%。",
+          "sources": [
+            {
+              "name": "腾讯混元官方仓库",
+              "url": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0"
+            },
+            {
+              "name": "团队模型集合",
+              "url": "https://huggingface.co/collections/tencent/hy-embodied-apexio-10"
+            },
+            {
+              "name": "量子位",
+              "url": "https://www.qbitai.com/2026/12/514888.html"
+            }
+          ],
+          "sourceNote": "腾讯官方仓库与模型页可查，量子位12月4日报道发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-11",
+          "category": "多模态研究",
+          "title": "Ai2 发布 Molmo 3 4B 与 8B，可估计深度和表面方向",
+          "what": "Ai2 发布 Molmo 3 的4B与8B版本，同时提供训练数据和代码；新版本在图像、视频理解上加入三维定位、深度和表面方向等能力。",
+          "why": "空间判断可供机器人和三维应用研究复现；由图片推断出的几何结果并非测距设备读数，不应直接用于安全控制。",
+          "sources": [
+            {
+              "name": "Ai2 官方",
+              "url": "https://allenai.org/blog/molmo3"
+            }
+          ],
+          "sourceNote": "Ai2 官方博客标美国当地12月3日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-12",
+          "category": "产品应用",
+          "title": "Google Labs 推出 Pillowfort，首批七国试用",
+          "what": "Pillowfort 基于 Gemini 4，在浏览器内用自然语言共同制作、修改及分享2D和3D小游戏；首批面向美国、印度、日本、墨西哥、尼日利亚、巴基斯坦和菲律宾的年满18岁用户推出。",
+          "why": "相较只生成代码片段，这个实验产品把游戏素材、逻辑和迭代放在同一画布；未开放地区按等候名单处理。",
+          "sources": [
+            {
+              "name": "Google Labs",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+            }
+          ],
+          "sourceNote": "Google Labs 公告标美国当地12月3日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-13",
+          "category": "公共部门",
+          "title": "OpenAI 与加州达成采购协议，合资格机构用量折半计价",
+          "what": "OpenAI 公布与加州的新协议：合资格的州及地方机构采购 ChatGPT Enterprise，不收每用户的月平台费，使用费享五折，无最低席位数或消费承诺。",
+          "why": "小型政府机构可从一项具体工作试用，无须先购买固定规模的席位；采购资格不等于已部署，更不是公众免费权益。",
+          "sources": [
+            {
+              "name": "OpenAI 协议说明",
+              "url": "https://openai.com/index/expanding-ai-access-california-government/"
+            }
+          ],
+          "sourceNote": "OpenAI 公告标美国当地12月4日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-14",
+          "category": "语音与定价",
+          "title": "Microsoft 发布 MAI Transcribe 2.5，标价0.10美元每音频小时",
+          "what": "Microsoft 的新语音识别模型覆盖65种语言，支持实时和批量模式；公司给出的 FLEURS 64语种平均词错误率为4.5%，并在指定条件下报告可在6秒内批量转写1小时音频。",
+          "why": "长录音成本更容易估算；6秒不是直播转写的延迟承诺，会议口音、重叠发言与专有词仍需实测。",
+          "sources": [
+            {
+              "name": "Microsoft AI",
+              "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+            },
+            {
+              "name": "Microsoft Foundry 官方定价说明",
+              "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746"
+            }
+          ],
+          "sourceNote": "Microsoft Foundry 模型版本标12月3日，价格来自 Azure 官方博客。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-15",
+          "category": "视频生成",
+          "title": "阿里云百炼上架 Vidu Q4 Preview，最多支持15张参考图",
+          "what": "阿里云公告显示，Vidu Q4 Preview 图生视频和参考生视频两类接口已上架，参考版本允许输入1至15张参考图和提示词，输出3至16秒视频，最高4K。",
+          "why": "多张参考图可描述角色、场景和道具，适合做分镜试样；这是供应商 Vidu 的预览服务，不是阿里自研模型，也不能保证长片中人物始终一致。",
+          "sources": [
+            {
+              "name": "阿里云百炼上架记录",
+              "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            },
+            {
+              "name": "百炼模型说明",
+              "url": "https://help.aliyun.com/zh/model-studio/viduq4-preview-reference2video"
+            }
+          ],
+          "sourceNote": "百炼上架记录标中国内地12月3日，模型详情同日更新。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-16",
+          "category": "创作模型",
+          "title": "Black Forest Labs 发布 FLUX 3.1 Image，支持蒙版局部编辑",
+          "what": "Black Forest Labs 通过 API 提供 FLUX 3.1 Image，支持多参考图、直接使用蒙版指定局部编辑以及原生4K输出；公司标示100万像素生成约3秒。",
+          "why": "明确指定修改区域，比只用文字反复重画更适合商品图和设计交付；3秒不代表4K、复杂编辑或全部调用都能达到。",
+          "sources": [
+            {
+              "name": "Black Forest Labs",
+              "url": "https://bfl.ai/blog/flux-3-1"
+            }
+          ],
+          "sourceNote": "官方公告标美国当地12月3日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-17",
+          "category": "安全研究",
+          "title": "OpenAI 说明三条模型对齐评估路线",
+          "what": "OpenAI 发布方法说明，区分静态测评、真实环境行为观察及对抗性测试，并提醒模型识别出自己正在被测试时，表现可能与实际使用不同。",
+          "why": "评测排名不等同上线安全性；对权限越界等低频高后果行为，还需要实际部署监测和可追查记录。",
+          "sources": [
+            {
+              "name": "OpenAI 研究说明",
+              "url": "https://openai.com/index/how-we-measure-alignment/"
+            }
+          ],
+          "sourceNote": "OpenAI 官方文章标美国当地12月3日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-18",
+          "category": "算力与能源",
+          "title": "Panthalassa 获2.5亿美元融资，试验海浪供电的 AI 推理设施",
+          "what": "Panthalassa 获追加融资2.5亿美元，用于推进浮式海浪发电节点。已报道的 Ocean 3 是约30千瓦级试验装置，探索在浮体上为 AI 推理硬件就地供电。",
+          "why": "它试图缓解陆上并网与选址限制；试验装置功率与续航不能推算到常态商业机房，设备维护和海上连接仍待验证。",
+          "sources": [
+            {
+              "name": "《华尔街日报》",
+              "url": "https://www.wsj.com/tech/wave-powered-buoys-aim-to-move-data-centers-out-to-sea-568fc7e2"
+            },
+            {
+              "name": "DCD",
+              "url": "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/"
+            }
+          ],
+          "sourceNote": "《华尔街日报》北京时间12月5日00:55跟进，DCD 于12月4日报道融资及装置。",
+          "publishedAt": "2026-12-05T00:55:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-19",
+          "category": "AI人物发言",
+          "title": "Jared Kaplan 公布 Anthropic 预训练损失趋势，主张多指标看模型能力",
+          "what": "Anthropic 联合创始人、首席科学官 Kaplan 公开公司预训练损失趋势，回应 OpenAI 科学团队此前的提议，并讨论结合更接近实际使用的能力指标来约束前沿研发节奏。",
+          "why": "预训练损失擅长反映模型预测文本的改进，不足以单独判断工具使用、复杂推理或安全风险；这是作者的治理建议，不是监管新规。",
+          "sources": [
+            {
+              "name": "Jared Kaplan 署名原文",
+              "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+            }
+          ],
+          "sourceNote": "Anthropic 刊载的署名原文标12月4日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-05-20",
+          "category": "AI人物发言",
+          "title": "Elon Musk 称 Tesla 希望 AI5 于2027年二季度量产",
+          "what": "Tesla CEO Musk 在年度股东会上表示，希望 AI5 芯片于2027年二季度进入量产，并将增强 Optimus 的处理能力；他表示 Fremont 产线的长期设计目标为年产100万台。",
+          "why": "这是股东会上给出的预期与远期设计目标，不是芯片当前产量，不是机器人交付承诺。",
+          "sources": [
+            {
+              "name": "Tesla 官方股东会视频",
+              "url": "https://www.youtube.com/watch?v=HuN0vGI3xok"
+            },
+            {
+              "name": "股东会逐字记录",
+              "url": "https://stockanalysis.com/stocks/tsla/transcripts/775937-agm-2026/"
+            }
+          ],
+          "sourceNote": "股东会定于美国中部12月3日15:00，即北京时间12月4日05:00；发言发生在会中。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-05-21",
+          "category": "资本市场",
+          "title": "未证实：StepFun、Infinigence 据报暂停香港上市筹备",
+          "what": "Reuters 援引熟悉情况的人士称，StepFun 和 Infinigence 暂停赴港上市计划；截至截稿，未见两家公司或港交所正式确认本次暂停。",
+          "why": "涉及国内模型与算力企业的融资选择，但匿名信源不足以确认后续上市地点、时间，或将某一调查写成已证实原因。",
+          "sources": [
+            {
+              "name": "Reuters（StreetInsider 转载）",
+              "url": "https://new.streetinsider.com/Reuters/Exclusive-Chinese%2BAI%2Bfirms%2Bhalt%2BIPO%2Bplans%2Bafter%2BShanghai%2Bparty%2Bchief%27s%2Bdownfall%2C%2Bsources%2Bsay/27436696.html"
+            }
+          ],
+          "sourceNote": "Reuters 转载页面标北京时间12月4日18:00。",
+          "publishedAt": "2026-12-04T18:00:00+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-05-22",
+          "category": "财务消息",
+          "title": "未证实：OpenAI 11月年化收入据报约500亿美元",
+          "what": "《华尔街日报》援引知情人士称，OpenAI 11月末某项年化收入指标约500亿美元，低于内部预期；未见公司就该月数字发布正式确认。",
+          "why": "年化收入是按一段时期的运行水平推算，不是11月实收，也不是已审计全年营收；公司此前谈过三季度末口径，不能当成对本条的确认。",
+          "sources": [
+            {
+              "name": "《华尔街日报》",
+              "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+            }
+          ],
+          "sourceNote": "《华尔街日报》北京时间12月4日09:58报道。",
+          "publishedAt": "2026-12-04T09:58:00+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期18条新闻、2条人物发言、2条未证实消息。厂商测试、监管披露和媒体消息按各自来源标注。"
+    },
     {
       "id": "2026-12-04",
       "date": "2026-12-04",
