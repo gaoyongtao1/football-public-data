@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06 18:20",
+  "updatedAt": "2026-12-07 00:19",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-06",
   "plans": [
@@ -2412,11 +2412,14 @@
           "away": "坎布尔",
           "pick": "主胜",
           "odds": 1.4,
-          "score": null,
+          "score": [
+            2,
+            1
+          ],
           "kickoff": "2026-12-06 19:15",
-          "source": "",
+          "source": "https://nos.nl/liveblog/2642533-ajax-klimt-naar-tweede-plaats-na-nederlaag-twente-ado-excelsior-afgelast",
           "handicap": null,
-          "finishedAt": null
+          "finishedAt": "2026-12-06 21:31"
         },
         {
           "number": "周日009",
@@ -2424,11 +2427,14 @@
           "away": "特温特",
           "pick": "客胜",
           "odds": 1.36,
-          "score": null,
+          "score": [
+            3,
+            2
+          ],
           "kickoff": "2026-12-06 21:30",
-          "source": "",
+          "source": "https://nos.nl/liveblog/2642533-ajax-klimt-naar-tweede-plaats-na-nederlaag-twente-ado-excelsior-afgelast",
           "handicap": null,
-          "finishedAt": null
+          "finishedAt": "2026-12-06 23:33"
         }
       ]
     },
