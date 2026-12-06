@@ -1,8 +1,302 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-05T08:01:35+08:00",
+  "updatedAt": "2026-12-06T08:08:20+08:00",
   "issues": [
+    {
+      "id": "2026-12-06",
+      "date": "2026-12-06",
+      "title": "AI早报｜2026年12月6日",
+      "summary": "今日最值得关注：OpenAI 与 Anthropic 将自身系统的后量子密码迁移提前至2027年上半年；OpenAI 同时发布一份待独立核验的四维拓扑预印本。",
+      "windowStart": "2026-12-05T00:00:00+08:00",
+      "windowEnd": "2026-12-06T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-06-01",
+          "category": "安全治理",
+          "title": "OpenAI 与 Anthropic 确认加密研究发现，提前迁移",
+          "what": "两家公司称，测试未发布模型时分别发现部分现有加密体系的弱点，已报告美国政府，并将自身系统的后量子密码迁移目标提前至2027年上半年，关键系统更早。",
+          "why": "公司称发现不影响 NIST 后量子标准、不构成即时公共威胁，未公开技术细节；此次确认不能解读为所有互联网加密已失效。",
+          "sources": [
+            {
+              "name": "OpenAI联合声明",
+              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+            },
+            {
+              "name": "Anthropic联合声明",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+            }
+          ],
+          "sourceNote": "公司声明标12月5日；美联社于北京时间12月6日05:25报道。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-06-02",
+          "category": "科研进展",
+          "title": "OpenAI 发布预印本，称构造出四维光滑庞加莱猜想的反例",
+          "what": "OpenAI 的数学仓库发布预印本及配套 Lean 材料，提出存在与标准四维球面同伦等价、却不是同一光滑类型的四维球面。",
+          "why": "已确认的是材料公开和作者提出的结论，不能替代独立数学审查；也不是推翻已解决的三维庞加莱猜想。",
+          "sources": [
+            {
+              "name": "OpenAI数学仓库",
+              "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md"
+            },
+            {
+              "name": "Lean文件索引",
+              "url": "https://github.com/openai/math/blob/main/lean/docs/381.md"
+            }
+          ],
+          "sourceNote": "预印本标12月4日版，GitHub 合并提交为北京时间12月5日09:03；未将稿件结论视为定论。",
+          "publishedAt": "2026-12-05T09:03:54+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-06-03",
+          "category": "模型评测",
+          "title": "ARC Prize 公布年度赛果，4队跨过85%",
+          "what": "ARC Prize 公布，4支队伍在受 Kaggle 算力约束、禁用互联网的 ARC-AGI-2 隐藏评测中超过85%，Yi-Chia Chen 团队以91.3%居首，获奖方案公开。",
+          "why": "赛果说明在固定条件下可以复现的求解方法进步明显，不是通用智能达标；比赛成绩也不应与不限算力的榜单直接混比。",
+          "sources": [
+            {
+              "name": "ARC Prize分析",
+              "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
+            },
+            {
+              "name": "官方获奖名单",
+              "url": "https://arcprize.org/competitions/2026"
+            },
+            {
+              "name": "当日早间核查记录",
+              "url": "https://hiddenagi.com/reports/2026-12-04-analysis.html"
+            }
+          ],
+          "sourceNote": "主办方标美国12月4日；当天美西08:01的独立查阅记录显示当时尚未张榜。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-06-04",
+          "category": "硬件算力",
+          "title": "TSMC 亚利桑那第五座晶圆厂动土，AMD 公布后续生产计划",
+          "what": "TSMC 宣布启动第五座晶圆厂及南方园区建设；AMD 同场表示，拟在当地扩大第六代 EPYC 的 N2 生产，未来高性能产品计划使用 A14。",
+          "why": "先进制程和配套封装更靠近美国客户，但动土、路线图与实际量产是三个阶段，不能把新增产能视为已交付。",
+          "sources": [
+            {
+              "name": "TSMC公告",
+              "url": "https://pr.tsmc.com/chinese/news/3358"
+            },
+            {
+              "name": "AMD公告",
+              "url": "https://newsroom.amd.com/news/amd-tsmc-build-future-advanced-computing-america/"
+            }
+          ],
+          "sourceNote": "典礼为亚利桑那当地12月4日，台积电中文新闻稿附件标12月5日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-06-05",
+          "category": "公司治理",
+          "title": "NVIDIA 合规团队出现新披露，季报仍待补交",
+          "what": "Business Insider 根据听证及公司信息报道，NVIDIA 已组建 GINS 团队研判国家安全相关风险，团队负责人将向 CEO Jensen Huang 汇报；新设首席合规官职位则向 CEO 和董事会汇报。",
+          "why": "两条汇报线不同；这是前一期季报延期之后的组织信息补充，不是 CEO 再次变动，也不代表内部调查已结束。",
+          "sources": [
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/nvidia-gins-team-to-confront-chip-smuggling-2026-12"
+            },
+            {
+              "name": "NVIDIA提交SEC的延期通知",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+            }
+          ],
+          "sourceNote": "报道为北京时间12月5日18:00；未披露 GINS 团队负责人姓名及规模，季报延期见 SEC。",
+          "publishedAt": "2026-12-05T18:00:01+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-06-06",
+          "category": "模型评测",
+          "title": "MiniMax M4 第三方测试：47分，平均每任务1.74美元",
+          "what": "Artificial Analysis 给 MiniMax M4 的综合智能指数为47，测试加权平均每任务成本1.74美元、耗时16.6分钟。",
+          "why": "单价较低不意味着工作更快；对实际采购更有用的是任务成功率、耗时和整项成本，在自己的数据上应重新测量。",
+          "sources": [
+            {
+              "name": "Artificial Analysis模型页",
+              "url": "https://artificialanalysis.ai/zh/models/minimax-m4"
+            },
+            {
+              "name": "IT之家评测报道",
+              "url": "https://m.ithome.com/html/1037451.htm"
+            }
+          ],
+          "sourceNote": "北京时间12月5日15:28的报道交叉核对榜单；本次新增是第三方结果，不重复计算模型首发。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-06-07",
+          "category": "推理研究",
+          "title": "Google 研究尝试仅凭问答对训练推理模型",
+          "what": "Google Research 解读此前公开的 Commitment tuning，以一个参数在两类训练目标间调节，报告模型在其文本问答实验中不依赖人工标注的推理过程也能学到多步推理。",
+          "why": "可能降低部分任务的过程标注负担；实验范围是文本问答，不能外推到机器人或其他跨模态场景。",
+          "sources": [
+            {
+              "name": "Google Research原文",
+              "url": "https://www.research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+            },
+            {
+              "name": "文章分发记录",
+              "url": "https://chronicle.tinycrafts.ai/daily/2026-12-04/"
+            }
+          ],
+          "sourceNote": "Google Research 博客标12月4日；分发记录为北京时间12月5日00:05，本期新增是官方解读。",
+          "publishedAt": "2026-12-05T00:05:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-06-08",
+          "category": "算力建设",
+          "title": "中国电信在腾冲发布词元调度等算力项目",
+          "what": "中国电信在腾冲绿色能源论坛发布算电协同、算力节点和词元调度平台等成果，清华大学同时发布“能源大脑”研究计划。",
+          "why": "算力项目开始把电力条件和模型服务调度放在一起考虑；现场发布并不等于所有项目已量产运营。",
+          "sources": [
+            {
+              "name": "新华网云南频道",
+              "url": "https://www.yn.news.cn/20261205/a219a7e7eca740418197e55c5404e55c/c.html"
+            }
+          ],
+          "sourceNote": "12月5日论坛发布；新华网北京时间16:27报道。",
+          "publishedAt": "2026-12-05T16:27:58+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-06-09",
+          "category": "内容平台",
+          "title": "YouTube 开始把完全由 AI 生成的歌曲排除出订阅分成",
+          "what": "YouTube 称正逐步将完全由 AI 生成的歌曲排除出音乐订阅收入分配，同时为自愿参加的艺人推出歌声仿冒识别工具。",
+          "why": "重点是全 AI 曲目的订阅分成，不宜扩写为所有 AI 辅助作品被下架或所有广告收入都被取消。",
+          "sources": [
+            {
+              "name": "YouTube公告",
+              "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+            },
+            {
+              "name": "音乐合作方披露说明",
+              "url": "https://support.google.com/youtube/answer/17124251"
+            }
+          ],
+          "sourceNote": "YouTube 公告网页元数据为北京时间12月5日05:40，未给出全部账户完成调整的日期。",
+          "publishedAt": "2026-12-05T05:40:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-06-10",
+          "category": "行业应用",
+          "title": "“知源”将大模型和面源污染机理模型结合",
+          "what": "新华网采访确认，中科院南京土壤所团队的“知源”已面向公众开放免费试用，大模型解析问题和规划任务，专用机理模型负责污染计算；团队称单个情景计算约7秒。",
+          "why": "比只让聊天模型写治理建议多了一道可核对计算；速度为团队口径，治理仍需结合当地观测。",
+          "sources": [
+            {
+              "name": "新华网江苏频道",
+              "url": "https://js.news.cn/20261205/653eb6ebab134a7c9584c27c1b528283/c.html"
+            }
+          ],
+          "sourceNote": "新华网12月5日报道开放试用；团队发布在12月4日，不把它写成本期首次发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-06-11",
+          "category": "办公产品",
+          "title": "ChatGPT 与 Codex 的输入建议结束测试",
+          "what": "OpenAI 更新日志称，个人 Pro 用户在支持地区可使用基于当前对话的下一条输入建议；符合条件的 Codex 桌面用户可在本地和 SSH 线程使用，个人 Pro 的云端等场景逐步扩展，Business 与 Enterprise 的适用范围仍为 Codex 桌面的本地和 SSH 线程。",
+          "why": "输入建议可以修改或不用，不会自动发出；生成建议本身不扣额度，发送消息仍按通常规则。",
+          "sources": [
+            {
+              "name": "ChatGPT更新日志",
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+            },
+            {
+              "name": "ChatGPT Business变更日志",
+              "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes"
+            },
+            {
+              "name": "ChatGPT Enterprise变更日志",
+              "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes"
+            }
+          ],
+          "sourceNote": "OpenAI 更新日志标12月4日，公开变更跟踪于12月5日检出，具体推送时刻未公布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-06-12",
+          "category": "AI人物发言",
+          "title": "Sundar Pichai：Gemini 4 Neon API 累计逾100万亿 token",
+          "what": "Alphabet 与 Google CEO Sundar Pichai 在 X 称，Neon 的 API 调用量约两周跨过100万亿 token，并提到 Antigravity 日活较此前增长超过60%。",
+          "why": "这是企业自报的累计调用量和增长幅度，不是独立用户数、收入或模型质量结论；没有把三个账号转发当成三项证据。",
+          "sources": [
+            {
+              "name": "Pichai原帖",
+              "url": "https://x.com/sundarpichai/status/2129009868380279120"
+            },
+            {
+              "name": "公开发言存档",
+              "url": "https://zeitgraphs.com/stories/googles-gemini-neon-passes-100-trillion-api-tokens-in-two-weeks-af9515171389486d907c5cd8c5b73de7"
+            }
+          ],
+          "sourceNote": "北京时间12月5日08:28；原帖页面未直接打开，按可追溯原帖编号时间与公开存档交叉核对。",
+          "publishedAt": "2026-12-05T08:28:02+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-06-13",
+          "category": "AI人物发言",
+          "title": "朱文佳谈 Seed 训练路线：更看重自研反馈",
+          "what": "字节跳动大模型后训练负责人朱文佳在奖学金颁奖典礼谈到，团队不走依赖蒸馏迅速追赶的路线，理由之一是难以判断能力提升究竟来自预训练还是后续蒸馏数据。",
+          "why": "这是发言者对研发路线的解释，不是对所有版本训练数据来源的独立审计，也不是蒸馏技术普遍无效的结论。",
+          "sources": [
+            {
+              "name": "《科创板日报》演讲全文",
+              "url": "https://m.cls.cn/detail/2553933"
+            },
+            {
+              "name": "每日经济新闻",
+              "url": "https://www.nbd.com.cn/articles/2026-12-05/4669604.html"
+            }
+          ],
+          "sourceNote": "字节 Seed 公众号刊出演讲稿；《科创板日报》北京时间12月5日22:33刊载全文。",
+          "publishedAt": "2026-12-05T22:33:00+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-06-14",
+          "category": "监管消息",
+          "title": "未证实：欧委会或对两家 AI 实验室启动正式程序",
+          "what": "Bloomberg 援引知情人士称，欧委会可能就 OpenAI 与 Anthropic 测试中的安全事件启动正式程序；欧委会发言人表示目前仅索取信息，正在评估两家的答复。",
+          "why": "索取资料和正式立案是两个阶段；没有看到立案公告，不能把匿名消息写成已经立案或处罚。",
+          "sources": [
+            {
+              "name": "Bloomberg原报道",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+            },
+            {
+              "name": "Bloomberg授权全文",
+              "url": "https://www.livemint.com/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-11796409049280.html"
+            }
+          ],
+          "sourceNote": "Bloomberg 报道时间为北京时间12月5日01:58；未证实的是正式程序及其时间。",
+          "publishedAt": "2026-12-05T01:58:00+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期11条新闻、2条人物发言、1条未证实消息。扫查了 X、Facebook、微博和抖音的公开索引，未取得可比较的全平台热度数据，不报全网排名。"
+    },
     {
       "id": "2026-12-05",
       "date": "2026-12-05",
