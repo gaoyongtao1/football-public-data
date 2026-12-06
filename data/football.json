@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06 03:20",
+  "updatedAt": "2026-12-06 18:20",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-05",
+  "coverageEnd": "2026-12-06",
   "plans": [
     {
       "id": "20261102-0",
@@ -2393,6 +2393,74 @@
           ],
           "kickoff": "2026-12-06 01:00",
           "source": "https://www.digisport.ro/fotbal/serie-a/frosinone-inter-4-4-meci-antologic-echipa-lui-cristi-chivu-a-revenit-de-la-1-4-la-pauza-4642791",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261206-0",
+      "date": "2026-12-06",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-06 18:18读取第三方竞彩猫同页国内参考奖金；足彩网复核所选奖金、赛事编号及开赛时间。体彩官方奖金更新时间、终端实时可售与首发未核实。",
+      "note": "组合乘积1.9040。海伦芬各项赛事八连胜，但对手坎布尔是本地德比对手；特温特联赛第二，上轮客胜奈梅亨，周中杯赛出局且门将和后场有伤缺。预计北京时间12月6日21:15、23:30结束，实际可能变化。",
+      "legs": [
+        {
+          "number": "周日005",
+          "home": "海伦芬",
+          "away": "坎布尔",
+          "pick": "主胜",
+          "odds": 1.4,
+          "score": null,
+          "kickoff": "2026-12-06 19:15",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周日009",
+          "home": "前进之鹰",
+          "away": "特温特",
+          "pick": "客胜",
+          "odds": 1.36,
+          "score": null,
+          "kickoff": "2026-12-06 21:30",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261206-1",
+      "date": "2026-12-06",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-06 18:18读取第三方竞彩猫同页国内参考奖金；足彩网复核所选奖金、赛事编号及开赛时间。体彩官方奖金更新时间、终端实时可售与首发未核实。",
+      "note": "组合乘积2.0150。纽卡近两轮英超连胜，桑德兰本季联赛客场无胜，但纽卡对桑德兰英超连续11场不胜；乌迪内斯中锋戴维斯伤缺，尤文12月10日有欧联，需留意轮换。预计北京时间12月7日00:00、03:00结束，实际可能变化。",
+      "legs": [
+        {
+          "number": "周日011",
+          "home": "纽卡斯尔联",
+          "away": "桑德兰",
+          "pick": "主胜",
+          "odds": 1.55,
+          "score": null,
+          "kickoff": "2026-12-06 22:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周日018",
+          "home": "尤文图斯",
+          "away": "乌迪内斯",
+          "pick": "主胜",
+          "odds": 1.3,
+          "score": null,
+          "kickoff": "2026-12-07 01:00",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
