@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07 18:20",
+  "updatedAt": "2026-12-08 06:31",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-07",
   "plans": [
@@ -2492,9 +2492,12 @@
           "away": "卡利亚里",
           "pick": "主胜",
           "odds": 1.53,
-          "score": null,
+          "score": [
+            3,
+            1
+          ],
           "kickoff": "2026-12-08 03:45",
-          "source": "",
+          "source": "https://www.ansa.it/amp/toscana/notizie/2026/12/07/serie-a-fiorentina-cagliari-3-1_2bf39483-4d39-42b2-8961-e13a6b10b778.html",
           "handicap": null,
           "finishedAt": null
         },
@@ -2504,9 +2507,12 @@
           "away": "马拉加",
           "pick": "主胜",
           "odds": 1.26,
-          "score": null,
+          "score": [
+            6,
+            1
+          ],
           "kickoff": "2026-12-08 04:00",
-          "source": "",
+          "source": "https://www.laliga.com/es-US/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-malaga-cf-15",
           "handicap": null,
           "finishedAt": null
         }
@@ -2526,9 +2532,12 @@
           "away": "萨索洛",
           "pick": "让负",
           "odds": 1.51,
-          "score": null,
+          "score": [
+            2,
+            1
+          ],
           "kickoff": "2026-12-08 01:30",
-          "source": "",
+          "source": "https://www.legaseriea.it/serie-a/news/venezia-sassuolo-2026-2027-2-1-cronaca-risultato-gol",
           "handicap": -1,
           "finishedAt": null
         },
@@ -2538,9 +2547,12 @@
           "away": "马拉加",
           "pick": "主胜",
           "odds": 1.26,
-          "score": null,
+          "score": [
+            6,
+            1
+          ],
           "kickoff": "2026-12-08 04:00",
-          "source": "",
+          "source": "https://www.laliga.com/es-US/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-malaga-cf-15",
           "handicap": null,
           "finishedAt": null
         }
