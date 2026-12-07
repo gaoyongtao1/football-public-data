@@ -1,8 +1,206 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-06T08:08:20+08:00",
+  "updatedAt": "2026-12-07T08:06:14+08:00",
   "issues": [
+    {
+      "id": "2026-12-07",
+      "date": "2026-12-07",
+      "title": "AI早报｜2026年12月7日",
+      "summary": "今日最值得关注：公安部网安局通报，超六成受检企业在训练数据来源、标注或使用环节存在问题，另有200余款受检AI服务未落实等保。",
+      "windowStart": "2026-12-06T00:00:00+08:00",
+      "windowEnd": "2026-12-07T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-07-01",
+          "category": "国内监管",
+          "title": "公安部网安局通报：超六成受检企业的训练数据环节存在问题",
+          "what": "网安局通报，2026年在针对已备案登记大模型和服务的监督检查中，超六成受检企业在训练数据来源、标注或使用环节存在问题，另有200余款受检AI服务未落实网络安全等级保护制度。",
+          "why": "两个数字分别按企业和服务统计，不能推算全行业比例；采购方可要求供应商提供训练数据来源、用途及审核留痕，而不只看模型是否已备案。",
+          "sources": [
+            {
+              "name": "中新经纬（引网安局官微）",
+              "url": "https://www.jwview.com/jingwei/html/12-06/699679.shtml"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/037/692.htm"
+            }
+          ],
+          "sourceNote": "12月6日通报；IT之家同日15:39报道。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-07-02",
+          "category": "科研会议",
+          "title": "NeurIPS 2026 悉尼主会启动",
+          "what": "NeurIPS 第40届会议的悉尼主会安排在当地12月6日至12日；亚特兰大和巴黎两处卫星会场均为当地12月9日至13日。",
+          "why": "跨时区追踪报告应以各会场议程为准；论文入选、报告展示与成果复现是不同阶段。",
+          "sources": [
+            {
+              "name": "NeurIPS 官方议程",
+              "url": "https://neurips.cc/Conferences/2026"
+            }
+          ],
+          "sourceNote": "会议信息以主办方公开日程为准。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-07-03",
+          "category": "推理研究",
+          "title": "NVIDIA EdgeWise 让本地小模型按需请求云端协助",
+          "what": "NVIDIA 研究页列出的 EdgeWise 在两个长任务编程基准、两款云端模型上，自主委派的 Pass@3 与纯云端方案平均持平，平均推理费用降45.16%。",
+          "why": "本地可处理简单步骤，只把难点交给云端；费用口径未计入本地小模型算力，不能当作总拥有成本或生产表现。",
+          "sources": [
+            {
+              "name": "NVIDIA 研究页",
+              "url": "https://research.nvidia.com/publication/2026-12_edgewise-bringing-long-horizon-agents-edge-selective-cloud-delegation"
+            },
+            {
+              "name": "EdgeWise 项目页",
+              "url": "https://research.nvidia.com/labs/lpr/edge-wise/"
+            }
+          ],
+          "sourceNote": "NVIDIA 研究条目标注12月6日；数值为作者实验。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-07-04",
+          "category": "融资",
+          "title": "硬氪：鹿明机器人获数亿元新融资",
+          "what": "硬氪报道，鹿明机器人近日获数亿元融资，参与方包括中泰资本、锡洲国际、柯力传感、盛堃投资和雄安未来产业基金，资金拟投向技能生产系统、机器人量产和场景落地。",
+          "why": "资本关注点已从演示延伸到可复用技能和量产，是否形成稳定订单仍要看后续实际交付。",
+          "sources": [
+            {
+              "name": "36氪·硬氪首发",
+              "url": "https://ad.36kr.com/p/4097714827166729"
+            }
+          ],
+          "sourceNote": "12月6日09:00首发；报道称A+轮，未披露精确金额与估值。",
+          "publishedAt": "2026-12-06T09:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-07-05",
+          "category": "芯片产业",
+          "title": "《金融时报》关注SK Hynix与TSMC的NVIDIA客户集中风险",
+          "what": "《金融时报》报道，SK Hynix 与 TSMC 对 NVIDIA 的销售或约占各自营收近五分之一，关注两家供应商降低单一大客户依赖的压力。",
+          "why": "这是媒体对供应链集中度的估算，不是公司新指引；复查了 NVIDIA 的SEC披露，未核实本窗口内有新的CEO或董事会变动公告。",
+          "sources": [
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63"
+            },
+            {
+              "name": "NVIDIA 的SEC披露",
+              "url": "https://www.sec.gov/edgar/browse/?cik=1045810"
+            }
+          ],
+          "sourceNote": "12月6日13:00报道；NVIDIA 原有人事与调查披露只作背景。",
+          "publishedAt": "2026-12-06T13:00:06+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-07-06",
+          "category": "行业应用",
+          "title": "珠海航展预展太空AI计算系统",
+          "what": "央视在展前报道中展示了面向卫星的太空AI信息底座，系统将数据传输、在轨计算和任务管理结合，用于探索海洋观测、应急救援等民用场景。",
+          "why": "把部分数据处理放在卫星上有望缩短反馈；展方所说的从小时级压缩到秒级，是未来部署目标，并非现场验证的在轨成绩。",
+          "sources": [
+            {
+              "name": "央视新闻（华龙网转载）",
+              "url": "https://www.cqnews.net/web/content_1579183012275826688.html"
+            }
+          ],
+          "sourceNote": "12月6日展前报道；航展于12月7日开幕。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-07-07",
+          "category": "企业应用",
+          "title": "Cognizant 与 Tyro 签下三年数据与AI合作",
+          "what": "Cognizant 公布与澳大利亚支付服务商 Tyro 的三年合作，将整合商户数据并嵌入AI工具，项目面向 Tyro 的逾7.78万家商户。",
+          "why": "统一数据和权限是部署的前提；现阶段公布的是合作范围，并非已有7.78万家商户开通AI。",
+          "sources": [
+            {
+              "name": "Cognizant 公告",
+              "url": "https://news.cognizant.com/2026-12-06-Tyro-Selects-Cognizant-to-Unify-Data-Platform-and-Deploy-Agentic-AI-to-Transform-the-Merchant-Experience"
+            },
+            {
+              "name": "PR Newswire 亚太分发",
+              "url": "https://www.prnewswire.com/apac/news-releases/tyro-selects-cognizant-to-unify-data-platform-and-deploy-agentic-ai-to-transform-the-merchant-experience-302957863.html"
+            }
+          ],
+          "sourceNote": "公司稿署名悉尼当地12月6日，亚太分发为北京时间12月7日05:00。",
+          "publishedAt": "2026-12-07T05:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-07-08",
+          "category": "AI人物发言",
+          "title": "Varun Mohan：Antigravity 周活达到500万",
+          "what": "Google DeepMind 的 Antigravity 负责人 Varun Mohan 在X上称，该工具周活达到500万，同时宣布为用户重置 Gemini 配额。",
+          "why": "这是团队负责人披露的单周活跃口径，不等于付费人数；本次配额重置也不是长期上调。",
+          "sources": [
+            {
+              "name": "Varun Mohan 的X原帖",
+              "url": "https://x.com/_mohansolo/status/2129336314948681895"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/037/679.htm"
+            }
+          ],
+          "sourceNote": "北京时间12月6日06:05，本人原帖时间由公开索引交叉确认。",
+          "publishedAt": "2026-12-06T06:05:00+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-07-09",
+          "category": "监管追踪",
+          "title": "未证实：路透称美国NSA考虑限制AI密码学研究",
+          "what": "继两家实验室上一期披露后，路透援引两名知情人士称，NSA 正与部分企业讨论对AI辅助密码学研究增加审查，未见公开规则文本。",
+          "why": "需要区分企业协作、拟议限制和正式规章；适用范围、法律效力和执行机构均未确认。",
+          "sources": [
+            {
+              "name": "路透社（MarketScreener刊载）",
+              "url": "https://uk.marketscreener.com/news/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work-ce7851d2d088f323"
+            }
+          ],
+          "sourceNote": "路透稿12月7日03:54呈现于 MarketScreener，报道时未获相关各方即时回应。",
+          "publishedAt": "2026-12-07T03:54:00+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-07-10",
+          "category": "产品传闻",
+          "title": "未证实：Apple 据报讨论让应用附带AI智能体",
+          "what": "Bloomberg 的 Mark Gurman 报道，Apple 内部讨论过允许应用附带自身AI智能体并与 Siri 衔接的做法。",
+          "why": "若推进，将改变第三方应用进入系统助手的路径；目前不等于独立商店获批、功能发布或已有开发者政策。",
+          "sources": [
+            {
+              "name": "Bloomberg Power On",
+              "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+            }
+          ],
+          "sourceNote": "12月6日报道与转述均已出现；未见 Apple 的产品公告。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期7条新闻、1条人物发言、2条未证实消息。已扫查主要模型厂商、芯片企业公告及X、Facebook、微博、抖音公开索引；未核实到窗口内有足够信息量的新旗舰模型首发，也不据单个平台讨论报全网排名。"
+    },
     {
       "id": "2026-12-06",
       "date": "2026-12-06",
