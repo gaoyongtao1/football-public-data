@@ -1,8 +1,318 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-07T08:06:14+08:00",
+  "updatedAt": "2026-12-08T08:03:46+08:00",
   "issues": [
+    {
+      "id": "2026-12-08",
+      "date": "2026-12-08",
+      "title": "AI早报｜2026年12月8日",
+      "summary": "今日最值得关注：OpenAI、Microsoft、NVIDIA 和 Notion 联手推动智能体互通，希望文档、知识和技能能随用户跨工具迁移。",
+      "windowStart": "2026-12-07T00:00:00+08:00",
+      "windowEnd": "2026-12-08T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-08-01",
+          "category": "行业标准",
+          "title": "OpenAI等四方联手推动智能体互通",
+          "what": "OpenAI、Microsoft、NVIDIA 和 Notion 发布联合信，拟让文档、知识库、指令与技能在不同智能体之间复用，并把 MCP、AGENTS.md 等现有标准列为起点。",
+          "why": "企业换新工具时有望少做一遍资料接入和配置；工作组尚无统一上线日期，也不要求公开私人对话和记忆。",
+          "sources": [
+            {
+              "name": "互通倡议联名信",
+              "url": "https://interoperable-context.org/letter"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/"
+            }
+          ],
+          "sourceNote": "Reuters 12月8日01:31（北京时间）报道。",
+          "publishedAt": "2026-12-08T01:31:21+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-08-02",
+          "category": "国产算力",
+          "title": "摩尔线程披露单集群2万卡已交付点亮",
+          "what": "摩尔线程公告称，单一客户智算集群累计交付2万张 MTT S5000 GPU，客户反馈已全部上架点亮，后续主要用于大模型训练。",
+          "why": "点亮说明硬件已上线，不等于已完成高负载训练或验收；公告未披露训练效率、持续运行稳定性或客户名称。",
+          "sources": [
+            {
+              "name": "摩尔线程上市公司公告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-07/1225710450.PDF"
+            }
+          ],
+          "sourceNote": "2026-047号，公告落款12月7日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-08-03",
+          "category": "公司治理",
+          "title": "NVIDIA董事会遭股东起诉，股价再跌5.7%",
+          "what": "Reuters 报道，股东就董事会重新任命 Jensen Huang 一事提起派生诉讼，指称违反受托义务；12月7日美股收盘 NVIDIA 跌5.7%。",
+          "why": "诉讼是此前季报延期背景下的新进展；原告主张并非法院认定，股价变动也不能单独归因于诉讼。",
+          "sources": [
+            {
+              "name": "Reuters诉讼报道",
+              "url": "https://www.reuters.com/world/china/nvidia-investor-sues-board-damage-caused-rehiring-huang-2026-12-07/"
+            },
+            {
+              "name": "Reuters收盘报道",
+              "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+            },
+            {
+              "name": "起诉状副本",
+              "url": "https://chatgptiseatingtheworld.com/wp-content/uploads/2026/12/COMPLAINT-Rob_Jennis_as_Trustee_of_The_J.pdf"
+            }
+          ],
+          "sourceNote": "起诉状于美国当地12月4日提交；Reuters 于北京时间12月8日04:18报道。",
+          "publishedAt": "2026-12-08T04:18:46+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-08-04",
+          "category": "产品应用",
+          "title": "Meta向欧盟成年人开放Muse",
+          "what": "Meta 宣布，欧盟18岁及以上用户可在 iOS、Android 和网页使用 Muse，也可在 WhatsApp 与同一智能体对话。",
+          "why": "从美国、英国扩至欧盟后，个人智能体覆盖更多用户；第三方连接能力仍受各地合作和授权约束。",
+          "sources": [
+            {
+              "name": "Meta公告",
+              "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+            },
+            {
+              "name": "Meta新闻稿转载",
+              "url": "https://www.publicnow.com/view/98636F465DD7FBA5970B504723B3EC8919A5DDBD"
+            }
+          ],
+          "sourceNote": "Meta 12月7日公告；不把眼镜上的后续计划写成同步上线。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-08-05",
+          "category": "国内治理",
+          "title": "国内启动智能体产品安全认证",
+          "what": "中国网络安全审查认证和市场监管大数据中心通知，已开展智能体及搭载AI能力的信息技术产品认证，测试涉及记忆存储、规划决策与执行等功能。",
+          "why": "这给企业做产品测试和选型提供依据；通知没有宣布所有相关产品必须统一取证。",
+          "sources": [
+            {
+              "name": "认证中心通知",
+              "url": "https://www.isccc.gov.cn/xxgk1/zxgg/202612/t20261207_12095.htm"
+            }
+          ],
+          "sourceNote": "文件落款12月4日，官网12月7日发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-08-06",
+          "category": "融资",
+          "title": "DatologyAI获1亿美元B轮融资",
+          "what": "DatologyAI 宣布获1亿美元B轮融资，估值10亿美元，由 Bain Capital Ventures 与 NEA 共同领投。",
+          "why": "资金投向企业训练数据筛选与治理；估值体现资金押注，不等于数据服务能普遍改善模型表现。",
+          "sources": [
+            {
+              "name": "DatologyAI新闻稿",
+              "url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+            }
+          ],
+          "sourceNote": "公司12月7日披露。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-08-07",
+          "category": "推理开源",
+          "title": "MiniMax开放MFlashKV，把部分推理缓存移到SSD",
+          "what": "MiniMax 开源 MFlashKV；团队称重放768个 M4 会话时，SSD缓存方案的每个输出词元耗时中位数为14.2毫秒，与全HBM方案相当。",
+          "why": "大并发、长上下文服务有机会少占高带宽显存；结果来自特定模型与测试配置，不能推成所有业务都能以同样速度运行。",
+          "sources": [
+            {
+              "name": "MiniMax代码仓库",
+              "url": "https://github.com/MiniMax-AI/MFlashKV"
+            },
+            {
+              "name": "Ryan Lee原帖",
+              "url": "https://x.com/RyanLeeMiniMax/status/2129608621751505135"
+            }
+          ],
+          "sourceNote": "团队成员 Ryan Lee 于北京时间12月7日00:07左右发帖；此条是推理工具开源，不是M4权重开放。",
+          "publishedAt": "2026-12-07T00:07:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-08-08",
+          "category": "国际治理",
+          "title": "欧洲央行审查银行应对前沿AI网络风险的计划",
+          "what": "欧洲央行监管委员会主席 Claudia Buch 在巴黎表示，监管方正审查受监管银行提交的应对计划，之后将分享评估结果及可借鉴做法。",
+          "why": "这是对银行实际准备情况的审查，不是新出台的强制规则，也不代表银行已经完成整改。",
+          "sources": [
+            {
+              "name": "欧洲央行讲话全文",
+              "url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261207~701f447c30.en.html"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/finance/ecb-reviewing-banks-plans-tackle-cyber-threats-frontier-ai-models-2026-12-07/"
+            }
+          ],
+          "sourceNote": "巴黎当地12月7日讲话；Reuters 报道折合北京时间12月8日00:44。",
+          "publishedAt": "2026-12-08T00:44:13+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-08-09",
+          "category": "具身智能",
+          "title": "成都发布2.05米工业人形机器人鸿鹄贰号",
+          "what": "成都人形机器人创新中心发布鸿鹄贰号，公布身高2.05米、自重约100公斤和超过50公斤的负载能力，面向仓储和工厂搬运。",
+          "why": "样机把人形机器人的应用指向重载工位；负载数据是发布方口径，不能替代长时间作业、可靠性和量产验收。",
+          "sources": [
+            {
+              "name": "四川在线",
+              "url": "https://sichuan.scol.com.cn/ggxw/202612/83369959.html"
+            }
+          ],
+          "sourceNote": "四川在线12月7日19:54现场报道。",
+          "publishedAt": "2026-12-07T19:54:08+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-08-10",
+          "category": "产品退出",
+          "title": "Anything将关闭AI应用编辑器与托管",
+          "what": "Anything 公告称，12月11日关闭编辑器，2027年1月4日停托管，用户最晚应在3月4日前迁移或导出项目。",
+          "why": "用AI生成的应用也要有独立备份；如果希望服务不中断，迁移节点应看1月4日，不是3月4日。",
+          "sources": [
+            {
+              "name": "Anything关停说明",
+              "url": "https://www.anything.com/docs/closure"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+            }
+          ],
+          "sourceNote": "官方关停说明；TechCrunch 报道折合北京时间12月7日05:42。",
+          "publishedAt": "2026-12-07T05:42:49+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-08-11",
+          "category": "芯片软件",
+          "title": "Hoid获780万美元种子融资",
+          "what": "Hoid 披露获合计780万美元种子资金，Inovo 领投，团队用AI自动调优模型在不同芯片上的运行。",
+          "why": "除芯片供货外，软件移植和调优也是企业切换硬件的成本；融资不等于已在各类硬件上达到同样效率。",
+          "sources": [
+            {
+              "name": "Hoid新闻稿",
+              "url": "https://www.globenewswire.com/news-release/2026/12/07/3416376/0/en/hoid-raises-7-8m-to-tackle-the-software-bottleneck-in-the-ai-chip-race.html"
+            }
+          ],
+          "sourceNote": "公司公告：北京时间12月7日22:00。",
+          "publishedAt": "2026-12-07T22:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-08-12",
+          "category": "资本市场",
+          "title": "MiniMax和智谱纳入恒生中国企业指数",
+          "what": "MiniMax 和智谱的纳入12月7日起生效，恒生中国企业指数成份股总数仍为50只。",
+          "why": "跟踪该指数的组合依据新名单调整；指数纳入不是融资，也不是对模型或经营表现的评级。",
+          "sources": [
+            {
+              "name": "恒生指数公司季度检讨",
+              "url": "https://www.hsi.com.hk/content/dam/wpb/hsil/zh_cn/press_releases/content/20261120T174500.pdf"
+            }
+          ],
+          "sourceNote": "恒生指数公司11月20日公布、12月7日生效；这里报道生效。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-08-13",
+          "category": "科研奖项",
+          "title": "NeurIPS把年度奖授予持续学习经典论文",
+          "what": "NeurIPS 宣布，2026年 Sejnowski-Hinton Prize 授予2017年关于神经网络灾难性遗忘的论文，表彰其弹性权重巩固方法。",
+          "why": "模型学习新任务时容易损伤已有能力；此次是对既有研究影响的表彰，不是新论文或前沿模型发布。",
+          "sources": [
+            {
+              "name": "NeurIPS大会博客",
+              "url": "https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/"
+            }
+          ],
+          "sourceNote": "大会12月7日公布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-08-14",
+          "category": "机器人融资",
+          "title": "零差云控获数亿元人民币融资",
+          "what": "36氪报道，机器人关节公司零差云控完成数亿元C++++轮融资，鲁信创投、海汇投资、国元创新与唐兴资本参与。",
+          "why": "资金拟投入关节研发和扩产；关节成本与批量一致性会影响整机放量，完整交易条款未公开。",
+          "sources": [
+            {
+              "name": "36氪硬氪",
+              "url": "https://ad.36kr.com/p/4085007142038147"
+            }
+          ],
+          "sourceNote": "36氪12月7日14:28首发详稿；交割精确日期未披露。",
+          "publishedAt": "2026-12-07T14:28:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-08-15",
+          "category": "AI人物发言",
+          "title": "Dario Amodei：不支持美国单方面暂停前沿开发",
+          "what": "Anthropic CEO Dario Amodei 回应两封关于研发节奏的公开信时表示，不支持由 Anthropic 或美国行业单独暂停；若能实现包括中国在内、可核验的全球暂停，他会支持。",
+          "why": "他个人判断全面暂停较难维持，减速更现实；这是政策主张，不是各方协议或 Anthropic 新停训决定。",
+          "sources": [
+            {
+              "name": "Dario Amodei原帖",
+              "url": "https://x.com/DarioAmodei/status/2129780817027379486"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/"
+            }
+          ],
+          "sourceNote": "本人X原帖，北京时间12月7日约11:31；Reuters 同日报道。",
+          "publishedAt": "2026-12-07T11:31:00+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-08-16",
+          "category": "科研评估",
+          "title": "时间待核实：Meta FAIR等团队的29项模型研发评测",
+          "what": "Mini-Frontier-Lab 将预训练至部署的29项任务做成评测，论文称8款受测模型中，最好的单次尝试达标率为3.4%。",
+          "why": "衡量的是能否达到专家设定的参考线，并非只看代码能不能跑；该结果不能外推为整个实验室的自动化水平。",
+          "sources": [
+            {
+              "name": "Meta FAIR团队仓库",
+              "url": "https://github.com/facebookresearch/Mini-Frontier-Lab"
+            },
+            {
+              "name": "团队论文",
+              "url": "https://mini-frontier-lab.ai/paper/mini-frontier-lab.pdf"
+            },
+            {
+              "name": "AI Weekly报道",
+              "url": "https://aiweekly.co/alerts/metas-mini-frontier-lab-top-coding-agent-clears-just-34"
+            }
+          ],
+          "sourceNote": "仓库12月6日已有提交，12月7日有带时标的报道；未能核实首次公开是否晚于本期起点。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期14条新闻、1条人物发言、1条时间待核实。已扫查主要模型和芯片企业的公告及X、Facebook、微博、抖音公开索引；未把单平台讨论或转发当作全网热度，未核实到本期有新的旗舰模型首发。"
+    },
     {
       "id": "2026-12-07",
       "date": "2026-12-07",
