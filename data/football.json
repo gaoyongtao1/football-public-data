@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08 18:21",
+  "updatedAt": "2026-12-09 06:41",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-08",
   "plans": [
@@ -2572,9 +2572,12 @@
           "away": "费耶诺德",
           "pick": "让胜",
           "odds": 1.25,
-          "score": null,
+          "score": [
+            3,
+            2
+          ],
           "kickoff": "2026-12-09 01:45",
-          "source": "",
+          "source": "https://www.skysports.com/football/viking-vs-feyenoord/577694",
           "handicap": 1,
           "finishedAt": null
         },
@@ -2584,9 +2587,12 @@
           "away": "布鲁日",
           "pick": "主胜",
           "odds": 1.6,
-          "score": null,
+          "score": [
+            2,
+            1
+          ],
           "kickoff": "2026-12-09 04:00",
-          "source": "",
+          "source": "https://www.skysports.com/football/napoli-vs-club-brugge/5509456352976844232",
           "handicap": null,
           "finishedAt": null
         }
@@ -2606,9 +2612,12 @@
           "away": "葡萄牙体育",
           "pick": "主胜",
           "odds": 1.31,
-          "score": null,
+          "score": [
+            0,
+            0
+          ],
           "kickoff": "2026-12-09 04:00",
-          "source": "",
+          "source": "https://www.skysports.com/football/roma-vs-sporting-lisbon/577693",
           "handicap": null,
           "finishedAt": null
         },
@@ -2618,9 +2627,12 @@
           "away": "巴黎圣日耳曼",
           "pick": "客胜",
           "odds": 1.61,
-          "score": null,
+          "score": [
+            1,
+            1
+          ],
           "kickoff": "2026-12-09 04:00",
-          "source": "",
+          "source": "https://www.sofascore.com/news/aston-villa-1-1-psg-pachos-late-header-earns-paris-a-point",
           "handicap": null,
           "finishedAt": null
         }
