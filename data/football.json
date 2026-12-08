@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08 06:31",
+  "updatedAt": "2026-12-08 18:21",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-07",
+  "coverageEnd": "2026-12-08",
   "plans": [
     {
       "id": "20261102-0",
@@ -2553,6 +2553,74 @@
           ],
           "kickoff": "2026-12-08 04:00",
           "source": "https://www.laliga.com/es-US/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-malaga-cf-15",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261208-0",
+      "date": "2026-12-08",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-08 18:19读取竞彩猫同页国内固定奖金；500彩票网同玩法核对，官方更新时间、终端实时可售和正式首发未核实。",
+      "note": "参考2.0000。500彩票网维京+1让胜12月8日16:51为1.25，那不勒斯普通主胜1.60见12月7日14:38。维京本季欧战三个主场2胜1平，费耶诺德欧战客场八连败；那不勒斯上轮欧冠客场2:2曼城，但布鲁日前五轮进11球。预计次日03:45及06:00结束，非实际终场。",
+      "legs": [
+        {
+          "number": "周二002",
+          "home": "维京",
+          "away": "费耶诺德",
+          "pick": "让胜",
+          "odds": 1.25,
+          "score": null,
+          "kickoff": "2026-12-09 01:45",
+          "source": "",
+          "handicap": 1,
+          "finishedAt": null
+        },
+        {
+          "number": "周二007",
+          "home": "那不勒斯",
+          "away": "布鲁日",
+          "pick": "主胜",
+          "odds": 1.6,
+          "score": null,
+          "kickoff": "2026-12-09 04:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261208-1",
+      "date": "2026-12-08",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-08 18:19读取竞彩猫同页国内固定奖金；500彩票网同玩法核对，官方更新时间、终端实时可售和正式首发未核实。",
+      "note": "参考2.1091。罗马1.31、巴黎1.61取竞彩猫18:19；500可查1.33（14:27）、1.63（17:44），不是这组价格的官方更新时间。罗马前五轮场场先进球只赢一场，维拉欧冠主场7胜1平。两腿预计次日06:00结束，非实际终场。",
+      "legs": [
+        {
+          "number": "周二004",
+          "home": "罗马",
+          "away": "葡萄牙体育",
+          "pick": "主胜",
+          "odds": 1.31,
+          "score": null,
+          "kickoff": "2026-12-09 04:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周二008",
+          "home": "阿斯顿维拉",
+          "away": "巴黎圣日耳曼",
+          "pick": "客胜",
+          "odds": 1.61,
+          "score": null,
+          "kickoff": "2026-12-09 04:00",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
