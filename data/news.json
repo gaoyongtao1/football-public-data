@@ -1,8 +1,306 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-08T08:03:46+08:00",
+  "updatedAt": "2026-12-09 08:00",
   "issues": [
+    {
+      "id": "2026-12-09",
+      "date": "2026-12-09",
+      "title": "AI早报｜2026年12月9日",
+      "summary": "今日最值得关注：Google 的 Nano Banana 3 把生成图片拆成可单独修改的图层，1K API 仍按每图 0.034 美元标价。",
+      "windowStart": "2026-12-08T00:00:00+08:00",
+      "windowEnd": "2026-12-09T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-09-01",
+          "category": "图像模型",
+          "title": "Google 发布 Nano Banana 3，图层可以拆开编辑",
+          "what": "Google 发布 Nano Banana 3，可单独修改画面元素、拆出可复用图层，并通过 API 输出含可编辑文字的分层 SVG；Flow 支持原生 1K、2K 并可放大至 8K。",
+          "why": "改海报文案、替换商品或修局部时不用整图重做。Google Cloud 公布的 1K 参考价为每图 0.034 美元，不等于所有尺寸和图层组合的总价。",
+          "sources": [
+            {
+              "name": "Google Cloud",
+              "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3"
+            },
+            {
+              "name": "Google Flow",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+            }
+          ],
+          "sourceNote": "12月8日官方发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-09-02",
+          "category": "算力合规",
+          "title": "美国司法部公布涉 NVIDIA 服务器的追加起诉",
+          "what": "美国司法部公开追加起诉书，指控 Shuwei Shao 与另外两人共谋，将受出口管制且集成 NVIDIA 技术的服务器转运至中国；指控涉及 Megaspeed 等客户。",
+          "why": "这起案件让算力采购方更难把终端客户核验留给分销商。被指控者尚未被定罪，公告也不等于 NVIDIA 被列为本案被告。",
+          "sources": [
+            {
+              "name": "美国司法部",
+              "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+            }
+          ],
+          "sourceNote": "美国司法部当地12月8日公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-09-03",
+          "category": "国产视频",
+          "title": "HappyWan 接入千问创作与 API，最长 45 秒",
+          "what": "千问创作披露接入 HappyWan；阿里云百炼列出标准版和 Prime 版，标准版支持文字、参考图和视频延长，单次最长 45 秒，最高 1080P。",
+          "why": "素材、镜头与长片段能在同一流程组合；能生成 45 秒不表示每条成片都达到同等一致性。",
+          "sources": [
+            {
+              "name": "阿里云百炼",
+              "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/newly-released-models"
+            },
+            {
+              "name": "千问创作发布",
+              "url": "https://sina.cn/news/detail/5373654170861594.html"
+            }
+          ],
+          "sourceNote": "百炼上架记录标12月7日；千问创作12月8日公布入口。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-09-04",
+          "category": "开发工具",
+          "title": "GitHub Copilot Fusion 向所有套餐开放",
+          "what": "GitHub 将 Fusion 从研究预览转为正式可用，提供 Standard、High、Max；官方称 Max 在 Artificial Analysis 当次编码智能体榜单居首，单任务成本约为所比 Claude Code 与 Opus 5.5 组合的三分之一。",
+          "why": "按任务路由多个模型可能节省开销；该比例来自特定测试，不代表每个代码库都省三分之二。",
+          "sources": [
+            {
+              "name": "GitHub Blog",
+              "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+            }
+          ],
+          "sourceNote": "GitHub 美国站12月7日公告，未给具体时刻。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-09-05",
+          "category": "开放权重",
+          "title": "蚂蚁 inclusionAI 更新 Ling-3.2-flash",
+          "what": "官方模型卡列出 5600 亿总参数、每 Token 激活 250 亿、100 万 Token 上下文，并支持文本、图像和视频；DeepSWE 由前版的 59.7% 升至 72.1%。",
+          "why": "这组结果可作为现有代码库多步任务的对照，不把作者评测等同于独立复测或全部任务表现。",
+          "sources": [
+            {
+              "name": "inclusionAI 模型卡",
+              "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+            },
+            {
+              "name": "仓库变更",
+              "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash/commits/main"
+            }
+          ],
+          "sourceNote": "官方仓库12月7日公开更新。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-09-06",
+          "category": "财务应用",
+          "title": "Intuit 将 QuickBooks 带入 Claude",
+          "what": "Intuit 与 Anthropic 在 Claude 上线 QuickBooks 和 Intuit Accountant Suite 插件，用户可在会话中设置账簿、连接账户，写入前可审阅并确认。",
+          "why": "有用的变化是把记账工具接到对话里，而不是让模型在没有用户确认时自行记账。",
+          "sources": [
+            {
+              "name": "Intuit",
+              "url": "https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses"
+            },
+            {
+              "name": "Anthropic",
+              "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+            }
+          ],
+          "sourceNote": "Intuit 投资者关系：北京时间12月8日21:00。",
+          "publishedAt": "2026-12-08T21:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-09-07",
+          "category": "科研应用",
+          "title": "Claude 协助从公开数据找到矮行星候选",
+          "what": "Anthropic 披露，多伦多大学博士生 Nolan Koblischke 使用 Claude Fable 5.2 分析公开 TESS 望远镜数据，找出一颗估计直径约 700 至 900 公里的候选天体。",
+          "why": "这展示了模型在公开天文档案中协助筛选的价值；它仍是候选，不是新天体已获正式确认，也不是发现了第九行星。",
+          "sources": [
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+            },
+            {
+              "name": "AICoder",
+              "url": "https://aicoder.com/news/news-20261209-anthropic-claude-fable-5-2-dwarf-planet-candidate-tess-700-900km"
+            }
+          ],
+          "sourceNote": "Anthropic 研究博客12月8日发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-09-08",
+          "category": "科研评估",
+          "title": "Anthropic 随机试验：启动项目多，投稿未明显增加",
+          "what": "Anthropic 研究给约 400 名社科研究者随机提供 Claude Code 使用机会；六个月调查中，处理组启动的实证项目多 14%，公开发布或投稿数量没有显著增加。",
+          "why": "写代码变快和论文产出不是同一个指标。该结果来自特定样本、自报项目数和六个月观察，不宜外推到所有学科。",
+          "sources": [
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/research/social-science-rct"
+            }
+          ],
+          "sourceNote": "Anthropic 美国站12月7日发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-09-09",
+          "category": "音频模型",
+          "title": "Cohere 开放 Transcribe 2 与 4.5 亿参数版",
+          "what": "Cohere 发布 20 亿参数 Transcribe 2 与 4.5 亿参数 Nano，均支持 14 种语言及自动识别语言；官方称标准版英文词错误率较原版相对降约 30%。",
+          "why": "小模型更适合测试端侧或高量转录；英文降幅不是各语言都会改善同样幅度。",
+          "sources": [
+            {
+              "name": "Cohere",
+              "url": "https://docs.cohere.com/changelog/transcribe-2"
+            }
+          ],
+          "sourceNote": "Cohere 12月7日开发者更新。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-09-10",
+          "category": "国产模型",
+          "title": "阿里云新增分角色转写和多模态 API",
+          "what": "百炼列出 Qwen-Audio-3.1-Understanding、Qwen3.8-Flash、Qwen-Image-3.0-Pro 等新上架接口，分别覆盖多人录音分角色转写、长文档理解和复杂图文生成。",
+          "why": "这是一批平台接口更新，适合按文本、录音、图片拆开选型，不等于这些模型全在当天首次发布。",
+          "sources": [
+            {
+              "name": "阿里云百炼",
+              "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/newly-released-models"
+            }
+          ],
+          "sourceNote": "百炼上架记录12月8日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-09-11",
+          "category": "版权诉讼",
+          "title": "《纽约时报》就 Grok 起诉 SpaceXSI",
+          "what": "据路透社援引起诉书，《纽约时报》在美国联邦法院起诉 SpaceXSI，指控其未经许可使用该报文章训练 Grok，并指称产品输出再现了受保护内容。",
+          "why": "案件同时触及训练来源和产品输出两层问题。上述为原告主张，法院尚未裁定。",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08/"
+            }
+          ],
+          "sourceNote": "路透社12月8日报道，指起诉于美国当地12月7日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-09-12",
+          "category": "学术会议",
+          "title": "NeurIPS 公布 5 项最佳论文与 4 项次奖",
+          "what": "NeurIPS 2026 公布主会场和评测与数据集赛道获奖名单，共 5 篇最佳、4 篇次奖；获奖论文将在悉尼、巴黎和亚特兰大展示。",
+          "why": "主会场与评测赛道分开评选，不宜只按模型榜单理解会议成果。评测赛道最佳论文聚焦可扩展的生态监测评估。",
+          "sources": [
+            {
+              "name": "NeurIPS",
+              "url": "https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/"
+            }
+          ],
+          "sourceNote": "大会博客12月8日公布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-09-13",
+          "category": "企业应用",
+          "title": "Perplexity 披露搜索与研发的两套模型工作流",
+          "what": "OpenAI 客户案例披露，Perplexity Computer 允许用户选择 GPT-6 Astra、GPT-6 Sol 或让工具匹配模型；研发团队也用 Codex 支持代码与测试工作。",
+          "why": "同一家企业用模型做用户产品和内部研发，但这是一份客户自述，不是新的底层模型发布或独立性能测试。",
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/"
+            }
+          ],
+          "sourceNote": "OpenAI 12月8日案例。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-09-14",
+          "category": "AI人物发言",
+          "title": "Brad Smith 呼吁美国为前沿 AI 设安全门槛",
+          "what": "Microsoft 总裁 Brad Smith 发文建议，美国国会在 2027 年上半年通过相关立法，并为高能力模型设置强制安全测试等安排。",
+          "why": "这是企业对监管的主张，不是已经通过的法律；关注谁负责评估、什么条件才触发更强的限制。",
+          "sources": [
+            {
+              "name": "Microsoft",
+              "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+            },
+            {
+              "name": "Microsoft 白皮书",
+              "url": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf"
+            }
+          ],
+          "sourceNote": "Microsoft 官方博客，美国当地12月8日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-09-15",
+          "category": "AI人物发言",
+          "title": "Suno CEO 主张按人类创作贡献区分变现",
+          "what": "Suno 联合创始人兼 CEO Mikey Shulman 回应流媒体平台对全 AI 生成音乐的变现安排，主张看人的参与和创作意图，而非仅凭是否使用 AI 工具。",
+          "why": "平台仍需定义可核验的创作贡献与申诉方式；Suno 的倡议不等于其他平台已改规则。",
+          "sources": [
+            {
+              "name": "Suno",
+              "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem"
+            }
+          ],
+          "sourceNote": "Suno 官网12月7日发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-09-16",
+          "category": "社交热点追踪",
+          "title": "未证实：NVIDIA 季报是否再次延期",
+          "what": "路透社转述 Semafor 援引知情人士称，部分 NVIDIA 董事倾向为已延期季报预留更多时间。已核实的是 SEC 已披露首次延期通知；截至发稿未核实到第二次延期决定或新的 CEO 变动公告。",
+          "why": "董事内部讨论不等于董事会决议。判断是否再延期，应以公司及 SEC 正式披露为准。",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/"
+            },
+            {
+              "name": "SEC",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
+            }
+          ],
+          "sourceNote": "路透社北京时间12月8日10:37报道；旧 SEC 文件为背景。未把转载当独立证实。",
+          "publishedAt": "2026-12-08T10:37:45+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期13条新闻、2条人物发言、1条未证实。核对主要模型与芯片企业、监管公告及 X、Facebook、微博、抖音公开索引；不把转发当作独立证实或全网热度。"
+    },
     {
       "id": "2026-12-08",
       "date": "2026-12-08",
