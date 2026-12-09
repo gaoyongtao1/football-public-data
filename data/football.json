@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09 06:41",
+  "updatedAt": "2026-12-09 18:20",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-08",
+  "coverageEnd": "2026-12-09",
   "plans": [
     {
       "id": "20261102-0",
@@ -2633,6 +2633,74 @@
           ],
           "kickoff": "2026-12-09 04:00",
           "source": "https://www.sofascore.com/news/aston-villa-1-1-psg-pachos-late-header-earns-paris-a-point",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261209-0",
+      "date": "2026-12-09",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-09 18:17读取竞彩猫同页国内固定奖金（第三方快照）；体彩官方更新时间、终端实时可售和正式首发未核实。",
+      "note": "参考1.8963（约1.90）。利物浦欧冠前5轮进17球，近17个小组或联赛阶段主场赢16场，但刚负切尔西、格拉文贝赫缺阵；多特近11个欧冠主场7胜3平1负，唯一败仗为上季负国米。两腿均预计次日06:00结束，非实际终场。",
+      "legs": [
+        {
+          "number": "周三008",
+          "home": "利物浦",
+          "away": "波尔图",
+          "pick": "主胜",
+          "odds": 1.29,
+          "score": null,
+          "kickoff": "2026-12-10 04:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周三009",
+          "home": "多特蒙德",
+          "away": "国际米兰",
+          "pick": "让胜",
+          "odds": 1.47,
+          "score": null,
+          "kickoff": "2026-12-10 04:00",
+          "source": "",
+          "handicap": 1,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261209-1",
+      "date": "2026-12-09",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-09 18:17读取竞彩猫同页国内固定奖金（第三方快照）；体彩官方更新时间、终端实时可售和正式首发未核实。",
+      "note": "参考1.9040。贝蒂斯近11个欧战主场8胜2平1负，科莫本季欧冠前5场每场先得分；南安普敦前9个联赛主场8胜1平，但刚负狼队，唐斯缺阵。预计次日03:45和06:00结束，非实际终场。",
+      "legs": [
+        {
+          "number": "周三002",
+          "home": "皇家贝蒂斯",
+          "away": "科莫",
+          "pick": "让胜",
+          "odds": 1.4,
+          "score": null,
+          "kickoff": "2026-12-10 01:45",
+          "source": "",
+          "handicap": 1,
+          "finishedAt": null
+        },
+        {
+          "number": "周三010",
+          "home": "南安普敦",
+          "away": "伯恩利",
+          "pick": "主胜",
+          "odds": 1.36,
+          "score": null,
+          "kickoff": "2026-12-10 04:00",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
