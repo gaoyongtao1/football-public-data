@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09 18:20",
+  "updatedAt": "2026-12-10 06:00",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-09",
   "plans": [
@@ -2686,9 +2686,12 @@
           "away": "科莫",
           "pick": "让胜",
           "odds": 1.4,
-          "score": null,
+          "score": [
+            0,
+            0
+          ],
           "kickoff": "2026-12-10 01:45",
-          "source": "",
+          "source": "https://www.realbetisbalompie.es/partido/betis/como/208781/2027/",
           "handicap": 1,
           "finishedAt": null
         },
@@ -2698,9 +2701,12 @@
           "away": "伯恩利",
           "pick": "主胜",
           "odds": 1.36,
-          "score": null,
+          "score": [
+            1,
+            1
+          ],
           "kickoff": "2026-12-10 04:00",
-          "source": "",
+          "source": "https://www.fotmob.com/matches/burnley-vs-southampton/2als17",
           "handicap": null,
           "finishedAt": null
         }
