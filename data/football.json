@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10 06:00",
+  "updatedAt": "2026-12-10 06:04",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-09",
   "plans": [
@@ -2652,11 +2652,14 @@
           "away": "波尔图",
           "pick": "主胜",
           "odds": 1.29,
-          "score": null,
+          "score": [
+            1,
+            2
+          ],
           "kickoff": "2026-12-10 04:00",
-          "source": "",
+          "source": "https://www.theguardian.com/football/live/2026/dec/09/liverpool-v-porto-champions-league-live",
           "handicap": null,
-          "finishedAt": null
+          "finishedAt": "2026-12-10 05:53"
         },
         {
           "number": "周三009",
@@ -2664,9 +2667,12 @@
           "away": "国际米兰",
           "pick": "让胜",
           "odds": 1.47,
-          "score": null,
+          "score": [
+            2,
+            1
+          ],
           "kickoff": "2026-12-10 04:00",
-          "source": "",
+          "source": "https://www.fotmob.com/nl/matches/inter-vs-borussia-dortmund/2t2j4i",
           "handicap": 1,
           "finishedAt": null
         }
