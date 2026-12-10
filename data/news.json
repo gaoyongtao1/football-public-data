@@ -1,8 +1,262 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-09 08:00",
+  "updatedAt": "2026-12-10T08:03:20+08:00",
   "issues": [
+    {
+      "id": "2026-12-10",
+      "date": "2026-12-10",
+      "title": "AI早报｜2026年12月10日",
+      "summary": "今日最值得关注：NVIDIA 补交季度报告，披露财报内控重大缺陷和多项调查；公司称未导致此前财报或本季业绩错报。",
+      "windowStart": "2026-12-09T00:00:00+08:00",
+      "windowEnd": "2026-12-10T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-10-01",
+          "category": "公司治理",
+          "title": "NVIDIA 补交季度报告，披露多项调查与出口合规风险",
+          "what": "NVIDIA 正式提交截至10月25日的季度10-Q，披露财报内控存在重大缺陷、多个联邦及州机构正在调查相关事项，并称部分受控产品交付的自查可能带来重大罚款。",
+          "why": "公司称缺陷未导致此前财报或本季业绩错报，调查尚无最终结论；另据8-K，黄仁勋的年度基本工资降为1美元，至2028财年末不参与现金激励。",
+          "sources": [
+            {
+              "name": "NVIDIA 8-K",
+              "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/0ad2360f-2210-48b0-be27-c38b3268abbf.pdf"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed"
+            }
+          ],
+          "sourceNote": "路透社北京时间12月10日05:46报道；8-K另载高管薪酬安排。",
+          "publishedAt": "2026-12-10T05:46:47+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-10-02",
+          "category": "芯片财报",
+          "title": "Broadcom 单季 AI 半导体收入223亿美元",
+          "what": "Broadcom 2026财年第四季度营收约354亿美元，AI 半导体收入223亿美元、同比增245%；公司预计下季总营收约387亿美元，其中 AI 半导体约260亿美元。",
+          "why": "本季 AI 芯片收入约占总收入63%；260亿美元是管理层指引，不是已经实现的业绩。",
+          "sources": [
+            {
+              "name": "Broadcom 财报原文",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-announces-fourth-quarter-211500261.html"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/"
+            }
+          ],
+          "sourceNote": "公司财报于北京时间12月10日05:15发布。",
+          "publishedAt": "2026-12-10T05:15:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-10-03",
+          "category": "企业智能体",
+          "title": "Google 扩大 Gemini 企业智能体可用范围",
+          "what": "Google 扩大 Gemini 企业智能体的全球可用范围，预览可拥有独立身份的个人和团队 minis，并让管理员选用 Claude Opus 5.5、Sonnet 5.5；OpenAI 模型计划下周进入预览。",
+          "why": "团队 minis 可用独立 Workspace 账户参与邮件与协作；不同模型是分步开放，不是所有客户已可使用三家的模型。",
+          "sources": [
+            {
+              "name": "Google",
+              "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+            }
+          ],
+          "sourceNote": "Google 官方12月9日发文。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-10-04",
+          "category": "企业组织",
+          "title": "阿里巴巴整合四支团队，成立企业 AI 事业部",
+          "what": "阿里巴巴在 Alibaba Token Hub 下成立 Enterprise AI，由陈宇森负责，整合千问办公、钉钉、Qoder 和瓴羊及其企业软件产品。",
+          "why": "办公入口、编程和数据产品归入同一团队，有助于统一面向企业的交付；不等于各产品已合并或统一定价。",
+          "sources": [
+            {
+              "name": "科创板日报（东方财富刊载）",
+              "url": "https://finance.eastmoney.com/a/202612093951075593.html"
+            },
+            {
+              "name": "重庆日报",
+              "url": "https://app.cqrb.cn/shishi/2026-12-09/2841744_pc.html"
+            }
+          ],
+          "sourceNote": "《科创板日报》北京时间12月9日14:41报道。",
+          "publishedAt": "2026-12-09T14:41:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-10-05",
+          "category": "政策与网络",
+          "title": "工信部部署面向 AI 应用的新一代通信网建设",
+          "what": "工信部在成都召开推进会，提出部署超高速骨干网络，推动网络架构更好支持 AI 应用，并推进通信网与算力网、新型电网等协同规划建设。",
+          "why": "AI 基础设施的约束不只有芯片，也包括跨区域调度和电力配套；这次是落实既有方案，不是宣告网络已经建成。",
+          "sources": [
+            {
+              "name": "工信部系统发布",
+              "url": "https://hunca.miit.gov.cn/xwdt/xydt/art/2026/art_f3db8d4365194425a6ea15269d111246.html"
+            }
+          ],
+          "sourceNote": "会议12月8日召开；所引工信部系统页面北京时间12月9日09:08发布。",
+          "publishedAt": "2026-12-09T09:08:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-10-06",
+          "category": "车载 AI",
+          "title": "Rivian 宣布 RAP1 芯片量产，车载助手将接入 Claude",
+          "what": "Rivian 在 Autonomy & AI Day 宣布自产辅助驾驶芯片 RAP1 进入量产，车载助手计划整合 Anthropic Claude 和 OpenAI GPT-Live 语音模型。",
+          "why": "自研芯片与外部模型分属辅助驾驶和交互两条线；车载助手的功能发布计划不等于已向所有车辆推送。",
+          "sources": [
+            {
+              "name": "Rivian 发布会",
+              "url": "https://rivian.com/events/autonomy-and-ai-day"
+            },
+            {
+              "name": "Rivian 公告",
+              "url": "https://finance.yahoo.com/technology/ai/articles/rivian-advances-autonomy-point-point-181500517.html"
+            }
+          ],
+          "sourceNote": "发布会北京时间12月10日02:00开始。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-10-07",
+          "category": "平台用量",
+          "title": "OpenRouter 报告：开放权重模型流量占比一度达78%",
+          "what": "OpenRouter 年报统计约2090亿次请求；11月23日当周，开放权重模型占平台 Token 用量78%，而闭源权重模型仍占平台花费约四分之三。",
+          "why": "调用量和支出结构不是同一回事；这份数据来自模型聚合平台，不能外推到所有 AI 服务或厂商。",
+          "sources": [
+            {
+              "name": "OpenRouter 年报",
+              "url": "https://openrouter.ai/state-of-ai/2026"
+            },
+            {
+              "name": "The Register",
+              "url": "https://www.theregister.com/ai-and-ml/2026/12/09/2026-was-the-year-open-weight-models-won-the-battle-for-tokens/5315656"
+            }
+          ],
+          "sourceNote": "报告正文只标2026年12月；12月9日 The Register 对报告作出同期报道。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-10-08",
+          "category": "工业应用",
+          "title": "Mazda 用 Astra 做碰撞件与气动设计仿真",
+          "what": "OpenAI 披露与 Mazda 的合作：Astra 找到一款仿真中吸能接近矩形原件两倍的防撞吸能盒；另一项车头局部优化则在整车仿真里反而增加总阻力。",
+          "why": "后一个结果说明局部指标改善不等于整车性能变好；案例数据是仿真结果，不是量产车或实车碰撞成绩。",
+          "sources": [
+            {
+              "name": "OpenAI 案例",
+              "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+            }
+          ],
+          "sourceNote": "OpenAI 官方12月9日公布案例。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-10-09",
+          "category": "国产模型",
+          "title": "蚂蚁数科开放 LingDT-Decision-Fast-1.0 权重",
+          "what": "蚂蚁数科基于 Ling-3.0-Tiny 后训练推出非自回归模型 LingDT-Decision-Fast-1.0，面向判断、单选、评分和结构化信息抽取。",
+          "why": "它把只需返回标签或字段的任务交给专门模型；团队评测不等于跨行业独立验证。",
+          "sources": [
+            {
+              "name": "蚂蚁数科模型卡",
+              "url": "https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.0"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/039/096.htm"
+            }
+          ],
+          "sourceNote": "开发团队模型卡已公开，IT之家北京时间12月9日报道。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-10-10",
+          "category": "企业部署",
+          "title": "Anthropic 参投 punctua，主攻 Claude 企业落地",
+          "what": "企业 AI 初创公司 punctua 宣布推出服务，帮助大型企业把 Claude 接入核心业务流程；Lightspeed 领投，Anthropic 参投，金额未披露。",
+          "why": "竞争正在从卖模型调用转向负责流程接入和实际部署；融资公告没有给出客户规模或收入数据。",
+          "sources": [
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/09/anthropic-lightspeed-punctua-ai-startup"
+            }
+          ],
+          "sourceNote": "Axios 于北京时间12月9日18:00报道。",
+          "publishedAt": "2026-12-09T18:00:05+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-10-11",
+          "category": "游戏应用",
+          "title": "Astrocade 披露累计融资1.28亿美元",
+          "what": "Astrocade 向 TechCrunch 披露累计融资达到1.28亿美元；其产品让创作者通过自然语言生成、编辑和发布可玩的游戏。",
+          "why": "1.28亿美元是累计额，不是本轮金额；游戏能否留住玩家、创作者能否持续收入，不能由融资规模推断。",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/"
+            }
+          ],
+          "sourceNote": "TechCrunch 北京时间12月10日00:33报道。",
+          "publishedAt": "2026-12-10T00:33:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-10-12",
+          "category": "AI人物发言",
+          "title": "Sundar Pichai：单一模型无法包办企业任务",
+          "what": "Google CEO Sundar Pichai 在发布 Gemini 企业智能体更新时称，不同工作需要不同模型；他同时披露 Gemini 4 Neon 处理量达到100万亿 Token 的速度较此前模型快50%。",
+          "why": "前半是平台产品判断，后半是 Google 自报的使用进度，不能解读为单次推理速度快50%。",
+          "sources": [
+            {
+              "name": "Sundar Pichai 署名文章",
+              "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+            }
+          ],
+          "sourceNote": "Google CEO 官方署名文章，12月9日；未公布当日具体时刻。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-10-13",
+          "category": "热门硬件消息",
+          "title": "未证实：Apple 据报争取2027年推出机械臂版 HomeView",
+          "what": "Bloomberg 报道 Apple 在测试约9英寸显示屏、配可动支臂的 HomeView 版本，并以2027年推出为目标；目前未见 Apple 公布对应产品、价格或上市日。",
+          "why": "这是消费 AI 硬件的一条可追踪线索；多家媒体跟进不构成独立确认，内部目标也不等于正式上市计划。",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview"
+            },
+            {
+              "name": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/08/robot-homeview-2027-launch/"
+            }
+          ],
+          "sourceNote": "The Verge 于北京时间12月9日05:25转述 Bloomberg；事实未证实，报道时间可核。",
+          "publishedAt": "2026-12-09T05:25:51+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期11条新闻、1条人物发言、1条未证实。报道时间与事件时间分别标注；公司数据、调查进展和媒体消息不作同一口径。"
+    },
     {
       "id": "2026-12-09",
       "date": "2026-12-09",
