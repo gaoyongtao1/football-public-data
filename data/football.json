@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10 18:23",
+  "updatedAt": "2026-12-11 06:49",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-10",
   "plans": [
@@ -2732,9 +2732,12 @@
           "away": "格拉茨风暴",
           "pick": "主胜",
           "odds": 1.25,
-          "score": null,
+          "score": [
+            1,
+            0
+          ],
           "kickoff": "2026-12-11 01:45",
-          "source": "",
+          "source": "https://www.az.nl/inside-az/nieuws/2026/december/liveblog-az-sturm-graz",
           "handicap": null,
           "finishedAt": null
         },
@@ -2744,11 +2747,14 @@
           "away": "桑德兰",
           "pick": "主胜",
           "odds": 1.6,
-          "score": null,
+          "score": [
+            3,
+            0
+          ],
           "kickoff": "2026-12-11 04:00",
-          "source": "",
+          "source": "https://www.theguardian.com/football/live/2026/dec/10/milan-sunderland-bournemouth-viktoria-plzen-europa-league-live",
           "handicap": null,
-          "finishedAt": null
+          "finishedAt": "2026-12-11 05:58"
         }
       ]
     },
@@ -2766,9 +2772,12 @@
           "away": "贝西克塔斯",
           "pick": "主胜",
           "odds": 1.2,
-          "score": null,
+          "score": [
+            4,
+            0
+          ],
           "kickoff": "2026-12-11 04:00",
-          "source": "",
+          "source": "https://www.theguardian.com/football/live/2026/dec/10/milan-sunderland-bournemouth-viktoria-plzen-europa-league-live",
           "handicap": null,
           "finishedAt": null
         },
@@ -2778,11 +2787,14 @@
           "away": "阿贾克斯",
           "pick": "客胜",
           "odds": 1.73,
-          "score": null,
+          "score": [
+            2,
+            0
+          ],
           "kickoff": "2026-12-11 04:00",
-          "source": "",
+          "source": "https://www.ajax.nl/liveblogs/liveblog-stvv-ajax-10-december/",
           "handicap": null,
-          "finishedAt": null
+          "finishedAt": "2026-12-11 05:51"
         }
       ]
     }
