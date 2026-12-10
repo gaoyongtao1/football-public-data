@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10 06:04",
+  "updatedAt": "2026-12-10 18:23",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-09",
+  "coverageEnd": "2026-12-10",
   "plans": [
     {
       "id": "20261102-0",
@@ -2713,6 +2713,74 @@
           ],
           "kickoff": "2026-12-10 04:00",
           "source": "https://www.fotmob.com/matches/burnley-vs-southampton/2als17",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261210-0",
+      "date": "2026-12-10",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-10 18:22读取竞彩猫同页国内固定奖金（第三方快照）；体彩官方奖金更新时间、终端实时可售和正式首发未核实。",
+      "note": "参考2.0000。阿尔克马尔欧联前五轮三胜，格拉茨风暴换帅后赢下联赛首战。AC米兰赛前五连胜，但边路有伤停，桑德兰欧联积分领先。两腿预计次日03:45和06:00结束，非实际终场。",
+      "legs": [
+        {
+          "number": "周四004",
+          "home": "阿尔克马尔",
+          "away": "格拉茨风暴",
+          "pick": "主胜",
+          "odds": 1.25,
+          "score": null,
+          "kickoff": "2026-12-11 01:45",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周四006",
+          "home": "AC米兰",
+          "away": "桑德兰",
+          "pick": "主胜",
+          "odds": 1.6,
+          "score": null,
+          "kickoff": "2026-12-11 04:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261210-1",
+      "date": "2026-12-10",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-10 18:22读取竞彩猫同页国内固定奖金（第三方快照）；体彩官方奖金更新时间、终端实时可售和正式首发未核实。",
+      "note": "参考2.0760。勒沃库森欧联前五轮四胜，贝西克塔斯上轮联赛6:2取胜且反击较快。阿贾克斯欧协联三连胜，圣图尔登此前3胜1平、仅失一球。两腿预计次日06:00结束，非实际终场。",
+      "legs": [
+        {
+          "number": "周四008",
+          "home": "勒沃库森",
+          "away": "贝西克塔斯",
+          "pick": "主胜",
+          "odds": 1.2,
+          "score": null,
+          "kickoff": "2026-12-11 04:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周四010",
+          "home": "圣图尔登",
+          "away": "阿贾克斯",
+          "pick": "客胜",
+          "odds": 1.73,
+          "score": null,
+          "kickoff": "2026-12-11 04:00",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
