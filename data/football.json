@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11 06:49",
+  "updatedAt": "2026-12-11 18:26",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-10",
+  "coverageEnd": "2026-12-11",
   "plans": [
     {
       "id": "20261102-0",
@@ -2795,6 +2795,40 @@
           "source": "https://www.ajax.nl/liveblogs/liveblog-stvv-ajax-10-december/",
           "handicap": null,
           "finishedAt": "2026-12-11 05:51"
+        }
+      ]
+    },
+    {
+      "id": "20261211-0",
+      "date": "2026-12-11",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-11 18:24读取竞彩猫同页国内固定奖金（第三方快照）；体彩官方奖金更新时间、终端实时可售和正式首发未核实。",
+      "note": "参考2.1855。马格德堡上轮3:0胜沃尔夫斯堡，纽伦堡两人停赛但本季已进29球。博尔顿近五次联赛交锋3胜2平，雷克斯汉姆客平诺维奇后连续六场不败。两腿预计次日03:30和06:00结束，非实际终场。其余配对超过2.20，无备选。",
+      "legs": [
+        {
+          "number": "周五003",
+          "home": "马格德堡",
+          "away": "纽伦堡",
+          "pick": "主胜",
+          "odds": 1.55,
+          "score": null,
+          "kickoff": "2026-12-12 01:30",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周五007",
+          "home": "博尔顿",
+          "away": "雷克斯汉姆",
+          "pick": "让胜",
+          "odds": 1.41,
+          "score": null,
+          "kickoff": "2026-12-12 04:00",
+          "source": "",
+          "handicap": 1,
+          "finishedAt": null
         }
       ]
     }
