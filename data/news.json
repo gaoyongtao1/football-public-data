@@ -1,8 +1,342 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-10T08:03:20+08:00",
+  "updatedAt": "2026-12-11T08:04:21+08:00",
   "issues": [
+    {
+      "id": "2026-12-11",
+      "date": "2026-12-11",
+      "title": "AI早报｜2026年12月11日",
+      "summary": "今日最值得关注：SpaceX 披露四处超算园区预计投资1640亿美元，同日 Nscale 因融资未落实暂停另一座 AI 园区施工。",
+      "windowStart": "2026-12-10T00:00:00+08:00",
+      "windowEnd": "2026-12-11T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-11-01",
+          "category": "算力基建",
+          "title": "SpaceX 披露四座超算园区投资预计达1640亿美元",
+          "what": "SpaceX 披露美国四处现有或规划超算园区的预计投资合计1640亿美元；亚利桑那州科奇斯县项目获特别用途许可，拟建规模为6吉瓦。",
+          "why": "总额是公司预计，不是已投入金额；单项土地用途许可也不等于建设、供电和投运手续全部完成。",
+          "sources": [
+            {
+              "name": "SpaceX 园区说明",
+              "url": "https://www.spacex.com/updates#supercomputer-principles"
+            },
+            {
+              "name": "《华尔街日报》",
+              "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/spacex-wins-approval-for-50-billion-arizona-data-center-zfwWtxiOrBOVcWL2BpRV"
+            }
+          ],
+          "sourceNote": "12月10日披露。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-11-02",
+          "category": "国内政策",
+          "title": "中央经济工作会议部署“人工智能+”与风险治理",
+          "what": "12月9日至10日举行的中央经济工作会议提出深入推进“人工智能+”，完善人工智能治理和风险防范处置体系，并加强对就业影响的监测评估。",
+          "why": "产业应用、治理、就业被纳入同一工作部署；具体实施仍需看各部门后续措施。",
+          "sources": [
+            {
+              "name": "新华社",
+              "url": "https://www1.xinhuanet.com/politics/leaders/20261210/42d1d25494a24ccd9e37e8e6ffc1f057/c.html"
+            }
+          ],
+          "sourceNote": "新华社12月10日18:07发布。",
+          "publishedAt": "2026-12-10T18:07:13+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-11-03",
+          "category": "算力融资",
+          "title": "Nscale 因融资尚未落实暂停 Monarch 施工",
+          "what": "Nscale 确认暂缓西弗吉尼亚州 Monarch 园区施工；该项目拟服务 Anthropic，公司预计融资于2027年第一季度完成，届时再复工。",
+          "why": "同一天既有新增算力投资计划，也有项目因融资未落实而暂停；签约规模不能当作已交付算力。",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/"
+            }
+          ],
+          "sourceNote": "路透社12月10日09:23引述公司声明。",
+          "publishedAt": "2026-12-10T09:23:21+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-11-04",
+          "category": "机器人并购",
+          "title": "Black Forest Labs 收购 mimic robotics",
+          "what": "Black Forest Labs 宣布收购苏黎世的 mimic robotics，60多名成员将加入其新设机器人部门，交易金额未披露。",
+          "why": "FLUX 背后的生成模型团队将业务扩展到面向制造业的机器人系统，并计划提供世界动作模型。",
+          "sources": [
+            {
+              "name": "Black Forest Labs",
+              "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+            }
+          ],
+          "sourceNote": "12月10日公司公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-11-05",
+          "category": "消费硬件",
+          "title": "Google Gemini 眼镜开售，小米发布2799元 AI 眼镜 Pro",
+          "what": "Google 宣布与 Gentle Monster、Warby Parker 合作的 Gemini 眼镜开始销售，支持实时翻译；小米同日发布 AI 眼镜 Pro，商城标价2799元。",
+          "why": "两个新品把竞争带到随身入口；应分别比较手机依赖、功能区域和适用场景。",
+          "sources": [
+            {
+              "name": "Google",
+              "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+            },
+            {
+              "name": "小米商城",
+              "url": "https://www.mi.com/shop/buy/detail?product_id=25988"
+            },
+            {
+              "name": "IT之家发布会现场",
+              "url": "https://www.ithome.com/1/040/115.htm"
+            }
+          ],
+          "sourceNote": "12月10日上线及发布；Google 部分功能需搭配特定手机。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-11-06",
+          "category": "视频模型",
+          "title": "GensPI 发布 Vidu S3 两款模型的代码和权重",
+          "what": "GensPI 发布 S3-Avatar 和 S3-Editing，前者用于实时数字角色互动，后者侧重直播或视频中的服装、背景等编辑。",
+          "why": "开发者可评估自部署，不过权重访问与使用许可应分别查看模型卡。",
+          "sources": [
+            {
+              "name": "GensPI 公告",
+              "url": "https://www.prnewswire.com/news-releases/genspi-release-vidu-s3-for-ai-characters-that-take-direction-in-real-time-302963161.html"
+            },
+            {
+              "name": "Hugging Face 模型卡",
+              "url": "https://huggingface.co/GensPI/Vidu-S3"
+            }
+          ],
+          "sourceNote": "公司稿12月10日22:00发布。",
+          "publishedAt": "2026-12-10T22:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-11-07",
+          "category": "企业模型",
+          "title": "Palantir 与 Thinking Machines Lab 合作训练企业专用模型",
+          "what": "双方宣布将 Tinker 微调平台及 Inkling 开放权重模型接入 Palantir 的企业工作流；公告称客户拥有微调后的权重。",
+          "why": "企业可把专有数据用于定制；微调权重归属仍须与底座模型许可分开理解。",
+          "sources": [
+            {
+              "name": "双方联合公告",
+              "url": "https://markets.ptc.ft.markitdigital.com/data/announce/detail?dockey=600-202612100659BIZWIRE_USPRX____20261210_BW962984-1"
+            },
+            {
+              "name": "Palantir 公告目录",
+              "url": "https://www.palantir.com/newsroom/press-releases"
+            }
+          ],
+          "sourceNote": "12月10日联合公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-11-08",
+          "category": "企业智能体",
+          "title": "Meta 将 Muse for Small Business 推至澳大利亚",
+          "what": "Meta 宣布在澳大利亚推出面向小企业的 Muse，并新增 Xero、Adobe、HubSpot 等六个连接器。",
+          "why": "把财务、营销和客户数据接入同一个助理；实际可用连接器因市场和账户而异。",
+          "sources": [
+            {
+              "name": "Meta",
+              "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/"
+            }
+          ],
+          "sourceNote": "12月10日 Meta 公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-11-09",
+          "category": "智能体商业",
+          "title": "Google 将 UCP 直接结账扩到 YouTube Ads",
+          "what": "Google 宣布把通用商业协议 UCP 的直接结账扩至 YouTube Ads，同时增加 BigCommerce、Salesforce、Stripe 等平台的商家接入路径。",
+          "why": "商家仍是交易主体；协议扩展意味着结账可从广告等入口发起，并不代表所有商家都已开通。",
+          "sources": [
+            {
+              "name": "Google",
+              "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/"
+            }
+          ],
+          "sourceNote": "12月10日 Google 公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-11-10",
+          "category": "行业融资",
+          "title": "Rogo 融资4亿美元，Runlayer 融资9000万美元",
+          "what": "Rogo 宣布以37.5亿美元估值完成E轮，称年度经常性收入超1亿美元；Runlayer 宣布获 ICONIQ 领投的9000万美元B轮。",
+          "why": "两笔融资分别投向金融专业任务和企业智能体管控；Rogo 收入数据为公司披露。",
+          "sources": [
+            {
+              "name": "Rogo 公告",
+              "url": "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html"
+            },
+            {
+              "name": "Runlayer",
+              "url": "https://www.runlayer.com/blog/series-b"
+            }
+          ],
+          "sourceNote": "12月10日两家公司公布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-11-11",
+          "category": "产业应用",
+          "title": "昆仑万维天工配音台上线，覆盖38种语言",
+          "what": "昆仑万维旗下 SkyProduction 上线配音台，覆盖38种语言，并把译制、配音、试听校对和成片导出放入同一流程。",
+          "why": "对短剧出海，能否校正术语、口型和角色语气，比语言数量更能决定成片质量。",
+          "sources": [
+            {
+              "name": "中国证券报",
+              "url": "https://www.cs.com.cn/ssgs/01/2026/12/10/detail_2026121010058095.html"
+            }
+          ],
+          "sourceNote": "12月10日上线。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-11-12",
+          "category": "端侧算力",
+          "title": "江波龙披露手机端部署30B MoE 模型",
+          "what": "江波龙在12月10日公开的投资者关系记录中称，已在智能手机上完整部署一个300亿参数的混合专家模型。",
+          "why": "演示说明内存与存储协同有用；未公开同口径速度、功耗和可用机型，不等于已量产或广泛支持。",
+          "sources": [
+            {
+              "name": "江波龙投资者关系记录",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80419739&gather=1&id=12754316"
+            },
+            {
+              "name": "IT之家公告转述",
+              "url": "https://www.ithome.com/1/040/145.htm"
+            }
+          ],
+          "sourceNote": "活动在12月8日，记录12月10日披露。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-11-13",
+          "category": "服务运行",
+          "title": "OpenAI 确认 ChatGPT 网页及 Codex Web 错误已恢复",
+          "what": "OpenAI 状态页确认，影响对话、Dots、Projects、ChatGPT Work、Codex Web 等功能的错误率已回落。",
+          "why": "这是一次服务故障恢复，不代表功能、配额或产品政策发生变更。",
+          "sources": [
+            {
+              "name": "OpenAI 状态页",
+              "url": "https://status.openai.com/incidents/c2mx5gsw"
+            }
+          ],
+          "sourceNote": "12月10日状态页更新。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-11-14",
+          "category": "行业人物",
+          "title": "TIME 选出 Anthropic CEO Dario Amodei 为年度人物",
+          "what": "TIME 公布2026年度人物为 Anthropic 联合创始人兼 CEO Dario Amodei；封面采访涵盖公司的成长与前沿模型风险。",
+          "why": "当选是12月10日新闻；长访谈之一录于11月30日，不当作本期新发言。",
+          "sources": [
+            {
+              "name": "TIME",
+              "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+            }
+          ],
+          "sourceNote": "12月10日刊发。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-11-15",
+          "category": "AI人物发言",
+          "title": "王兴兴判断：具身智能接近“GPT时刻”",
+          "what": "宇树科技创始人兼 CEO 王兴兴在杭州国际人工智能开放创新会议上表示，他认为具身智能接近突破临界点，举出的依据是头部公司加大机器人和数据投入。",
+          "why": "这是对技术发展阶段的判断，投入增加不等于通用能力已被验证。",
+          "sources": [
+            {
+              "name": "每日经济新闻现场报道",
+              "url": "https://www.nbd.com.cn/articles/2026-12-10/4674497.html"
+            }
+          ],
+          "sourceNote": "12月10日杭州现场发言，11:47报道。",
+          "publishedAt": "2026-12-10T11:47:18+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-11-16",
+          "category": "AI人物发言",
+          "title": "Amazon 设备负责人谈 Alexa 的移动硬件计划",
+          "what": "Amazon 设备与服务高级副总裁 Panos Panay 在 Bloomberg 访谈中表示，公司计划从2027年起陆续推出搭载 Alexa 的移动 AI 设备。",
+          "why": "方向是让 Alexa 离开家庭音箱；他没有公布具体型号、售价或确定上市日。",
+          "sources": [
+            {
+              "name": "Bloomberg 原访谈",
+              "url": "https://www.youtube.com/watch?v=qldgoTOsduY"
+            }
+          ],
+          "sourceNote": "12月10日访谈发布，实际录制时刻未披露。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-11-17",
+          "category": "热门未证实",
+          "title": "未证实：DeepSeek 或寻求约2500亿美元 IPO 估值",
+          "what": "路透社引述知情人士称，DeepSeek 考虑以上海为上市地点，并可能在2027年2月初前提交申请；公司未回应其置评请求。",
+          "why": "估值与申报时点均为匿名消息来源所述，未见公司确认或公开申请文件。",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+            }
+          ],
+          "sourceNote": "12月10日17:12报道；未核实独立热度指标。",
+          "publishedAt": "2026-12-10T17:12:03+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-11-18",
+          "category": "发布时间存疑",
+          "title": "时间待核实：OpenAI 报告单次推理用电中位数0.33瓦时",
+          "what": "OpenAI 技术报告按2026年7月样本估算，ChatGPT 和 Codex 每次请求用电中位数为0.33瓦时、均值为2.9瓦时，现场耗水中位数为0.002毫升。",
+          "why": "两种用电统计相差近9倍，不能用中位数代表总耗电；报告也区分现场和发电侧用水。",
+          "sources": [
+            {
+              "name": "OpenAI 技术报告",
+              "url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+            },
+            {
+              "name": "OpenAI 说明",
+              "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+            }
+          ],
+          "sourceNote": "官方页标12月9日，最初发布换算至北京时间是否落在本期未确认；其后报道不作为首次发布时间。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期14条新闻、2条人物发言、1条未证实消息和1条发布时间存疑。投资计划、已完成融资和已建成算力分别标注。"
+    },
     {
       "id": "2026-12-10",
       "date": "2026-12-10",
