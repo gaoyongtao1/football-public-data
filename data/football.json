@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11 18:26",
+  "updatedAt": "2026-12-12 07:50",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-11",
   "plans": [
@@ -2812,11 +2812,14 @@
           "away": "纽伦堡",
           "pick": "主胜",
           "odds": 1.55,
-          "score": null,
+          "score": [
+            1,
+            1
+          ],
           "kickoff": "2026-12-12 01:30",
-          "source": "",
+          "source": "https://www.bundesliga.com/de/2bundesliga/news/1-fc-magdeburg-1-fc-nuernberg-spieltag-15-spielbericht-highlights-40376",
           "handicap": null,
-          "finishedAt": null
+          "finishedAt": "2026-12-12 03:23"
         },
         {
           "number": "周五007",
@@ -2824,11 +2827,14 @@
           "away": "雷克斯汉姆",
           "pick": "让胜",
           "odds": 1.41,
-          "score": null,
+          "score": [
+            1,
+            0
+          ],
           "kickoff": "2026-12-12 04:00",
-          "source": "",
+          "source": "https://www.skysports.com/football/bolton-wanderers-vs-wrexham/8297373537603303232",
           "handicap": 1,
-          "finishedAt": null
+          "finishedAt": "2026-12-12 05:53"
         }
       ]
     }
