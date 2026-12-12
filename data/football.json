@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12 07:50",
+  "updatedAt": "2026-12-12 18:19",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-11",
+  "coverageEnd": "2026-12-12",
   "plans": [
     {
       "id": "20261102-0",
@@ -2835,6 +2835,74 @@
           "source": "https://www.skysports.com/football/bolton-wanderers-vs-wrexham/8297373537603303232",
           "handicap": 1,
           "finishedAt": "2026-12-12 05:53"
+        }
+      ]
+    },
+    {
+      "id": "20261212-0",
+      "date": "2026-12-12",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-12 18:17读取竞彩猫同页国内固定奖金（第三方快照）；官方奖金更新时间、终端实时可售和正式首发未核实。懂球帝另列葡萄牙体育客胜1.52，不作为走势。",
+      "note": "参考1.9995。巴黎圣日耳曼联赛10连胜，巴黎FC联赛第三。葡萄牙体育前6个联赛客场进12球，吉尔维森特前7个联赛主场只丢4球。两腿预计12月13日02:15和06:30结束，非实际终场。",
+      "legs": [
+        {
+          "number": "周六013",
+          "home": "巴黎圣日耳曼",
+          "away": "巴黎FC",
+          "pick": "主胜",
+          "odds": 1.29,
+          "score": null,
+          "kickoff": "2026-12-13 00:15",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周六019",
+          "home": "吉尔维森特",
+          "away": "葡萄牙体育",
+          "pick": "客胜",
+          "odds": 1.55,
+          "score": null,
+          "kickoff": "2026-12-13 04:30",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261212-1",
+      "date": "2026-12-12",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-12 18:17读取竞彩猫同页国内固定奖金（第三方快照）；官方奖金更新时间、终端实时可售和正式首发未核实。懂球帝另列葡萄牙体育客胜1.52，不作为走势。",
+      "note": "参考2.0304。多特蒙德前12轮仅丢9球，奥格斯堡各项赛事四连胜。海伦芬联赛七连胜，前进之鹰上轮3:2胜特温特。两腿预计12月13日00:30和03:45结束，非实际终场。",
+      "legs": [
+        {
+          "number": "周六008",
+          "home": "多特蒙德",
+          "away": "奥格斯堡",
+          "pick": "主胜",
+          "odds": 1.41,
+          "score": null,
+          "kickoff": "2026-12-12 22:30",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周六017",
+          "home": "海伦芬",
+          "away": "前进之鹰",
+          "pick": "主胜",
+          "odds": 1.44,
+          "score": null,
+          "kickoff": "2026-12-13 01:45",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
         }
       ]
     }
