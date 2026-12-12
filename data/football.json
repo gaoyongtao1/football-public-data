@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13 03:50",
+  "updatedAt": "2026-12-13 06:50",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-12",
   "plans": [
@@ -2852,9 +2852,12 @@
           "away": "巴黎FC",
           "pick": "主胜",
           "odds": 1.29,
-          "score": null,
+          "score": [
+            2,
+            0
+          ],
           "kickoff": "2026-12-13 00:15",
-          "source": "",
+          "source": "https://parisfc.fr/match-center/men/118495/2026-12-12/paris-saint-germain-vs-paris-fc-ligue-1-mcdonalds/",
           "handicap": null,
           "finishedAt": null
         },
@@ -2864,9 +2867,12 @@
           "away": "葡萄牙体育",
           "pick": "客胜",
           "odds": 1.55,
-          "score": null,
+          "score": [
+            0,
+            4
+          ],
           "kickoff": "2026-12-13 04:30",
-          "source": "",
+          "source": "https://predixly.com/es/partidos/gil-vicente-vs-sporting-cp-2026-12-12/l7oqdehgw02dr51",
           "handicap": null,
           "finishedAt": null
         }
