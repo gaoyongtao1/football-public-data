@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12 18:19",
+  "updatedAt": "2026-12-13 03:50",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-12",
   "plans": [
@@ -2886,9 +2886,12 @@
           "away": "奥格斯堡",
           "pick": "主胜",
           "odds": 1.41,
-          "score": null,
+          "score": [
+            4,
+            2
+          ],
           "kickoff": "2026-12-12 22:30",
-          "source": "",
+          "source": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13/borussia-dortmund-vs-fc-augsburg/liveticker",
           "handicap": null,
           "finishedAt": null
         },
@@ -2898,9 +2901,12 @@
           "away": "前进之鹰",
           "pick": "主胜",
           "odds": 1.44,
-          "score": null,
+          "score": [
+            3,
+            0
+          ],
           "kickoff": "2026-12-13 01:45",
-          "source": "",
+          "source": "https://www.sofascore.com/football/match/go-ahead-eagles-sc-heerenveen/ojbsEjb",
           "handicap": null,
           "finishedAt": null
         }
