@@ -1,8 +1,306 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-11T08:04:21+08:00",
+  "updatedAt": "2026-12-12T08:09:32+08:00",
   "issues": [
+    {
+      "id": "2026-12-12",
+      "date": "2026-12-12",
+      "title": "AI早报｜2026年12月12日",
+      "summary": "今日最值得关注：OpenAI 发布 GPT-6.3 Astra，API 价格不变，Codex 与 Responses API 新增长时运行的持续模式。",
+      "windowStart": "2026-12-11T00:00:00+08:00",
+      "windowEnd": "2026-12-12T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-12-01",
+          "category": "旗舰模型",
+          "title": "OpenAI 推出 GPT-6.3 Astra",
+          "what": "GPT-6.3 Astra 开始向 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu、Enterprise 用户推送，API 每百万 Token 输入、缓存输入、输出分别为8、0.40、40美元。",
+          "why": "Codex 与 Responses API 新增持续模式，官方称有些任务可运行超过一天；Terminal-Bench 4.1 得分67.3%，该测试的估算成本不能外推到所有任务。",
+          "sources": [
+            {
+              "name": "OpenAI发布公告",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/"
+            }
+          ],
+          "sourceNote": "北京时间12月12日03:00，Reuters 报道；价格与能力以官方公告为准。",
+          "publishedAt": "2026-12-12T03:00:53+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-12-02",
+          "category": "芯片与算力",
+          "title": "NVIDIA 拟保留部分海外云系统所有权",
+          "what": "Jensen Huang 在美国众议院闭门听证的事先准备发言中称，将对部分海外区域云服务商供应的新系统保留所有权，并拟以租赁方式提供最新 Vera Rubin 系统。",
+          "why": "若落实，部分买断将转为持续付费，硬件折旧和残值风险更多留在 NVIDIA；这不是所有客户改租，也不代替出口许可。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/china/nvidia-trades-chip-sales-rentals-taking-risks-aging-hardware-2026-12-11/"
+            },
+            {
+              "name": "Axios所见发言稿",
+              "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion"
+            }
+          ],
+          "sourceNote": "12月12日04:05，Reuters 跟进并引述发言；公开执行细则未确认。",
+          "publishedAt": "2026-12-12T04:05:32+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-12-03",
+          "category": "监管",
+          "title": "OpenAI 和 Anthropic 已回复欧盟 AI 办公室",
+          "what": "欧盟委员会发言人 Thomas Regnier 说，AI 办公室已收到 OpenAI 与 Anthropic 对信息请求的回复，正在评估。",
+          "why": "监管流程有了可核查的新进展；回复内容未公开，收到材料不等于认定违规或启动处罚。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says-2026-12-11/"
+            }
+          ],
+          "sourceNote": "12月11日19:44，Reuters 引述欧委会发言人。",
+          "publishedAt": "2026-12-11T19:44:52+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-12-04",
+          "category": "国产模型",
+          "title": "MiniMax 内部模型 MIM 开启小范围内测",
+          "what": "MiniMax 向受信任的机构、企业和研究人员开放 MiniMax Internal Model（MIM）小范围内测，公开版 M4 仍与受控测试版分开。",
+          "why": "同一研发体系采取分级开放；这不是 MIM 权重公开，也不是面向普通用户的 M4 更新。",
+          "sources": [
+            {
+              "name": "科创板日报经财联社发布",
+              "url": "https://cj.sina.com.cn/articles/view/2868676035/aafc85c3020020g80"
+            },
+            {
+              "name": "澎湃新闻向公司核实",
+              "url": "https://m.thepaper.cn/expressNews?contId=34469412"
+            }
+          ],
+          "sourceNote": "12月11日12:22，《科创板日报》报道。",
+          "publishedAt": "2026-12-11T12:22:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-12-05",
+          "category": "产品开放",
+          "title": "Claude Duet 结束研究预览，取消等候名单",
+          "what": "Anthropic 宣布，主动工作助手 Claude Duet 在逾150个国家和地区向 Pro、Max、Ultra、Team 开放，不再设等候名单；欧洲经济区、英国和瑞士尚待推出。",
+          "why": "主动跟进邮件、日历等任务从限量试用转向常规付费产品，仍取决于用户授权与连接范围。",
+          "sources": [
+            {
+              "name": "Claude产品公告",
+              "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+            }
+          ],
+          "sourceNote": "官方日期为美国12月10日；SiliconANGLE 在北京时间12月11日06:50报道。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-12-06",
+          "category": "语音模型",
+          "title": "Google 发布 Gemini Transcribe 1 与 Live 1",
+          "what": "Google 上线两款转写模型；在 Artificial Analysis 测试中，非流式版词错误率2.2%，流式版2.6%，预录音频最长支持8小时。",
+          "why": "长访谈和实时客服可按批处理或流式需求选择；两项错误率来自不同测试设置，不能直接比较。",
+          "sources": [
+            {
+              "name": "Google模型公告",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+            }
+          ],
+          "sourceNote": "Google 公告北京时间12月11日01:00。",
+          "publishedAt": "2026-12-11T01:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-12-07",
+          "category": "国内产品",
+          "title": "字节跳动扣子个人版切换至 TRAE 轻量版",
+          "what": "自12月11日起，扣子官网切换到 TRAE 轻量版，原网址至2027年1月7日自动跳转；工作区数据和已部署服务、既有 API 地址不变。",
+          "why": "对存量用户，这是品牌和入口迁移，不是已部署工作流停服；首次访问新入口需要重新登录。",
+          "sources": [
+            {
+              "name": "扣子官方帮助中心",
+              "url": "https://docs.coze.cn/coze-brand-upgrade-for-personal"
+            }
+          ],
+          "sourceNote": "扣子官方迁移说明；12月11日为执行日而非公告首次发布日期。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-12-08",
+          "category": "研究评测",
+          "title": "无问芯穹公布 DeepResearch Bench II 结果",
+          "what": "无问芯穹披露将评测反馈从单智能体扩展到多智能体协作，Infini-AI DeepResearch 在130题的 DeepResearch Bench II 文本评测中由49.00分升至68.85分。",
+          "why": "说明规划、检索和复核等环节可分开评估；单一榜单的分数不等于通用研究质量。",
+          "sources": [
+            {
+              "name": "无问芯穹技术说明",
+              "url": "https://www.infinigence-ai.com/news-updates/267.html"
+            }
+          ],
+          "sourceNote": "12月11日，公司发布技术详述；测试范围为该榜文本评测。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-12-09",
+          "category": "浏览器工具",
+          "title": "Gemini in Chrome 可按任务匹配已保存的 Skills",
+          "what": "Google 更新桌面 Chrome 的 Gemini Skills，新增自动匹配已保存的技能、对话式创建和附加参考文件等能力。",
+          "why": "复用的是用户保存的指令与资料，不必每次重写流程；是否自动应用由用户设置决定。",
+          "sources": [
+            {
+              "name": "Google产品公告",
+              "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+            }
+          ],
+          "sourceNote": "官方日期为美国12月10日；TechCrunch 北京时间12月11日02:49报道。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-12-10",
+          "category": "应用互联",
+          "title": "Gemini 新增七项应用连接",
+          "what": "Google 为个人 Google 账户逐步增加七项 Gemini 应用连接，覆盖办公、找房与消费查询等服务，官方累计提供超过70项连接。",
+          "why": "接入清单扩大不等于所有功能全球可用；Apple Health 是公告所列后续计划，不算此次已经上线。",
+          "sources": [
+            {
+              "name": "Google连接应用公告",
+              "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+            }
+          ],
+          "sourceNote": "Google 公告北京时间12月11日01:00。",
+          "publishedAt": "2026-12-11T01:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-12-11",
+          "category": "标准治理",
+          "title": "市场监管总局转引我国牵头研制78项 AI 国际标准",
+          "what": "市场监管总局转载《经济日报》报道，我国参与并牵头研制29项基础共性和49项行业应用人工智能国际标准，另提出大模型推理服务安全国际标准提案。",
+          "why": "数字是牵头研制口径，不等于78项均已发布实施；提案尚不能视为已生效标准。",
+          "sources": [
+            {
+              "name": "市场监管总局",
+              "url": "https://www.samr.gov.cn/xw/mtjj/art/2026/art_727ff2b9a8ad4087b41186b4f654aec4.html"
+            }
+          ],
+          "sourceNote": "12月11日16:30，市场监管总局页面发布。",
+          "publishedAt": "2026-12-11T16:30:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-12-12",
+          "category": "公司动态",
+          "title": "OpenAI 回应上海实体设立用途",
+          "what": "媒体查阅工商记录发现，奥链（上海）供应链管理有限公司10月12日成立，注册资本50万元；OpenAI 发言人称设立目的为支持供应链运营。",
+          "why": "本期新信息是媒体披露与公司回应，并非本期新注册，也未公布因此在中国大陆开放 ChatGPT。",
+          "sources": [
+            {
+              "name": "TechWeb经新浪科技刊载",
+              "url": "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkctzrp4940919.shtml"
+            },
+            {
+              "name": "云头条经新浪财经刊载",
+              "url": "https://finance.sina.com.cn/wm/2026-12-11/doc-inkcuspa5872729.shtml"
+            }
+          ],
+          "sourceNote": "12月11日15:54，TechWeb 报道；23:48，云头条转述发言人回应。",
+          "publishedAt": "2026-12-11T15:54:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-12-13",
+          "category": "融资",
+          "title": "3Chat.ai 完成千万元人民币 Pre-A 轮",
+          "what": "据融资公告，面向跨境及外贸销售场景的 3Chat.ai 由奇绩创坛与战略投资者联合投资，蓝狮资本担任财务顾问。",
+          "why": "交易瞄准能够持续跟进客户的岗位型智能体，但融资金额不代表产品已证明销售转化。",
+          "sources": [
+            {
+              "name": "飞象网",
+              "url": "https://www.cctime.com/html/2026-12-11/1748276.htm"
+            }
+          ],
+          "sourceNote": "12月11日14:22，飞象网援引公司融资公告；未披露估值。",
+          "publishedAt": "2026-12-11T14:22:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-12-14",
+          "category": "AI人物发言",
+          "title": "Jeff Klingner 公开解释离开 Google 的原因",
+          "what": "曾在 Google 任工程师14年的 Jeff Klingner 在公开辞职信中表示，他担心 AI 加速改进下一代系统的速度会超过监督能力，因此决定离开。",
+          "why": "这是其个人判断和辞职理由，不能据此推断 Google 的内部研发进度，或视为公司认可这些判断。",
+          "sources": [
+            {
+              "name": "Jeff Klingner公开信",
+              "url": "https://whyileftgoogle.ai/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+            }
+          ],
+          "sourceNote": "原信标注2026年12月；TechCrunch 于北京时间12月11日05:14报道。",
+          "publishedAt": "2026-12-11T05:14:00+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-12-15",
+          "category": "未证实消息",
+          "title": "未证实：Salesforce 被报道洽购 Noma Security",
+          "what": "Calcalist 于窗口前首次报道双方商谈约16亿至17亿美元交易；本期韩国媒体继续转述称尚未达成协议，未见双方公告确认交易或金额。",
+          "why": "若成行，将把智能体安全纳入 Salesforce 产品体系；目前只能确认有报道转述，不能把传播当成独立证实。",
+          "sources": [
+            {
+              "name": "Calcalist原报道",
+              "url": "https://www.calcalistech.com/ctechnews/article/ankmtuatz"
+            },
+            {
+              "name": "DigitalToday",
+              "url": "https://www.digitaltoday.co.kr/en/view/137862/salesforce-pursues-acquisition-of-israeli-ai-security-startup-noma"
+            }
+          ],
+          "sourceNote": "Calcalist 首报为北京时间12月10日18:49；DigitalToday 12月11日转述，本期仅作追踪。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-12-16",
+          "category": "时间存疑",
+          "title": "时间待核实：Anthropic 更新对齐与 AI 研发风险评估",
+          "what": "Anthropic 发布对齐及 AI 研发风险评估，披露内部软件与研究流程中个别模型自主产出的改进已可使用，并讨论研发节奏与安全投入。",
+          "why": "这是有限内部案例，不是完整研发流程已可自主完成，更不代表无需外部风险评估。",
+          "sources": [
+            {
+              "name": "Anthropic风险评估",
+              "url": "https://www.anthropic.com/news/risk-report-updates"
+            }
+          ],
+          "sourceNote": "官网标注12月10日，页面显示北京时间12月11日08:24更新；无法把更新时刻当作首发时间。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期13条新闻、1条人物发言、1条未证实消息和1条发布时间存疑。模型评测、产品开放及公司计划分别说明。"
+    },
     {
       "id": "2026-12-11",
       "date": "2026-12-11",
