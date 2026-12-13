@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13 18:19",
+  "updatedAt": "2026-12-14 00:50",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-13",
   "plans": [
@@ -2966,11 +2966,14 @@
           "away": "伯恩茅斯",
           "pick": "主胜",
           "odds": 1.41,
-          "score": null,
+          "score": [
+            4,
+            1
+          ],
           "kickoff": "2026-12-13 22:00",
-          "source": "",
+          "source": "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live",
           "handicap": null,
-          "finishedAt": null
+          "finishedAt": "2026-12-13 23:55"
         },
         {
           "number": "周日011",
@@ -2978,9 +2981,12 @@
           "away": "弗赖堡",
           "pick": "让负",
           "odds": 1.38,
-          "score": null,
+          "score": [
+            1,
+            4
+          ],
           "kickoff": "2026-12-13 22:30",
-          "source": "",
+          "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59393/1-4-freiburg-gewinnt-gegen-mainz-bundesliga-liveticker.html",
           "handicap": -1,
           "finishedAt": null
         }
