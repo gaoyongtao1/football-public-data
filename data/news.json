@@ -1,8 +1,334 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-12T08:09:32+08:00",
+  "updatedAt": "2026-12-13T08:03:06+08:00",
   "issues": [
+    {
+      "id": "2026-12-13",
+      "date": "2026-12-13",
+      "title": "AI早报｜2026年12月13日",
+      "summary": "今日最值得关注：加州要求为前沿 AI 制订紧急停用预案；Meta 的长程个人助理评测中，最强 Muse 通过率仅27.6%。",
+      "windowStart": "2026-12-12T00:00:00+08:00",
+      "windowEnd": "2026-12-13T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-13-01",
+          "category": "政策监管",
+          "title": "加州启动前沿 AI 紧急停用预案",
+          "what": "加州州长 Gavin Newsom 签署 N-16-26 行政令，要求州机构为高风险 AI 的独立监督、紧急停用和限制递归自我改进拟定实施方案，并加强加密防护。",
+          "why": "动的是州政府的准备程序；全行业紧急停用权限和具体限制仍取决于后续立法，不是即日生效的统一禁令。",
+          "sources": [
+            {
+              "name": "加州州长办公室",
+              "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+            }
+          ],
+          "sourceNote": "州长办公室12月12日00:01发布。",
+          "publishedAt": "2026-12-12T00:01:01+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-13-02",
+          "category": "公司治理",
+          "title": "美国参议员要求 NVIDIA 保全设备与记录",
+          "what": "参议员 Lisa Blunt Rochester 要求 NVIDIA 保存与 Megaspeed 相关人士可能接触过的设备、通信和取证记录，并在美东时间12月18日前书面确认已发出保全指令。",
+          "why": "这是继听证会后的具体监督动作，不是违法认定；NVIDIA 此前提交的季度报告披露了监管问询和公司内部调查，本期未核实到新的离任或改组。",
+          "sources": [
+            {
+              "name": "参议员办公室",
+              "url": "https://www.bluntrochester.senate.gov/news/press-releases/news-senator-blunt-rochester-demands-jensen-huang-nvidia-preserve-devices-exposed-to-alleged-chinese-spy/"
+            },
+            {
+              "name": "SEC 10-Q",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+            }
+          ],
+          "sourceNote": "参议员办公室12月12日01:41公布；12月9日美东时间提交的10-Q仅作背景。",
+          "publishedAt": "2026-12-12T01:41:39+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-13-03",
+          "category": "智能体评测",
+          "title": "Meta 测试数月任务，最强 Muse 通过率27.6%",
+          "what": "Meta 的 PSIVal v0 用37个情境模拟连续数周至数月的个人助理任务，Muse Wonder Full 在最高推理档的单次运行通过率为27.6%，每次运行约23美元。",
+          "why": "这比单次问答更能暴露记忆与适应问题；情境和评分材料不公开，不能把自测结果当现实成功率或跨厂商排名。",
+          "sources": [
+            {
+              "name": "Meta 研究团队",
+              "url": "https://research.meta.ai/blog/psival"
+            },
+            {
+              "name": "AI at Meta 原帖",
+              "url": "https://x.com/AIatMeta/status/2131450635992412449"
+            }
+          ],
+          "sourceNote": "Meta 研究团队公开评测；AI at Meta 官方帖为12月12日凌晨。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-13-04",
+          "category": "国内开源",
+          "title": "DeepSeek Harness 候选版接入 QQ、飞书",
+          "what": "DeepSeek 发布 Harness 0.3.0-rc.1，增加 QQ、Telegram、飞书及 Lark 通信插件，并加入代码审阅页和 MCP、CLI 连接器管理。",
+          "why": "智能体的交互从开发页面延伸到群聊和协作工具；这是发布候选版，不代表基础模型升级或正式版交付。",
+          "sources": [
+            {
+              "name": "DeepSeek GitHub",
+              "url": "https://github.com/DeepSeek-ai/DeepSeek-Harness/releases/tag/dsh-v0.3.0-rc.1"
+            }
+          ],
+          "sourceNote": "GitHub 发布记录为12月12日20:06。",
+          "publishedAt": "2026-12-12T20:06:13+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-13-05",
+          "category": "国产算力",
+          "title": "昇腾开源大会披露 CANN 社区进展",
+          "what": "北京昇腾开源软件大会上，华为披露 CANN 社区累计开源代码超过3500万行、外部贡献占比超过50%，并与产业伙伴联合发布《开放智算生态发展报告》。",
+          "why": "国产算力能否用起来，取决于算子、工具和框架能否在真实项目中协作；社区统计不是模型性能对比。",
+          "sources": [
+            {
+              "name": "会议信息稿",
+              "url": "https://www.c114.com.cn/news/126/a1322638.html"
+            },
+            {
+              "name": "CANN 社区",
+              "url": "https://gitcode.com/cann"
+            }
+          ],
+          "sourceNote": "12月12日大会现场披露。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-13-06",
+          "category": "消费硬件",
+          "title": "OpenAI 确认首款硬件不在今年亮相",
+          "what": "OpenAI 向《财富》确认，与 Jony Ive 合作的首款消费硬件不再于2026年首次公开，报道指向2027年亮相。",
+          "why": "变化的是亮相计划；最终形态、售价、开售日及调整原因仍未公布，不能将诉讼写成延期原因。",
+          "sources": [
+            {
+              "name": "《财富》原报道",
+              "url": "https://www.fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/"
+            }
+          ],
+          "sourceNote": "《财富》12月12日08:17刊发直接确认；路透随后跟进。",
+          "publishedAt": "2026-12-12T08:17:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-13-07",
+          "category": "科研与验证",
+          "title": "Google Research 用 Lean 4 检查数学证明",
+          "what": "Google Research 公布一项借助 AI 与人类研究者协作的证明，将平衡布尔函数对称 q 稳定性猜想的证明覆盖到 q 从二分之一至9，并公开 Lean 4 形式化代码。",
+          "why": "代码让其他研究者能复核证明步骤；这不是 AI 独立解出全部问题，也不等同于预印本已经过同行评审。",
+          "sources": [
+            {
+              "name": "研究团队原帖",
+              "url": "https://x.com/GoogleResearch/status/2131446610311913932"
+            },
+            {
+              "name": "arXiv 预印本",
+              "url": "https://arxiv.org/abs/2612.11578v1"
+            },
+            {
+              "name": "Lean 代码",
+              "url": "https://github.com/google-research/symmetric-q-stability-lean"
+            }
+          ],
+          "sourceNote": "原论文先行，12月12日01:50 团队公开介绍为本期进展。",
+          "publishedAt": "2026-12-12T01:50:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-13-08",
+          "category": "政策监管",
+          "title": "美国联邦民事机构须更新安全资产清单",
+          "what": "美国白宫公开国家安全总统备忘录 NSPM-19，要求联邦民事机构在30天内形成动态联网资产清单、90天内评估相关系统，并在适当且获授权时使用先进 AI 做防护。",
+          "why": "先进 AI 开始进入联邦防御流程；文件设定的是机关内部任务和期限，不等同于对所有企业发布新法规。",
+          "sources": [
+            {
+              "name": "白宫备忘录",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"
+            }
+          ],
+          "sourceNote": "白宫12月11日美东时间公开；当地晚间官宣。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-13-09",
+          "category": "资本市场",
+          "title": "Anthropic 纳入 Nasdaq-100 的名单正式公布",
+          "what": "Nasdaq 发布年度调整完整名单，Anthropic 在5家新增成分股之列，调整将在美东时间12月21日开盘前生效。",
+          "why": "此前已预告纳入，本期新信息是完整调整名单；这是指数成分变化，不是新一轮融资或再次上市。",
+          "sources": [
+            {
+              "name": "Nasdaq 年度名单",
+              "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+            },
+            {
+              "name": "Nasdaq 此前预告",
+              "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
+            }
+          ],
+          "sourceNote": "Nasdaq 新闻稿12月12日09:00发布。",
+          "publishedAt": "2026-12-12T09:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-13-10",
+          "category": "开放权重",
+          "title": "Thinking Machines Lab 放出 Inkling 2 Mini Base",
+          "what": "Thinking Machines Lab 公布 Inkling 2 Mini Base 预训练权重，总参数264亿、激活54亿，可通过 Hugging Face 与 Tinker 获取。",
+          "why": "研究者能从对话后训练前的检查点出发，比较训练对模型行为的影响；它不是开箱即用的聊天助手。",
+          "sources": [
+            {
+              "name": "Thinking Machines Lab",
+              "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/"
+            },
+            {
+              "name": "官方 X 公告",
+              "url": "https://x.com/thinkymachines/status/2131512385060155713"
+            }
+          ],
+          "sourceNote": "官方 X 公告为12月12日06:12。",
+          "publishedAt": "2026-12-12T06:12:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-13-11",
+          "category": "应用更新",
+          "title": "OpenAI 发布 Astra 后完成一次 Codex 额度重置",
+          "what": "OpenAI 的 Thibault Sottiaux 在 X 确认 Codex 本轮额度重置已完成；此前公布的部分付费方案3倍使用额度是另一项安排。",
+          "why": "有长任务排队的用户可查看自己的剩余额度；本轮重置不是固定周期承诺，也不代表每个账户永久增加3倍。",
+          "sources": [
+            {
+              "name": "Sottiaux 原帖",
+              "url": "https://x.com/thsottiaux/status/2131602423676641488"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/040/897.htm"
+            }
+          ],
+          "sourceNote": "本人原帖为12月12日12:09。",
+          "publishedAt": "2026-12-12T12:09:55+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-13-12",
+          "category": "开源应用",
+          "title": "ACE Music V1 Flash 扩展本地推理支持",
+          "what": "ACE Music V1 Flash 发布 v0.1.1，加入摩尔线程 MUSA GPU 支持，简化 AMD GPU 的 Linux 安装，并更新 Apple 芯片上的量化语言模型加载。",
+          "why": "写歌词、做配乐可尝试在本地完成；这次更新主要扩展硬件适配，没有公布新一轮音质测评。",
+          "sources": [
+            {
+              "name": "ACE Music GitHub",
+              "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/tag/v0.1.1"
+            }
+          ],
+          "sourceNote": "GitHub 发布为12月12日20:22；v0.1.0初版不计为本期。",
+          "publishedAt": "2026-12-12T20:22:35+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-13-13",
+          "category": "具身智能",
+          "title": "香港机器人实地挑战赛开赛，20队进入决赛",
+          "what": "香港中文大学与 ATEC 社区主办的实地挑战赛在香港开赛，经过两轮线下预赛的20支队伍把机器人带到户外山地完成自主挑战。",
+          "why": "真实地形能检验仿真中不易暴露的问题；本期只报道开赛与测试条件，未把参赛演示或预赛表现写成决赛成绩。",
+          "sources": [
+            {
+              "name": "香港中文大学",
+              "url": "https://www.cpr.cuhk.edu.hk/en/press/cuhk-hosts-ai-and-robotics-real-world-extreme-challenge-for-second-consecutive-year/"
+            }
+          ],
+          "sourceNote": "香港中文大学公布决赛日程为12月12日至13日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-13-14",
+          "category": "AI人物发言",
+          "title": "张熙伟：预测国内大模型加速迈向10T级",
+          "what": "华为副总裁、计算产品线总裁张熙伟在昇腾开源软件大会表示，预计2027年国内大模型参数规模将加速迈向10T级，昇腾软件将围绕融合算子、并行加速和稳定性继续投入。",
+          "why": "这是对模型规模和生态投入的判断，不等于已发布10T模型，也不能把总参数当作一次推理的激活量。",
+          "sources": [
+            {
+              "name": "IT之家现场报道",
+              "url": "https://www.ithome.com/1/041/040.htm"
+            },
+            {
+              "name": "会议信息稿",
+              "url": "https://www.cctime.com/html/2026-12-12/1748324.htm"
+            }
+          ],
+          "sourceNote": "12月12日北京大会现场发言。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-13-15",
+          "category": "AI人物发言",
+          "title": "井贤栋：蚂蚁集团计划加大在港 AI 投入",
+          "what": "蚂蚁集团董事长井贤栋在 ATEC2026 总决赛上表示，将加大在港战略投入，探索 AI 科研与应用。",
+          "why": "这是面向香港生态的投入方向；现场未披露金额、项目名单或落地时间表。",
+          "sources": [
+            {
+              "name": "新华社",
+              "url": "https://www3.xinhuanet.com/tech/20261212/f24cf51642b44232acb9d12781371365/c.html"
+            }
+          ],
+          "sourceNote": "12月12日香港活动发言。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-13-16",
+          "category": "热门消息",
+          "title": "未证实｜传 OpenAI 争取2027年上半年 IPO",
+          "what": "Business Insider 引述一名与公司管理层讨论过时点的人士称，OpenAI 对2027年上半年上市持乐观态度；未核实到公司正式确认该半年窗口或公开发行文件。",
+          "why": "有原始报道及后续转载，不能当作多方独立证实；公司高管此前说2027年可能性较大，也未承诺上半年。",
+          "sources": [
+            {
+              "name": "Business Insider 原报道",
+              "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12"
+            }
+          ],
+          "sourceNote": "事实存疑；Business Insider 原报道12月12日06:01。",
+          "publishedAt": "2026-12-12T06:01:49+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-13-17",
+          "category": "融资",
+          "title": "时间待核实｜Delightful AI 披露1250万美元种子轮",
+          "what": "Delightful AI 通过 WebWire 披露1250万美元种子融资，新闻稿称由 Nava Ventures 领投，资金将支持其面向科研与医疗的仿真产品。",
+          "why": "融资金额来自公司稿；旧金山当地12月11日的新闻稿未给时分，无法确定是在北京时间12月12日零点前还是之后首次公开。",
+          "sources": [
+            {
+              "name": "公司新闻稿",
+              "url": "https://www.webwire.com/ViewPressRel.asp?aId=365421"
+            }
+          ],
+          "sourceNote": "仅发布时间存疑，不计入已确认新闻。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期13条新闻、2条人物发言、1条未证实消息和1条发布时间存疑。除另注外，时间均为北京时间；来源发布时间不等于产品上线时刻。"
+    },
     {
       "id": "2026-12-12",
       "date": "2026-12-12",
