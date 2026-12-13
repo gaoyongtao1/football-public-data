@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14 00:50",
+  "updatedAt": "2026-12-14 02:50",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-13",
   "plans": [
@@ -2932,9 +2932,12 @@
           "away": "瓦伦西亚",
           "pick": "主胜",
           "odds": 1.22,
-          "score": null,
+          "score": [
+            2,
+            2
+          ],
           "kickoff": "2026-12-13 21:00",
-          "source": "",
+          "source": "https://www.valenciacf.com/cronica-empate-entre-el-atletico-de-madrid-y-el-valencia-cf-2-2",
           "handicap": null,
           "finishedAt": null
         },
@@ -2944,9 +2947,12 @@
           "away": "阿斯顿维拉",
           "pick": "客胜",
           "odds": 1.63,
-          "score": null,
+          "score": [
+            0,
+            6
+          ],
           "kickoff": "2026-12-14 00:30",
-          "source": "",
+          "source": "https://www.theguardian.com/football/live/2026/dec/13/coventry-v-aston-villa-premier-league-live",
           "handicap": null,
           "finishedAt": null
         }
