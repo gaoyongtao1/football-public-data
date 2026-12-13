@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13 06:50",
+  "updatedAt": "2026-12-13 18:19",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-12",
+  "coverageEnd": "2026-12-13",
   "plans": [
     {
       "id": "20261102-0",
@@ -2914,6 +2914,74 @@
           "kickoff": "2026-12-13 01:45",
           "source": "https://www.sofascore.com/football/match/go-ahead-eagles-sc-heerenveen/ojbsEjb",
           "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261213-0",
+      "date": "2026-12-13",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-13 18:17读取竞彩猫同页国内固定奖金（第三方快照）；官方奖金更新时间、终端可售和四场首发未核实。",
+      "note": "参考1.9886。马竞上轮进5球亦失6球，瓦伦西亚上轮客场3:0。考文垂联赛主场三连胜，维拉近10轮4胜6平。两腿预计12月13日23:00及12月14日02:30结束，并非实际终场。",
+      "legs": [
+        {
+          "number": "周日006",
+          "home": "马德里竞技",
+          "away": "瓦伦西亚",
+          "pick": "主胜",
+          "odds": 1.22,
+          "score": null,
+          "kickoff": "2026-12-13 21:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周日015",
+          "home": "考文垂",
+          "away": "阿斯顿维拉",
+          "pick": "客胜",
+          "odds": 1.63,
+          "score": null,
+          "kickoff": "2026-12-14 00:30",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261213-1",
+      "date": "2026-12-13",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-13 18:17读取竞彩猫同页国内固定奖金（第三方快照）；官方奖金更新时间、终端可售和四场首发未核实。",
+      "note": "参考1.9458。阿森纳联赛已连续4场平局；弗赖堡前12轮均有进球，美因茨联赛两连胜。主队减一让负只覆盖弗赖堡赢或平。两腿预计12月14日00:00及00:30结束，并非实际终场。",
+      "legs": [
+        {
+          "number": "周日008",
+          "home": "阿森纳",
+          "away": "伯恩茅斯",
+          "pick": "主胜",
+          "odds": 1.41,
+          "score": null,
+          "kickoff": "2026-12-13 22:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周日011",
+          "home": "美因茨",
+          "away": "弗赖堡",
+          "pick": "让负",
+          "odds": 1.38,
+          "score": null,
+          "kickoff": "2026-12-13 22:30",
+          "source": "",
+          "handicap": -1,
           "finishedAt": null
         }
       ]
