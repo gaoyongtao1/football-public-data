@@ -1,8 +1,182 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-13T08:03:06+08:00",
+  "updatedAt": "2026-12-14T08:02:11+08:00",
   "issues": [
+    {
+      "id": "2026-12-14",
+      "date": "2026-12-14",
+      "title": "AI早报｜2026年12月14日",
+      "summary": "今日最值得关注：OpenAI 公开12份数学手稿；其中部分附 Lean 材料，同行仍需核对证明与原命题。",
+      "windowStart": "2026-12-13T00:00:00+08:00",
+      "windowEnd": "2026-12-14T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-14-01",
+          "category": "科研进展",
+          "title": "OpenAI 新增12份数学手稿，部分附 Lean 材料",
+          "what": "OpenAI 数学仓库新增12份手稿，涉及 Schanuel 猜想、abc 猜想及 Dedekind ζ 函数的扩展黎曼假设等，项目说明称结果来自未具名内部模型。",
+          "why": "公开手稿和部分形式化材料方便同行复查，但能运行形式化检查与证明覆盖原猜想是两回事，不能据此写成12题均已获同行确认。",
+          "sources": [
+            {
+              "name": "OpenAI 数学仓库",
+              "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026"
+            },
+            {
+              "name": "GitHub 提交记录",
+              "url": "https://github.com/openai/math/commits/main/history.md"
+            }
+          ],
+          "sourceNote": "仓库更新条目日期为美国12月12日，对应提交时间为北京时间12月13日00:59。",
+          "publishedAt": "2026-12-13T00:59:06+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-14-02",
+          "category": "公司治理",
+          "title": "Jim Himes 称将要求取得涉及 NVIDIA 的备忘录",
+          "what": "美国众议院情报委员会民主党资深成员 Jim Himes 在 CBS 访谈中表示，若相关方不交出国务卿 Marco Rubio 有关 NVIDIA 事项的备忘录，将寻求传票。",
+          "why": "这是公开表态，不是传票已发或调查已有结论；核对 NVIDIA 新闻室、投资者关系和近期 SEC 披露，未见本窗口有新的 CEO 任免公告。",
+          "sources": [
+            {
+              "name": "CBS 访谈记录",
+              "url": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-13-2026/"
+            },
+            {
+              "name": "NVIDIA 投资者关系背景",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx"
+            }
+          ],
+          "sourceNote": "CBS 完整访谈记录北京时间12月14日03:41发布。",
+          "publishedAt": "2026-12-14T03:41:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-14-03",
+          "category": "算力融资",
+          "title": "《金融时报》统计芯片支持的 AI 债务交易达2320亿美元",
+          "what": "《金融时报》按其跟踪口径统计，到12月，以芯片作融资基础的 AI 债务交易金额合计达到2320亿美元。",
+          "why": "这类融资把偿还风险与设备价值、租赁收入联系起来；2320亿美元是媒体汇总的交易金额，不是行业总债务、GPU 销售收入或新增现金。",
+          "sources": [
+            {
+              "name": "《金融时报》数据报道",
+              "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7"
+            }
+          ],
+          "sourceNote": "《金融时报》北京时间12月14日05:00刊发。",
+          "publishedAt": "2026-12-14T05:00:07+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-14-04",
+          "category": "国内机器人",
+          "title": "香港 ATEC 决赛收官，青岚队获冠军",
+          "what": "香港中文大学公布，20支队伍参加的 ATEC2026 实地决赛于12月13日收官，清华大学青岚队夺冠，冠军奖金约120万港元。",
+          "why": "新进展是决赛结果。户外路线与物体操作让团队看到感知、规划和执行放到一起时的短板；赛场成绩不代表商用可靠性。",
+          "sources": [
+            {
+              "name": "香港中文大学",
+              "url": "https://www.cpr.cuhk.edu.hk/en/press/cuhks-atec2026-ai-and-robotics-real-world-extreme-challenge-concludes/"
+            },
+            {
+              "name": "中国新闻网",
+              "url": "https://www.jwview.net/dwq/2026/12-13/10748022.shtml"
+            }
+          ],
+          "sourceNote": "港中大12月13日公布；中国新闻网当日22:38报道。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-14-05",
+          "category": "科研奖项",
+          "title": "NeurIPS 表彰十年前的分类公平性研究",
+          "what": "NeurIPS 把2026年时间检验奖授予 Moritz Hardt、Eric Price 和 Nathan Srebro 的2016年论文，论文提出比较不同受保护群体的真正例率，并讨论更强的公平条件。",
+          "why": "模型总体准确率高并不意味着在各人群表现一致；这是对研究影响的表彰，不是本周提出的新算法。",
+          "sources": [
+            {
+              "name": "NeurIPS 官方博客",
+              "url": "https://blog.neurips.cc/2026/12/12/neurips-2026-test-of-time-paper-award/"
+            }
+          ],
+          "sourceNote": "官方博客正文标美国12月12日，页面发布元数据换算为北京时间12月13日15:36。",
+          "publishedAt": "2026-12-13T15:36:41+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-14-06",
+          "category": "端侧推理",
+          "title": "vLLM Metal 0.35.0 更新 Apple 芯片推理",
+          "what": "社区项目 vLLM Metal 发布0.35.0，对齐 vLLM 版本，提供 macOS 15 Arm64 的 Python 3.12、3.13 安装包，并将随机采样默认移至 MLX。",
+          "why": "新版本降低了一些 Mac 本地服务的安装、运行门槛；它是 Apple 芯片的社区插件，并不意味着上游全部模型和功能都能在 Mac 上运行。",
+          "sources": [
+            {
+              "name": "vLLM Metal 发布说明",
+              "url": "https://github.com/vllm-project/vllm-metal/releases/tag/v0.35.0"
+            }
+          ],
+          "sourceNote": "GitHub 12月13日记录。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-14-07",
+          "category": "AI人物发言",
+          "title": "Dario Amodei 在 CBS 访谈谈美国 AI 领先",
+          "what": "Anthropic CEO Dario Amodei 在 CBS 公开的采访片段中主张美国应保持对中国的 AI 研发领先。",
+          "why": "这是企业负责人的政策主张，不是对两国模型能力的实测，也不是政府已确定的政策。",
+          "sources": [
+            {
+              "name": "CBS 原始片段",
+              "url": "https://www.cbsnews.com/video/anthropics-amodei-on-china-i-dont-think-we-should-allow-dictatorships-to-lead-in-ai-race-1/"
+            },
+            {
+              "name": "CBS 视频分发记录",
+              "url": "https://www.yahoo.com/news/videos/anthropics-amodei-china-dont-think-171749194.html"
+            }
+          ],
+          "sourceNote": "此处只据节目方公开片段；合作渠道标北京时间12月14日01:17。",
+          "publishedAt": "2026-12-14T01:17:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-14-08",
+          "category": "AI人物发言",
+          "title": "Jasmine Wang 等主张在监管讨论中关注研发算力",
+          "what": "前 OpenAI 安全团队员工 Jasmine Wang 在 TechCrunch 采访中把算力视为监管递归自我改进时可关注的投入；报道说她与前 Anthropic 员工 Gavin Weinberg 加入 Encode，参与技术政策咨询。",
+          "why": "两名从业者提出的是立法意见，不是已经实施的训练上限，也不代表原雇主的立场。",
+          "sources": [
+            {
+              "name": "TechCrunch 原始采访",
+              "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+            }
+          ],
+          "sourceNote": "TechCrunch 首次刊发于北京时间12月13日02:00；访谈录制时刻未披露。",
+          "publishedAt": "2026-12-13T02:00:00+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-14-09",
+          "category": "未证实消息",
+          "title": "未证实：G20 期间中美 AI 专项对话安排据报遇阻",
+          "what": "《金融时报》援引三名知情人士称，拟在迈阿密 G20 会议期间安排的中美 AI 专项对话筹备遇阻。",
+          "why": "这不是官方取消决定。能核验的是报道本身，未见双方就报道所指专项安排给出正式结论，也无可比较的全平台热度数据。",
+          "sources": [
+            {
+              "name": "《金融时报》原报道",
+              "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06"
+            }
+          ],
+          "sourceNote": "《金融时报》北京时间12月13日22:00报道；存疑的是对话安排的实际状态。",
+          "publishedAt": "2026-12-13T22:00:07+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期6条新闻、2条人物发言、1条未证实消息。已核对主要模型与芯片厂商公告和公开社交线索；未将窗口外发布或转发写成新消息。除另注外，时间均为北京时间。"
+    },
     {
       "id": "2026-12-13",
       "date": "2026-12-13",
