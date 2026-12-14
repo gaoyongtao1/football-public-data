@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14 02:50",
+  "updatedAt": "2026-12-14 18:24",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-13",
+  "coverageEnd": "2026-12-14",
   "plans": [
     {
       "id": "20261102-0",
@@ -2994,6 +2994,74 @@
           "kickoff": "2026-12-13 22:30",
           "source": "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59393/1-4-freiburg-gewinnt-gegen-mainz-bundesliga-liveticker.html",
           "handicap": -1,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261214-0",
+      "date": "2026-12-14",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-14 18:22读取竞彩猫同页国内固定奖金（第三方快照）；官方奖金更新时间、终端实时可售及四场首发未核实。",
+      "note": "参考2.0207。尤文近3个联赛主场全胜零封，蒙扎近3轮赢2场；蒙彼利埃赛前25分、索肖12分，但蒙彼利埃近3轮未胜。两腿均预计12月15日05:45结束，非实际终场。",
+      "legs": [
+        {
+          "number": "周一002",
+          "home": "尤文图斯",
+          "away": "蒙扎",
+          "pick": "主胜",
+          "odds": 1.21,
+          "score": null,
+          "kickoff": "2026-12-15 03:45",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周一003",
+          "home": "索肖",
+          "away": "蒙彼利埃",
+          "pick": "客胜",
+          "odds": 1.67,
+          "score": null,
+          "kickoff": "2026-12-15 03:45",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261214-1",
+      "date": "2026-12-14",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-14 18:22读取竞彩猫同页国内固定奖金（第三方快照）；官方奖金更新时间、终端实时可售及四场首发未核实。",
+      "note": "参考1.9939。热刺与阿森纳战平，赫尔城近4轮3胜；本菲卡联赛场均2.9球，布拉加1.3球，需留意欧战后轮换。两腿预计12月15日06:00、06:15结束，非实际终场。",
+      "legs": [
+        {
+          "number": "周一004",
+          "home": "赫尔城",
+          "away": "托特纳姆热刺",
+          "pick": "客胜",
+          "odds": 1.57,
+          "score": null,
+          "kickoff": "2026-12-15 04:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周一006",
+          "home": "本菲卡",
+          "away": "布拉加",
+          "pick": "主胜",
+          "odds": 1.27,
+          "score": null,
+          "kickoff": "2026-12-15 04:15",
+          "source": "",
+          "handicap": null,
           "finishedAt": null
         }
       ]
