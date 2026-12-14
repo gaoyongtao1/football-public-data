@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15 05:52",
+  "updatedAt": "2026-12-15 06:50",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-14",
   "plans": [
@@ -3052,11 +3052,14 @@
           "away": "托特纳姆热刺",
           "pick": "客胜",
           "odds": 1.57,
-          "score": null,
+          "score": [
+            2,
+            0
+          ],
           "kickoff": "2026-12-15 04:00",
-          "source": "",
+          "source": "https://www.theguardian.com/football/live/2026/dec/14/hull-city-v-tottenham-premier-league-live-score-updates",
           "handicap": null,
-          "finishedAt": null
+          "finishedAt": "2026-12-15 05:59"
         },
         {
           "number": "周一006",
@@ -3064,11 +3067,14 @@
           "away": "布拉加",
           "pick": "主胜",
           "odds": 1.27,
-          "score": null,
+          "score": [
+            3,
+            2
+          ],
           "kickoff": "2026-12-15 04:15",
-          "source": "",
+          "source": "https://www.espn.com/soccer/commentary/_/gameId/401885368",
           "handicap": null,
-          "finishedAt": null
+          "finishedAt": "2026-12-15 06:12"
         }
       ]
     }
