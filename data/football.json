@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14 18:24",
+  "updatedAt": "2026-12-15 05:52",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-14",
   "plans": [
@@ -3012,11 +3012,14 @@
           "away": "蒙扎",
           "pick": "主胜",
           "odds": 1.21,
-          "score": null,
+          "score": [
+            1,
+            2
+          ],
           "kickoff": "2026-12-15 03:45",
-          "source": "",
+          "source": "https://www.espn.com/soccer/commentary/_/gameId/401874783",
           "handicap": null,
-          "finishedAt": null
+          "finishedAt": "2026-12-15 05:37"
         },
         {
           "number": "周一003",
@@ -3024,9 +3027,12 @@
           "away": "蒙彼利埃",
           "pick": "客胜",
           "odds": 1.67,
-          "score": null,
+          "score": [
+            0,
+            0
+          ],
           "kickoff": "2026-12-15 03:45",
-          "source": "",
+          "source": "https://www.fotmob.com/en-GB/matches/sochaux-vs-montpellier/3ck0cs",
           "handicap": null,
           "finishedAt": null
         }
