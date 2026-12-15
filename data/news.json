@@ -1,8 +1,290 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-14T08:02:11+08:00",
+  "updatedAt": "2026-12-15T08:02:27+08:00",
   "issues": [
+    {
+      "id": "2026-12-15",
+      "date": "2026-12-15",
+      "title": "AI早报｜2026年12月15日",
+      "summary": "今日最值得关注：DeepSeek 披露 NVIDIA GPU 与昇腾 950DT 联合训练新版本，OpenAI 和 Google 同日把智能体推进到桌面与日常应用。",
+      "windowStart": "2026-12-14T00:00:00+08:00",
+      "windowEnd": "2026-12-15T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-15-01",
+          "category": "国产模型",
+          "title": "DeepSeek V4.1 Flash 更新，确认两类芯片联合训练",
+          "what": "DeepSeek 发布 V4.1-Flash-1214，披露使用 NVIDIA GPU 和华为昇腾 950DT 联合训练；网页、App 和 API 同步升级，API 调用方式与价格不变。",
+          "why": "联合训练是本次正式披露；公司公布的 OSWorld 2.1 得分 83.3 来自 82 道离线题，不宜与全量榜单直接对比。",
+          "sources": [
+            {
+              "name": "DeepSeek 更新日志",
+              "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+            },
+            {
+              "name": "DeepSeek 发布说明",
+              "url": "https://api-docs.deepseek.com/news/news261214/"
+            }
+          ],
+          "sourceNote": "12月14日官方公布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-15-02",
+          "category": "桌面智能体",
+          "title": "OpenAI 推出 Mac 端 Skydive",
+          "what": "Skydive 可按语音或文字操作 Mac 上的应用，用户能实时介入；首批面向欧洲经济区、英国、瑞士之外的 Pro 用户及全球 Business Premium 用户推送。",
+          "why": "官方称默认档单步响应约快 17 倍，OSWorld 2.1 任务平均用时约从 11 分钟降至 2 分钟；单步速度并非所有任务的提速倍数。",
+          "sources": [
+            {
+              "name": "OpenAI 产品公告",
+              "url": "https://openai.com/index/meet-skydive/"
+            }
+          ],
+          "sourceNote": "12月14日美国当地日期，OpenAI 发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-15-03",
+          "category": "产品应用",
+          "title": "Google 推主动式 Gemini agent，升级 Gemini Live",
+          "what": "Gemini agent 在美国、加拿大、澳大利亚和韩国向符合条件的用户推送，可跨 Gmail、Calendar 等应用协助办事；Gemini Live 的新增任务能力另向全球移动端推送，覆盖 70 多种语言和方言。",
+          "why": "Google 将语音对话与可在后台继续的任务接上；发送消息、购买等关键动作仍需确认。",
+          "sources": [
+            {
+              "name": "Google 官方博客",
+              "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+            },
+            {
+              "name": "TechCrunch 首发报道",
+              "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/?type=AI"
+            }
+          ],
+          "sourceNote": "12月15日01:00，首批公开报道；Google 官方公告标注美国当地12月14日。",
+          "publishedAt": "2026-12-15T01:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-15-04",
+          "category": "国内应用",
+          "title": "豆包手机助手下线系统级智能体",
+          "what": "豆包手机助手团队公告称，12月14日22:00下线图形界面智能体等系统级服务，涉及努比亚 M153 与 NaviX Ultra；豆包 App 和语音助手等基础功能保留。",
+          "why": "受影响的是代用户操作手机界面的能力，并非两款设备或豆包服务整体停用；公告未具体解释调整原因。",
+          "sources": [
+            {
+              "name": "澎湃新闻（附团队公告截图）",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34694303"
+            },
+            {
+              "name": "财新",
+              "url": "https://www.caixin.com/2026-12-14/102515231.html"
+            }
+          ],
+          "sourceNote": "澎湃新闻12月14日12:28刊发社区公告截图及报道。",
+          "publishedAt": "2026-12-14T12:28:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-15-05",
+          "category": "国产模型",
+          "title": "商汤发布 SenseNova 6.9 Flash 并公布 API 价格",
+          "what": "SenseNova 6.9 Flash 支持三维与动态视觉创作，API 每百万 Token 输入 1 元、输出 4 元、缓存命中输入 0.1 元。",
+          "why": "公司称国产芯片已承担日均万亿级 Token 的在线推理；2027年上半年至少 80% 推理服务使用国产芯片是目标，不是当前比例。",
+          "sources": [
+            {
+              "name": "商汤科技",
+              "url": "https://sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902"
+            }
+          ],
+          "sourceNote": "12月14日公司公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-15-06",
+          "category": "出口监管",
+          "title": "美国参议员提出对华 AI 技术出口限制法案",
+          "what": "参议员 Josh Hawley 提交 No AI Chips to China Act，拟限制向中国出口 AI 技术和相关知识产权，涵盖芯片。",
+          "why": "提案的范围不止单一芯片型号；目前是立法提案，不等于已通过或生效的出口规定。",
+          "sources": [
+            {
+              "name": "Josh Hawley 参议员办公室",
+              "url": "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/"
+            }
+          ],
+          "sourceNote": "参议员办公室标注美国当地12月14日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-15-07",
+          "category": "融资",
+          "title": "Perplexity 披露融资估值 350 亿美元，NVIDIA 参投",
+          "what": "Perplexity 首席执行官 Aravind Srinivas 披露最近一轮融资已完成，估值 350 亿美元，获 NVIDIA 支持，但未公布本轮募资金额。",
+          "why": "他称企业业务已占收入 48%；这是公司口径，不能把估值当成募资额，也不能据此推算收入绝对值。",
+          "sources": [
+            {
+              "name": "Aravind Srinivas 原帖",
+              "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538273805308391425/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+            }
+          ],
+          "sourceNote": "12月15日04:41，TechCrunch 报道；附 CEO 原帖。",
+          "publishedAt": "2026-12-15T04:41:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-15-08",
+          "category": "算力建设",
+          "title": "阿曼拟建 150 MW AI 数据中心",
+          "what": "Omantel 牵头在塞拉莱推进 150 MW 项目，预计共同投资超过 15 亿美元，首期 50 MW 目标于 2028 年上半年投运，拟采用 NVIDIA Vera Rubin。",
+          "why": "这是面向训练与推理的分期建设计划；公告未表示设备已经上架或容量已经交付。",
+          "sources": [
+            {
+              "name": "Omantel 公告",
+              "url": "https://rss.globenewswire.com/news-release/2026/12/14/3421003/0/en/omantel-leads-consortium-for-an-ai-data-centre-development-in-oman.html"
+            }
+          ],
+          "sourceNote": "12月15日00:11，Omantel 新闻稿。",
+          "publishedAt": "2026-12-15T00:11:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-15-09",
+          "category": "独立评测",
+          "title": "MLPerf Endpoints v1.0 公布 34 项提交",
+          "what": "MLCommons 更新面向模型服务的 Endpoints 基准，公开 34 项提交，可对照推理吞吐与交互响应表现。",
+          "why": "看部署成本和交互体验时，不能只比较最高吞吐；应把模型、硬件、延迟要求放在同一口径下。",
+          "sources": [
+            {
+              "name": "MLCommons 结果总览",
+              "url": "https://results.mlcommons.org/"
+            },
+            {
+              "name": "Endpoints 结果",
+              "url": "https://results.mlcommons.org/endpoints"
+            }
+          ],
+          "sourceNote": "MLCommons 标注当地12月14日为版本结果发布日期。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-15-10",
+          "category": "芯片散热",
+          "title": "Kara 获 820 万美元种子融资",
+          "what": "领投方 Initialized Capital 宣布，Kara 完成 820 万美元种子轮，计划把实验室培育的金刚石用于 AI 芯片散热，并推进美国本地工艺设施。",
+          "why": "这项投资押注从芯片本体更快导出热量，仍需验证制造成本、量产良率与规模交付。",
+          "sources": [
+            {
+              "name": "Initialized Capital",
+              "url": "https://initialized.com/article/kara-the-founders-building-the-backbone-of-superintelligence"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
+            }
+          ],
+          "sourceNote": "12月15日01:00，TechCrunch 刊发融资报道；领投方当地12月14日披露。",
+          "publishedAt": "2026-12-15T01:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-15-11",
+          "category": "模型服务",
+          "title": "阿里云百炼决策模型预览版到期下线",
+          "what": "按百炼公告，decision-model-preview 于12月14日停止服务；Token Plan 更新页已列出正式版 decision-model。",
+          "why": "使用旧模型 ID 的团队应核对切换后的输出与计费，不宜假设预览请求会自动转向正式版。",
+          "sources": [
+            {
+              "name": "阿里云百炼模型页",
+              "url": "https://help.aliyun.com/zh/model-studio/decision-model-preview"
+            },
+            {
+              "name": "Token Plan 更新",
+              "url": "https://help.aliyun.com/zh/model-studio/token-plan-product-updates"
+            }
+          ],
+          "sourceNote": "12月14日为官方预告的服务停止日期；本期未实测调用。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-15-12",
+          "category": "国际监管",
+          "title": "澳大利亚计划 2027 年推进前沿 AI 安全立法",
+          "what": "澳大利亚总理 Anthony Albanese 在迈阿密与 Anthropic、OpenAI、Google 的负责人会谈后说，政府计划明年以立法落实本国 AI 安全标准；现有标准涉及独立评测与事件快速通报。",
+          "why": "这是面向前沿模型供方的明确监管方向；正式法案文本、实施日期和适用范围仍待公布。",
+          "sources": [
+            {
+              "name": "澳大利亚总理府",
+              "url": "https://www.pm.gov.au/media/press-conference-miami-usa"
+            }
+          ],
+          "sourceNote": "澳大利亚总理府公布的迈阿密记者会实录标注当地12月14日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-15-13",
+          "category": "AI人物发言",
+          "title": "Kai Chen：必要时应放慢进展，保留人对 AI 研究的理解",
+          "what": "OpenAI 对齐负责人 Kai Chen 与公司共同发文，主张把人能否理解、复核与掌控 AI 研究作为目标，并让递归自我改进始终由人主导。",
+          "why": "这是作者与公司的治理主张，不等于承诺暂停某个具体模型，也不是业界已采纳的统一门槛。",
+          "sources": [
+            {
+              "name": "OpenAI 联署原文",
+              "url": "https://openai.com/index/preserving-human-understanding/"
+            }
+          ],
+          "sourceNote": "OpenAI 联署文章标注美国当地12月14日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-15-14",
+          "category": "AI人物发言",
+          "title": "Intel 首席技术官呼吁有序推进后量子密码迁移",
+          "what": "Intel 首席技术官 Pushkar Ranade 撰文认为，先进 AI 可能让部分既有密码体系更早遇到风险，企业不应等到量子计算成熟才规划后量子密码迁移。",
+          "why": "这是对防御准备节奏的判断，不是 RSA 已被攻破的证据；迁移仍需兼顾兼容性与性能。",
+          "sources": [
+            {
+              "name": "Intel 首席技术官署名原文",
+              "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/recent-cryptography-developments.html"
+            }
+          ],
+          "sourceNote": "Intel 新闻室标注美国当地12月14日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-15-15",
+          "category": "融资传闻",
+          "title": "未证实：Nscale 是否与 Ionic Digital 直接谈过合并",
+          "what": "路透援引两名知情人士称 Nscale 研究过与 Ionic Digital 合并，未达成交易；Nscale 回应说想法由投行提出，双方未直接商谈，Ionic 未回应路透。",
+          "why": "能确认的是报道与公司回应；不能把未经证实的谈判写成新融资，亦不能用媒体转发量当作交易证据。",
+          "sources": [
+            {
+              "name": "路透",
+              "url": "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/"
+            }
+          ],
+          "sourceNote": "路透12月15日06:01报道；存疑在于是否有直接接触。",
+          "publishedAt": "2026-12-15T06:01:18+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期12条新闻、2条人物发言、1条未证实消息。另核查主要芯片企业新闻室与监管披露，没有在本期窗口内核实到新的 NVIDIA 高层任免公告。除另注外，时间均为北京时间。"
+    },
     {
       "id": "2026-12-14",
       "date": "2026-12-14",
