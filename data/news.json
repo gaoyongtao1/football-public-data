@@ -1,8 +1,262 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-15T08:02:27+08:00",
+  "updatedAt": "2026-12-16 08:06",
   "issues": [
+    {
+      "id": "2026-12-16",
+      "date": "2026-12-16",
+      "title": "AI早报｜2026年12月16日",
+      "summary": "今日最值得关注：Apple 智能进入中国用户的系统入口，部分 Siri、写作及视觉功能接入 Alibaba 千问；Cloudflare 的大额 CPU 合同显示，智能体基础设施也需要通用算力。",
+      "windowStart": "2026-12-15T00:00:00+08:00",
+      "windowEnd": "2026-12-16T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-16-01",
+          "category": "产品落地",
+          "title": "Apple 智能国行上线，部分 Siri 功能接入千问",
+          "what": "Apple 随 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 向中国用户推出首批功能，Siri、写作工具和视觉智能的部分请求可调用 Alibaba 千问。",
+          "why": "千问进入系统级使用场景；本次未包含 Apple 在 WWDC 2026 公布的下一代 Siri AI。",
+          "sources": [
+            {
+              "name": "Apple 中国",
+              "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/"
+            }
+          ],
+          "sourceNote": "Apple 中国新闻稿，12月15日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-16-02",
+          "category": "产品与配额",
+          "title": "OpenAI 合并 Chat、Work，Instant 文字不计共享额度",
+          "what": "OpenAI 更新公告称，统一入口向 Plus、Pro、Business 分批推送，可在同一对话使用高推理和办公工具；ChatGPT 与 Codex 共享用量额度。",
+          "why": "不再需要先选对话模式，但常用高级推理或 Codex 的用户仍需留意共享额度；桌面端 Codex 保留独立入口。",
+          "sources": [
+            {
+              "name": "OpenAI 公告",
+              "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work/"
+            }
+          ],
+          "sourceNote": "OpenAI 美国当地12月14日更新；官方社交账号公告对应北京时间12月15日凌晨。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-16-03",
+          "category": "算力合同",
+          "title": "Cloudflare 披露超86亿美元七年协议",
+          "what": "Cloudflare 披露与一家未具名美国 AI 企业签约，包括79亿美元 CPU 算力基础设施合同和超7.5亿美元云服务承诺。",
+          "why": "智能体工具执行也消耗通用 CPU；Cloudflare 预计到2027财年第二季度末交付约45%的 CPU 容量，合同额并非当期收入。",
+          "sources": [
+            {
+              "name": "Cloudflare 向 SEC 提交的附件",
+              "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm"
+            }
+          ],
+          "sourceNote": "Cloudflare 美国当地12月14日收盘后披露。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-16-04",
+          "category": "国产算力",
+          "title": "海光发布深算四号，已向部分客户送样",
+          "what": "海光信息披露 DCU-4G 采用多芯粒架构，面向大模型训练和高通量推理，并公布配套超节点设计方案。",
+          "why": "工程样片已进入客户验证和生态适配，尚未形成规模化销售收入；发布不是量产交付。",
+          "sources": [
+            {
+              "name": "海光信息公告（新浪财经镜像）",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80505315&gather=1&id=12760441"
+            }
+          ],
+          "sourceNote": "海光信息董事会公告，落款12月15日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-16-05",
+          "category": "AI 科研",
+          "title": "Google 等分析逾100万次科研 AI 互动",
+          "what": "Google、Google DeepMind 和 MIT FutureTech 结合脱敏 Gemini 互动、18.5万项 Antigravity 科研工作流，并调查逾1600位在职科研人员。",
+          "why": "真实使用记录比单一基准更能说明研究人员把 AI 用在哪些环节；平台样本并非全球科研人员的普查。",
+          "sources": [
+            {
+              "name": "Google 研究博文",
+              "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+            }
+          ],
+          "sourceNote": "Google 官方研究博文，北京时间12月15日23:00。",
+          "publishedAt": "2026-12-15T23:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-16-06",
+          "category": "智能体研究",
+          "title": "Anthropic 披露多智能体团队内部数据",
+          "what": "Anthropic 称，截至10月，其最常用内部平台同时运行约4.3万个智能体，约四分之三在至少10个智能体组成的团队中工作。",
+          "why": "内部实验显示，大团队在部分任务上更快达到同等表现，小团队用更多时间也可能追上；不宜外推成各行业生产率。",
+          "sources": [
+            {
+              "name": "Anthropic Institute",
+              "url": "https://www.anthropic.com/institute/scaling-agents"
+            }
+          ],
+          "sourceNote": "Anthropic Institute，12月15日；公司内部数据。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-16-07",
+          "category": "产品服务",
+          "title": "ChatGPT Plus 分批开放 Dot 邮箱",
+          "what": "OpenAI 宣布向 Plus 逐步开放独立 Dot 邮箱，可发任务、转寄邮件与附件，不必连接个人收件箱；邮件代发功能覆盖 Plus、Pro 和 Business。",
+          "why": "邮箱成为独立入口；功能是否已开通和可联系范围仍取决于账户与工作区设置。",
+          "sources": [
+            {
+              "name": "OpenAI 更新日志",
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+            }
+          ],
+          "sourceNote": "OpenAI 更新日志，12月15日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-16-08",
+          "category": "数据中心",
+          "title": "Anthropic 签下悉尼数据中心15年租约",
+          "what": "Macquarie Technology Group 公告，Anthropic 子公司独租悉尼 IC3 SuperWest，项目分三期交付，园区最终规划容量增至73兆瓦。",
+          "why": "73兆瓦是园区三栋设施的最终容量，不是租户已拿到的算力；首期预计2027年6月开始计费。",
+          "sources": [
+            {
+              "name": "ASX 公司公告",
+              "url": "https://announcements.asx.com.au/asxpdf/20261215/pdf/077vv6x55y66sy.pdf#page=1"
+            }
+          ],
+          "sourceNote": "Macquarie Technology Group 向 ASX 公告，12月15日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-16-09",
+          "category": "算力财报",
+          "title": "Oracle 宣布 Abilene 园区完工，IaaS 收入增146%",
+          "what": "Oracle 2027财年第二季度基础设施云收入达100亿美元，宣布得州吉瓦级 AI 园区完工，并称融资覆盖至2030财年投资周期，不含存量债务再融资。",
+          "why": "提前交付帮助拉动收入，但该季度自由现金流仍为负244亿美元，算力建设与现金回收不能混为一谈。",
+          "sources": [
+            {
+              "name": "Oracle 投资者关系",
+              "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/"
+            }
+          ],
+          "sourceNote": "Oracle 美国当地12月14日财报。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-16-10",
+          "category": "竞争监管",
+          "title": "英国要求 Meta 暂时保留 WhatsApp 第三方 AI",
+          "what": "英国 CMA 对 Meta 采取临时措施，要求其允许第三方助手和智能体继续向英国 WhatsApp 用户发消息，条件不得低于规定基准。",
+          "why": "既有服务在调查期间可继续运营；临时措施不等于已认定 Meta 违反竞争法。",
+          "sources": [
+            {
+              "name": "英国 CMA",
+              "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
+            }
+          ],
+          "sourceNote": "英国 CMA，英国当地12月14日决定，北京时间12月15日02:11更新案卷。",
+          "publishedAt": "2026-12-15T02:11:14+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-16-11",
+          "category": "公共服务",
+          "title": "韩国启动本土 AI 服务试用，覆盖电话和电视",
+          "what": "韩国与 SK Telecom、Kakao、KT 合作推出 AI for All，12月15日至30日开展公众体验，提供电话、短信、即时通讯和电视等入口。",
+          "why": "政府与本土服务商合作降低使用门槛；试用安排不代表全部功能已全面覆盖。",
+          "sources": [
+            {
+              "name": "韩国政府政策简报",
+              "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148977912"
+            }
+          ],
+          "sourceNote": "韩国政府政策简报，12月14日发布会，12月15日启动体验。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-16-12",
+          "category": "企业应用",
+          "title": "Claude 将 Salesforce 插件向 Team、Enterprise 正式开放",
+          "what": "Anthropic 公布 Salesforce in Claude 正式开放，新增 Marketing、Revenue Cloud 和 B2B Commerce 技能；同时 Claude Desktop 的远程 SSH 会话转为正式开放。",
+          "why": "应用更深入日常业务和开发流程；Salesforce 上线范围是 Team、Enterprise，并非全部个人套餐。",
+          "sources": [
+            {
+              "name": "Claude 更新日志",
+              "url": "https://claude.com/changelog"
+            }
+          ],
+          "sourceNote": "Claude 官方更新日志，12月15日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-16-13",
+          "category": "AI人物发言",
+          "title": "Chris Lehane 提议用专门机构监管前沿 AI",
+          "what": "OpenAI 全球事务负责人 Chris Lehane 向 Axios 表示，美国可考虑设立专门联邦机构，与国际机制配合，为最强 AI 系统设安全检查点。",
+          "why": "这给出了企业政策主张的具体形态，但不是国会已立法或行政机构已成立。",
+          "sources": [
+            {
+              "name": "Axios 对 Chris Lehane 的直接引述",
+              "url": "https://www.axios.com/newsletters/axios-am-9d5b63e3-ef22-4a15-ae2c-0cc046d597d4"
+            }
+          ],
+          "sourceNote": "Axios 12月15日19:05首发，直接引述。",
+          "publishedAt": "2026-12-15T19:05:21+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-16-14",
+          "category": "AI人物发言",
+          "title": "Joey Conway 建议用企业任务衡量模型升级",
+          "what": "NVIDIA Nemotron Labs 栏目作者 Joey Conway 在官方博客建议，以企业的高频任务、内部数据和真实工作评估作为持续调整开放模型的基准。",
+          "why": "重点是评估能否跨模型版本复用；文中引用的是企业案例，不代表所有部署都能达到相同降本幅度。",
+          "sources": [
+            {
+              "name": "NVIDIA Nemotron Labs 博客",
+              "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+            }
+          ],
+          "sourceNote": "NVIDIA 官方博客，北京时间12月15日01:00署名发文；为作者观点。",
+          "publishedAt": "2026-12-15T01:00:57+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-16-15",
+          "category": "算力供应",
+          "title": "未证实：Reuters 称 NVIDIA 暂缓四款合规芯片对华发货",
+          "what": "Reuters 12月15日援引两名知情人士称，NVIDIA 已通知中国客户暂缓部分合规芯片发货，另取消当月 RTX Pro 5500 小批量发货计划；报道时 NVIDIA 未立即回应。",
+          "why": "如属实，将影响部分推理硬件的采购节奏；未核实起因、持续时间或影响范围，不能视为新出口禁令。",
+          "sources": [
+            {
+              "name": "Reuters 原稿（Investing.com转载）",
+              "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400"
+            }
+          ],
+          "sourceNote": "Reuters 原稿公开转载，12月15日13:09首发；公司确认缺失。",
+          "publishedAt": "2026-12-15T13:09:18+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期12条新闻、2条人物发言、1条未证实消息。除另注外，时间均为北京时间。另查 NVIDIA 新闻室、投资者关系与监管披露，未核实到新的高层任免公告。"
+    },
     {
       "id": "2026-12-15",
       "date": "2026-12-15",
