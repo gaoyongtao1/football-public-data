@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16 18:21",
+  "updatedAt": "2026-12-17 18:21",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-14",
+  "coverageEnd": "2026-12-17",
   "plans": [
     {
       "id": "20261102-0",
@@ -3075,6 +3075,74 @@
           "source": "https://www.espn.com/soccer/commentary/_/gameId/401885368",
           "handicap": null,
           "finishedAt": "2026-12-15 06:12"
+        }
+      ]
+    },
+    {
+      "id": "20261217-0",
+      "date": "2026-12-17",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "2026-12-17 18:20 竞彩猫国内固定奖金页面快照",
+      "note": "欧协联末轮；北京时间2026-12-18约06:00为预计结束。懂球帝编号及欧足联赛程交叉核对；非官方实时数据，官方奖金更新时间、终端实时可售及临场首发未核实。",
+      "legs": [
+        {
+          "number": "周四003",
+          "home": "中日德兰",
+          "away": "哈伊杜克",
+          "pick": "主胜",
+          "odds": 1.35,
+          "score": null,
+          "kickoff": "2026-12-18 04:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周四001",
+          "home": "贝尔格莱德红星",
+          "away": "特拉布宗体育",
+          "pick": "让负",
+          "odds": 1.55,
+          "score": null,
+          "kickoff": "2026-12-18 04:00",
+          "source": "",
+          "handicap": -1,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261217-1",
+      "date": "2026-12-17",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "2026-12-17 18:20 竞彩猫国内固定奖金页面快照",
+      "note": "欧协联末轮；北京时间2026-12-18约06:00为预计结束。懂球帝编号及欧足联赛程交叉核对；非官方实时数据，官方奖金更新时间、终端实时可售及临场首发未核实。",
+      "legs": [
+        {
+          "number": "周四008",
+          "home": "阿贾克斯",
+          "away": "赫塔费",
+          "pick": "主胜",
+          "odds": 1.26,
+          "score": null,
+          "kickoff": "2026-12-18 04:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周四007",
+          "home": "根特",
+          "away": "布兰",
+          "pick": "主胜",
+          "odds": 1.7,
+          "score": null,
+          "kickoff": "2026-12-18 04:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
         }
       ]
     }
