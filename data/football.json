@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17 18:21",
+  "updatedAt": "2026-12-18 06:49",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-17",
   "plans": [
@@ -3092,9 +3092,12 @@
           "away": "哈伊杜克",
           "pick": "主胜",
           "odds": 1.35,
-          "score": null,
+          "score": [
+            0,
+            0
+          ],
           "kickoff": "2026-12-18 04:00",
-          "source": "",
+          "source": "https://www.sportschau.de/live-und-ergebnisse/european-championships/europa-conference-league/ma12520710/fc-midtjylland_hajduk-split/liveticker",
           "handicap": null,
           "finishedAt": null
         },
@@ -3104,9 +3107,12 @@
           "away": "特拉布宗体育",
           "pick": "让负",
           "odds": 1.55,
-          "score": null,
+          "score": [
+            2,
+            1
+          ],
           "kickoff": "2026-12-18 04:00",
-          "source": "",
+          "source": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
           "handicap": -1,
           "finishedAt": null
         }
@@ -3126,9 +3132,12 @@
           "away": "赫塔费",
           "pick": "主胜",
           "odds": 1.26,
-          "score": null,
+          "score": [
+            1,
+            2
+          ],
           "kickoff": "2026-12-18 04:00",
-          "source": "",
+          "source": "https://www.ajax.nl/liveblogs/liveblog-ajax-getafe-17-12-2026/",
           "handicap": null,
           "finishedAt": null
         },
@@ -3138,9 +3147,12 @@
           "away": "布兰",
           "pick": "主胜",
           "odds": 1.7,
-          "score": null,
+          "score": [
+            2,
+            0
+          ],
           "kickoff": "2026-12-18 04:00",
-          "source": "",
+          "source": "https://www.vg.no/sport/i/0v4oJ6/brann-tapte-og-maa-ut-i-ekstra-runde-i-europa",
           "handicap": null,
           "finishedAt": null
         }
