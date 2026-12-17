@@ -1,8 +1,294 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-16 08:06",
+  "updatedAt": "2026-12-17 08:08",
   "issues": [
+    {
+      "id": "2026-12-17",
+      "date": "2026-12-17",
+      "title": "AI早报｜2026年12月17日",
+      "summary": "今日最值得关注：美国四州请求法院对前沿 AI 新模型引入独立安全监督；火山引擎与 Google 同期更新了视频和音乐创作模型。",
+      "windowStart": "2026-12-16T00:00:00+08:00",
+      "windowEnd": "2026-12-17T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-17-01",
+          "category": "政策监管",
+          "title": "美国四州起诉多家前沿 AI 企业",
+          "what": "罗得岛、肯塔基、新墨西哥和新罕布什尔州的检察长向罗得岛联邦地区法院起诉，要求高风险新模型在独立安全监督到位前暂停训练或发布；被告涉及 OpenAI、Anthropic、Google、Meta、SpaceX、Alibaba、DeepSeek、Moonshot AI 和 Z.ai 等。",
+          "why": "诉讼将独立安全评估提上法院议程；这是原告请求，不是法院已下达的禁令。",
+          "sources": [
+            {
+              "name": "罗得岛州检察长办公室",
+              "url": "https://riag.ri.gov/ai"
+            },
+            {
+              "name": "联邦法院起诉书",
+              "url": "https://riag.ri.gov/media/9586/download#page=1"
+            }
+          ],
+          "sourceNote": "美国当地12月16日提交，案号 1:26-cv-00944。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-17-02",
+          "category": "视频与世界模型",
+          "title": "字节发布 Seedance 2.6，预览 Seed-World 1.0",
+          "what": "火山引擎在上海 FORCE 大会上发布 Seedance 2.6，并展示世界模型 Seed-World 1.0 Preview；Seedance 3.0 仍是预告，豆包工作还宣布企业定制工作台和会议实时交互。",
+          "why": "视频生成、可交互环境与办公智能体同时推进，但正式发布、预览和预告不可混为一谈。",
+          "sources": [
+            {
+              "name": "火山引擎大会",
+              "url": "https://www.volcengine.com/event/force-2612"
+            },
+            {
+              "name": "火山引擎公众号转存",
+              "url": "https://freewechat.com/a/MzI0NzU1NzI5NQ%3D%3D/2247547408/1"
+            }
+          ],
+          "sourceNote": "12月16日大会；火山引擎公众号转存显示14:20，公开 API 定价未核实。",
+          "publishedAt": "2026-12-16T14:20:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-17-03",
+          "category": "音频模型",
+          "title": "Google Lyria 4 支持局部改曲，最长5分钟",
+          "what": "Lyria 4 可基于用户录音生成45秒至5分钟的歌曲，并按段落、歌词或乐器分轨修改；分批进入 Flow Music、Gemini API、AI Studio 等入口。",
+          "why": "局部修改不用整曲重做，更接近录音棚的反复编配；Gemini App 并非对所有用户开放。",
+          "sources": [
+            {
+              "name": "Google DeepMind",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
+            }
+          ],
+          "sourceNote": "Google 官网标注北京时间12月16日02:00发布。",
+          "publishedAt": "2026-12-16T02:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-17-04",
+          "category": "模型与价格",
+          "title": "火山方舟上新 Seed 2.2 Turbo，更新 Seed Evolving",
+          "what": "火山方舟列出 Seed 2.2 Turbo 的1024K上下文，标准按量输入、输出分别为每百万文本词元1.50元、22.50元；Seed Evolving 同一模型标识下新增音频输入。",
+          "why": "固定快照便于回归测试，自动更新的统一标识更省迁移操作，但上线前仍值得重测。",
+          "sources": [
+            {
+              "name": "火山方舟模型公告",
+              "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement"
+            },
+            {
+              "name": "火山方舟价格",
+              "url": "https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-pricing"
+            }
+          ],
+          "sourceNote": "12月16日产品文档；音频及缓存等价格另列。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-17-05",
+          "category": "平台迁移",
+          "title": "百度文心智能体平台12月31日停止运营",
+          "what": "百度12月16日向媒体确认，原 AgentBuilder 将于12月31日00:00停止服务，旧智能体、插件、工作流和知识库届时将不能访问，相关能力与数字人业务整合。",
+          "why": "仍依赖旧站的团队应提前备份与测试迁移，不宜假定原有组件会自动转入新平台。",
+          "sources": [
+            {
+              "name": "新京报贝壳财经对百度采访",
+              "url": "https://www.bjnews.com.cn/detail/1797410607129753.html"
+            },
+            {
+              "name": "停服公告报道",
+              "url": "https://www.ithome.com/1/042/616.htm"
+            }
+          ],
+          "sourceNote": "12月16日百度回应；停运时间为北京时间。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-17-06",
+          "category": "融资与研究",
+          "title": "Goodfire 完成2亿美元C轮融资",
+          "what": "模型可解释性初创公司 Goodfire 宣布完成由 NEA 领投的2亿美元C轮融资；公司向 Semafor 披露的投后估值为21亿美元。",
+          "why": "资金将用于增加算力和扩大团队，支持研究模型为何作出某些判断；融资不代表已经解决可解释性问题。",
+          "sources": [
+            {
+              "name": "Goodfire 公司公告",
+              "url": "https://www.goodfire.com/blog/our-series-c"
+            },
+            {
+              "name": "Semafor 独家采访",
+              "url": "https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai"
+            }
+          ],
+          "sourceNote": "Semafor 独家报道于北京时间12月16日01:00发布。",
+          "publishedAt": "2026-12-16T01:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-17-07",
+          "category": "决策模型",
+          "title": "Google 和 NVIDIA 上新轻量决策模型",
+          "what": "Google Gemini Decision 2 对文本、图像、音频等输入进行候选打分，仍为每百万输入词元0.10美元；NVIDIA 发布可定制的开放权重 Nemotron 3.5 Decision 8B。",
+          "why": "分类和模型路由可交给专用模型，不必每一步都让通用大模型生成长回答。",
+          "sources": [
+            {
+              "name": "Google 模型公告",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+            },
+            {
+              "name": "NVIDIA 技术博客",
+              "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+            }
+          ],
+          "sourceNote": "北京时间12月16日00:00，NVIDIA 发布技术公告；同日05:00，Google 公布模型。",
+          "publishedAt": "2026-12-16T00:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-17-08",
+          "category": "安全模型",
+          "title": "Google 限定开放 Gemini Titanium",
+          "what": "Google DeepMind 发布 Gemini Titanium，获批伙伴可通过 Fairwind Beacon 使用，部分 Google 内部团队也开始使用。",
+          "why": "专门安全模型采用筛选和受控准入，与面向所有用户开放不同；没有面向普通用户发布的承诺。",
+          "sources": [
+            {
+              "name": "Google DeepMind",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+            }
+          ],
+          "sourceNote": "Google 官网标注北京时间12月17日00:00发布。",
+          "publishedAt": "2026-12-17T00:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-17-09",
+          "category": "企业应用",
+          "title": "腾讯把 CodeBuddy 更名为 WorkBuddy Code",
+          "what": "腾讯云公告称，12月16日起 CodeBuddy 更名为 WorkBuddy Code，相关界面陆续更新，WorkBuddy 与 CodeBuddy 相关计费项名称统一为 Tencent WorkBuddy Enterprise。",
+          "why": "企业采购和财务对账需要区分名称变更与价格变化，公告不能当作统一涨价或降价。",
+          "sources": [
+            {
+              "name": "腾讯云公告",
+              "url": "https://cloud.tencent.com/announce/detail/2609"
+            }
+          ],
+          "sourceNote": "生效时间为北京时间12月16日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-17-10",
+          "category": "劳动与政策",
+          "title": "美国启动 SI Workforce Hub 追踪 AI 对岗位的影响",
+          "what": "美国劳工部与白宫相关部门启动 SI Workforce Hub，计划结合政府统计和企业数据，追踪 AI 采用、岗位变化及劳动者体验。",
+          "why": "公共部门开始建立持续追踪机制；初步分析不能证明 AI 以后不会造成岗位流失。",
+          "sources": [
+            {
+              "name": "美国劳工部发布会",
+              "url": "https://www.youtube.com/watch?v=SdTf1ck7yQw"
+            },
+            {
+              "name": "AP 原始报道",
+              "url": "https://apnews.com/article/278819ecc55d96fa621cc0d75a5e80cc"
+            }
+          ],
+          "sourceNote": "美国当地12月16日公布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-17-11",
+          "category": "政策监管",
+          "title": "G20《多拉尔宣言》纳入 AI 合作议题",
+          "what": "白宫发布 G20《多拉尔宣言》，讨论 AI 创新与合作，并在脚注说明文件使用的 SI 与其他国家所称 AI 的关系。",
+          "why": "这是多边政策表态，不是各国统一更名或新增具有约束力的监管规则。",
+          "sources": [
+            {
+              "name": "白宫宣言",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+            }
+          ],
+          "sourceNote": "白宫官网标注北京时间12月16日03:34发布。",
+          "publishedAt": "2026-12-16T03:34:10+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-17-12",
+          "category": "AI人物发言",
+          "title": "谭待披露字节大模型业务 ARR 超500亿元",
+          "what": "火山引擎总裁谭待在 FORCE 大会上称，截至11月底，字节大模型业务年度经常性收入超过500亿元，豆包模型最新日均调用量约400万亿词元。",
+          "why": "这是公司披露的年化业务口径和调用规模，不等于已审计全年收入，也不说明利润。",
+          "sources": [
+            {
+              "name": "火山引擎公众号转存",
+              "url": "https://freewechat.com/a/MzI0NzU1NzI5NQ%3D%3D/2247547408/1"
+            },
+            {
+              "name": "证券时报",
+              "url": "https://www.stcn.com/article/detail/4383347.html"
+            }
+          ],
+          "sourceNote": "12月16日 FORCE 大会。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-17-13",
+          "category": "AI人物发言",
+          "title": "Jack Clark 称 Anthropic 正为更快的 AI 进展做准备",
+          "what": "Anthropic 联合创始人 Jack Clark 在伦敦活动上表示，他认为某些研究方向的快速进展可以视为所谓技术奇点已经开始。",
+          "why": "这是他对技术变化速度的判断，不能当作 AI 已全面超过人类的测量结果。",
+          "sources": [
+            {
+              "name": "BBC 原采访报道",
+              "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo"
+            },
+            {
+              "name": "BBC 授权转载",
+              "url": "https://tech.yahoo.com/ai/claude/articles/point-humans-no-longer-keep-180247159.html"
+            }
+          ],
+          "sourceNote": "BBC 原报道页面标注北京时间12月16日02:02发布，引述原活动讲话。",
+          "publishedAt": "2026-12-16T02:02:43+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-17-14",
+          "category": "公司治理",
+          "title": "未证实：媒体称纽约州检方正调查 NVIDIA",
+          "what": "AP 与 Reuters 分别援引知情人士称，纽约州检方正核查 NVIDIA 董事会和管理层对部分客户往来及出口合规事项的了解；NVIDIA 较早的 SEC 文件只确认美国联邦部门与多个州机关正在调查相关事项。",
+          "why": "监管范围若获官方厘清，影响的是治理和合规预期；匿名报道不是违规认定，也不代表高管再次变动。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/0720a353a39226fcd6b64a12102681c8"
+            },
+            {
+              "name": "Reuters 报道转载",
+              "url": "https://www.investing.com/news/stock-market-news/new-york-ag-probes-nvidia-boards-knowledge-of-huang-affairs-source-says-5090301"
+            },
+            {
+              "name": "NVIDIA 向 SEC 提交的10-Q",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+            }
+          ],
+          "sourceNote": "AP 于北京时间12月17日01:14发布；未见纽约州检方或公司在窗口内单独确认这项调查。",
+          "publishedAt": "2026-12-17T01:14:38+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期11条新闻、2条人物发言、1条未证实消息。除另注外，时间均为北京时间。另查 NVIDIA 新闻室、投资者关系及 SEC 披露，未核实到新的董事会或 CEO 任免公告。"
+    },
     {
       "id": "2026-12-16",
       "date": "2026-12-16",
