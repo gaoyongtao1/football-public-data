@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18 18:20",
+  "updatedAt": "2026-12-19 05:50",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-18",
   "plans": [
@@ -3172,9 +3172,12 @@
           "away": "拉齐奥",
           "pick": "客胜",
           "odds": 1.7,
-          "score": null,
+          "score": [
+            2,
+            6
+          ],
           "kickoff": "2026-12-19 01:30",
-          "source": "",
+          "source": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-16/frosinone-lazio",
           "handicap": null,
           "finishedAt": null
         },
@@ -3184,9 +3187,12 @@
           "away": "云达不来梅",
           "pick": "主胜",
           "odds": 1.22,
-          "score": null,
+          "score": [
+            2,
+            0
+          ],
           "kickoff": "2026-12-19 03:30",
-          "source": "",
+          "source": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/fc-bayern-muenchen-vs-sv-werder-bremen/liveticker/",
           "handicap": null,
           "finishedAt": null
         }
@@ -3218,9 +3224,12 @@
           "away": "云达不来梅",
           "pick": "主胜",
           "odds": 1.22,
-          "score": null,
+          "score": [
+            2,
+            0
+          ],
           "kickoff": "2026-12-19 03:30",
-          "source": "",
+          "source": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/fc-bayern-muenchen-vs-sv-werder-bremen/liveticker/",
           "handicap": null,
           "finishedAt": null
         }
