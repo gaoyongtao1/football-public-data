@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19 05:50",
+  "updatedAt": "2026-12-19 06:04",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-18",
   "plans": [
@@ -3212,9 +3212,12 @@
           "away": "谢菲尔德联",
           "pick": "让负",
           "odds": 1.62,
-          "score": null,
+          "score": [
+            2,
+            0
+          ],
           "kickoff": "2026-12-19 04:00",
-          "source": "",
+          "source": "https://www.fotmob.com/en-GB/matches/sheffield-united-vs-west-bromwich-albion/2h9pv1",
           "handicap": -1,
           "finishedAt": null
         },
