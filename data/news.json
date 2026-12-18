@@ -1,8 +1,294 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-17 08:08",
+  "updatedAt": "2026-12-18 08:05",
   "issues": [
+    {
+      "id": "2026-12-18",
+      "date": "2026-12-18",
+      "title": "AI早报｜2026年12月18日",
+      "summary": "今日最值得关注：Micron 与 TSMC 分别公布250亿和226亿美元美国项目计划，覆盖高带宽内存封装与2纳米晶圆制造，新增供给仍需等产能落地。",
+      "windowStart": "2026-12-17T00:00:00+08:00",
+      "windowEnd": "2026-12-18T08:01:24+08:00",
+      "items": [
+        {
+          "id": "2026-12-18-01",
+          "category": "芯片与算力",
+          "title": "Micron 披露250亿美元HBM封装计划，季度收入创纪录",
+          "what": "Micron 计划在纽约州 Marcy 投资250亿美元建设其首座美国高带宽内存先进封装厂，预计2031年开始支持生产；同时披露2027财年首季收入636.13亿美元，上年同期136.43亿美元。",
+          "why": "新厂不能立刻补上供给。Micron 拟先租用 Wolfspeed 部分洁净室，预计2028年形成过渡封装能力。",
+          "sources": [
+            {
+              "name": "Micron 建厂公告",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx"
+            },
+            {
+              "name": "Micron 财报",
+              "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+            }
+          ],
+          "sourceNote": "两份公告均为美国当地12月17日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-18-02",
+          "category": "芯片制造",
+          "title": "TSMC 拟在得州建2纳米晶圆厂",
+          "what": "TSMC 公布得州 Brazos County 项目，预计资本开支约226亿美元；已启动购地并下单长交期设备。",
+          "why": "这是先进制程的建设计划，不是已投产产能，也不能当作短期 GPU 供给增量。",
+          "sources": [
+            {
+              "name": "TSMC 新闻室",
+              "url": "https://pr.tsmc.com/english/news/3364"
+            }
+          ],
+          "sourceNote": "TSMC 12月17日公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-18-03",
+          "category": "合规与治理",
+          "title": "美国参议院追问 NVIDIA 芯片出口",
+          "what": "美国参议院银行委员会就出口管制举行听证，商务部长 Howard Lutnick 就新加坡客户 Megaspeed 及政府部门的职责接受质询。",
+          "why": "听证公开了执行争议；证词不是刑事起诉或违法认定。截至本期，未核实到 NVIDIA 新的人事公告。",
+          "sources": [
+            {
+              "name": "美国参议院银行委员会",
+              "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+            },
+            {
+              "name": "美联社",
+              "url": "https://apnews.com/article/204ca002d9b82c2fc883ebc90dd8acd8"
+            }
+          ],
+          "sourceNote": "听证为美国当地12月17日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-18-04",
+          "category": "教育与监管",
+          "title": "FTC 公布 Google 儿童隐私拟议和解",
+          "what": "美国 FTC 公布10亿美元拟议和解，指 Google 曾为未满13岁用户默认开启 Gemini 相关功能而未充分取得家长同意；拟议命令要求提供不含相关聊天模式的搜索选项。",
+          "why": "学校和家长能否选择不启用 AI，将成为教育产品部署时可以具体核查的一项条件。",
+          "sources": [
+            {
+              "name": "美国 FTC",
+              "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+            },
+            {
+              "name": "FTC 案卷",
+              "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini"
+            }
+          ],
+          "sourceNote": "美方案卷于12月16日提交；和解命令以法院程序为准。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-18-05",
+          "category": "语音模型",
+          "title": "Gemini Live 两款新模型上线",
+          "what": "Google DeepMind 发布生产版 Gemini Live 1 和能边听、边看、边说的 Gemini Live Duplex 1；后者以英语为主要优化对象，付费音频每分钟0.09美元、按秒计费。",
+          "why": "并行听说和自然打断适合实时协作；生产部署仍需比较不同语言、延迟和实际会话成本。",
+          "sources": [
+            {
+              "name": "Google DeepMind",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+            },
+            {
+              "name": "Google API 价目表",
+              "url": "https://aistudio.google.com/docs/pricing"
+            }
+          ],
+          "sourceNote": "Google 12月16日发布，北京时间12月17日凌晨。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-18-06",
+          "category": "国内模型",
+          "title": "腾讯 Hy Image 3.5 正式接入 TokenHub",
+          "what": "腾讯云新增 Hy Image 3.5，支持透明 PNG、统一风格组图和指向式局部编辑；混元发布信息给出的国际价格为每张2K图0.032美元。",
+          "why": "透明图和系列图能减少抠图与反复调风格的步骤；接入 API 不等于开放权重。",
+          "sources": [
+            {
+              "name": "腾讯云 TokenHub",
+              "url": "https://cloud.tencent.cn/document/product/1823/130675"
+            },
+            {
+              "name": "腾讯云国际版文档",
+              "url": "https://indonesia.tencentcloud.com/document/product/1300/83708"
+            },
+            {
+              "name": "AREX 发布帖核对",
+              "url": "https://www.arex-research.com/articles/01a3b877-01f0-451d-bef5-f335d5bc9486"
+            }
+          ],
+          "sourceNote": "腾讯云12月17日更新。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-18-07",
+          "category": "多模态创作",
+          "title": "Meta Muse Video 2 单段最长30秒",
+          "what": "Meta 发布 Muse Video 2 和 Muse Image 2：单段视频最长30秒并可同步生成音频，也可由多个镜头拼接较长故事；开发者可经 Meta Model API 使用。",
+          "why": "原生音画同步与跨场景生成减少简单分镜的后期工作，但多镜头拼接不等于单段长视频。",
+          "sources": [
+            {
+              "name": "Meta 新闻室",
+              "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+            }
+          ],
+          "sourceNote": "Meta 官方文章署美国当地12月16日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-18-08",
+          "category": "国内政策",
+          "title": "上海发布2026—2028年“人工智能＋消费”行动方案",
+          "what": "上海八部门公开方案，部署智能终端、零售智能体和养老、文旅等应用，提出到2028年形成一批示范场景。",
+          "why": "地方政策把重点落到消费场景和供给，文件目标不能当作已实现的消费增量。",
+          "sources": [
+            {
+              "name": "上海市商务委员会",
+              "url": "https://sww.sh.gov.cn/zwgkgfqtzcwj/20261217/87bd1e921e224c639f039798561f9627.html"
+            }
+          ],
+          "sourceNote": "上海市商务委12月17日公开。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-18-09",
+          "category": "具身智能",
+          "title": "Physical Intelligence 发布 π1 机器人研究",
+          "what": "Physical Intelligence 将机器人动作纳入预训练，并在300多条指令及超过1万次试验中比较多代模型，累计评估约600小时。",
+          "why": "这组公司自测的价值在于同时看长流程任务完成和效率；尚不能直接推出商业量产能力。",
+          "sources": [
+            {
+              "name": "Physical Intelligence 研究公告",
+              "url": "https://www.pi.website/blog/pi1"
+            }
+          ],
+          "sourceNote": "公司12月16日公告，路透同日美东下午跟进，落在北京时间本期。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-18-10",
+          "category": "国内产业",
+          "title": "阿里 MaaS 年化经常性收入据报突破300亿元",
+          "what": "新华财经12月17日获悉，阿里模型与应用服务的 ARR 突破300亿元，早于截至2027年3月底的财年底目标，同时称视频模型单日收入一周增长250%。",
+          "why": "ARR 是年化口径，不是已确认的年度营业收入；单日增幅也不能外推到整个业务。",
+          "sources": [
+            {
+              "name": "新华财经",
+              "url": "https://www.cnfin.com/gs-lb/detail/20261217/4510354_1.html"
+            }
+          ],
+          "sourceNote": "媒体获悉数据，未作为公司财报数字。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-18-11",
+          "category": "科学资助",
+          "title": "Anthropic 拟提供最高1亿美元验证AI科研假设",
+          "what": "Anthropic 公布 Claude Conjectures 项目，并表示将提供最高1亿美元资助独立研究人员验证模型提出的部分科研假设。",
+          "why": "这些是待验证的假设，不是证实的发现；资助上限也不是已发放金额。",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/"
+            }
+          ],
+          "sourceNote": "路透报道于北京时间12月18日02:19发布。",
+          "publishedAt": "2026-12-18T02:19:21+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-18-12",
+          "category": "能源金融",
+          "title": "Crux 宣布1亿美元C轮融资",
+          "what": "能源与基础设施融资平台 Crux 宣布1亿美元C轮，由 G2 Venture Partners 和 CalSTRS 领投，拟扩展人工智能辅助尽调、建模与文档工具。",
+          "why": "算力扩张拉动电力投资，这笔钱投向融资平台的能力建设，不是直接承诺某座数据中心或电站开工。",
+          "sources": [
+            {
+              "name": "Crux 公告",
+              "url": "https://www.crux.com/blog/what-our-100-million-series-c-means-for-crux-clients"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/"
+            }
+          ],
+          "sourceNote": "公司12月17日公布，TechCrunch 于北京时间23:00报道。",
+          "publishedAt": "2026-12-17T23:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-18-13",
+          "category": "AI人物发言",
+          "title": "Bessent：对华芯片目前以H200为上限",
+          "what": "美国财政部长 Scott Bessent 表示，美国当前不会向中国出售比 NVIDIA H200 更先进的 AI 芯片，但这个上限未来可能随技术演进调整。",
+          "why": "这是官员表态，不是新出口规则，也不代表 H200 已恢复交付。",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/legal/government/nvidias-h200-is-most-advanced-chip-us-will-sell-china-limit-will-rise-bessent-2026-12-17/"
+            }
+          ],
+          "sourceNote": "路透于北京时间12月17日17:33发稿，发言为美国当地12月16日。",
+          "publishedAt": "2026-12-17T17:33:49+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-18-14",
+          "category": "AI人物发言",
+          "title": "Pichai 谈实时语音从回答走向办事",
+          "what": "Alphabet 与 Google CEO Sundar Pichai 在 X 介绍新版语音模型，称生产版可在对话时处理任务，部分任务可在挂断后继续。",
+          "why": "这是产品方对能力方向的描述，不代表所有任务、地区和账号都已获得相同功能。",
+          "sources": [
+            {
+              "name": "Pichai 本人 X",
+              "url": "https://x.com/sundarpichai/status/2133291624889458987"
+            },
+            {
+              "name": "Google DeepMind 公告",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+            }
+          ],
+          "sourceNote": "发帖为北京时间12月17日04:02，产品可用范围以 Google 公告为准。",
+          "publishedAt": "2026-12-17T04:02:00+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-18-15",
+          "category": "未证实融资",
+          "title": "未证实：Anthropic 据报洽谈约170亿美元债务融资",
+          "what": "Bloomberg 首报、路透引述知情人士跟进称，Anthropic 正洽谈约170亿美元融资，用于采购 NVIDIA 芯片。",
+          "why": "若落地将是算力采购的重要融资安排；截至本期未见公司公告确认签约、金额或交割。",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/"
+            }
+          ],
+          "sourceNote": "路透发布于北京时间12月17日00:46；已核实报道存在，交易未证实。",
+          "publishedAt": "2026-12-17T00:46:38+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期12条新闻、2条人物发言、1条未证实消息。除另注外，时间均为北京时间。核对了 NVIDIA 新闻室、投资者关系和 SEC 披露，未见窗口内新的 CEO 或董事会变动公告。"
+    },
     {
       "id": "2026-12-17",
       "date": "2026-12-17",
