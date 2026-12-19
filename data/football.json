@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19 18:24",
+  "updatedAt": "2026-12-20 01:36",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-19",
   "plans": [
@@ -3252,9 +3252,12 @@
           "away": "桑坦德竞技",
           "pick": "主胜",
           "odds": 1.27,
-          "score": null,
+          "score": [
+            4,
+            0
+          ],
           "kickoff": "2026-12-19 21:00",
-          "source": "",
+          "source": "https://www.laliga.com/es-AR/partido/temporada-2026-2027-laliga-ea-sports-sevilla-fc-r-racing-club-17",
           "handicap": null,
           "finishedAt": null
         },
@@ -3264,9 +3267,12 @@
           "away": "富勒姆",
           "pick": "主胜",
           "odds": 1.6,
-          "score": null,
+          "score": [
+            3,
+            0
+          ],
           "kickoff": "2026-12-19 23:00",
-          "source": "",
+          "source": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
           "handicap": null,
           "finishedAt": null
         }
