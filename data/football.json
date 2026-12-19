@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20 01:36",
+  "updatedAt": "2026-12-20 03:36",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-19",
   "plans": [
@@ -3292,9 +3292,12 @@
           "away": "赫尔城",
           "pick": "主胜",
           "odds": 1.12,
-          "score": null,
+          "score": [
+            2,
+            1
+          ],
           "kickoff": "2026-12-19 23:00",
-          "source": "",
+          "source": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
           "handicap": null,
           "finishedAt": null
         },
@@ -3304,9 +3307,12 @@
           "away": "托特纳姆热刺",
           "pick": "主胜",
           "odds": 1.69,
-          "score": null,
+          "score": [
+            2,
+            1
+          ],
           "kickoff": "2026-12-20 01:30",
-          "source": "",
+          "source": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
           "handicap": null,
           "finishedAt": null
         }
