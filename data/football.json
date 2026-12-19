@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19 06:04",
+  "updatedAt": "2026-12-19 18:24",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-18",
+  "coverageEnd": "2026-12-19",
   "plans": [
     {
       "id": "20261102-0",
@@ -3233,6 +3233,74 @@
           ],
           "kickoff": "2026-12-19 03:30",
           "source": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/fc-bayern-muenchen-vs-sv-werder-bremen/liveticker/",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261219-0",
+      "date": "2026-12-19",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "2026-12-19 18:22:32 竞彩猫国内固定奖金页面快照",
+      "note": "中国体彩网接口未返回有效数据；官方奖金更新时间、终端实时可售及正式首发均未核实。主备四场不重复，预计北京时间12月20日可查常规时间赛果。",
+      "legs": [
+        {
+          "number": "周六008",
+          "home": "塞维利亚",
+          "away": "桑坦德竞技",
+          "pick": "主胜",
+          "odds": 1.27,
+          "score": null,
+          "kickoff": "2026-12-19 21:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周六012",
+          "home": "利兹联",
+          "away": "富勒姆",
+          "pick": "主胜",
+          "odds": 1.6,
+          "score": null,
+          "kickoff": "2026-12-19 23:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261219-1",
+      "date": "2026-12-19",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "2026-12-19 18:22:32 竞彩猫国内固定奖金页面快照",
+      "note": "中国体彩网接口未返回有效数据；官方奖金更新时间、终端实时可售及正式首发均未核实。主备四场不重复，预计北京时间12月20日可查常规时间赛果。",
+      "legs": [
+        {
+          "number": "周六013",
+          "home": "曼彻斯特城",
+          "away": "赫尔城",
+          "pick": "主胜",
+          "odds": 1.12,
+          "score": null,
+          "kickoff": "2026-12-19 23:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周六016",
+          "home": "利物浦",
+          "away": "托特纳姆热刺",
+          "pick": "主胜",
+          "odds": 1.69,
+          "score": null,
+          "kickoff": "2026-12-20 01:30",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
