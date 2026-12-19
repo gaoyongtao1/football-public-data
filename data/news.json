@@ -1,8 +1,358 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-18 08:05",
+  "updatedAt": "2026-12-19T08:02:11.905+08:00",
   "issues": [
+    {
+      "id": "2026-12-19",
+      "date": "2026-12-19",
+      "title": "AI早报｜2026年12月19日",
+      "summary": "今日最值得关注：OpenAI 将实时视频接入 GPT-Live-1.2，Meta 与 Thinking Machines Lab 同期开放语音工具或有限演示，AI 正从一问一答转向边看、边听、边做。",
+      "windowStart": "2026-12-18T00:00:00+08:00",
+      "windowEnd": "2026-12-19T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-19-01",
+          "category": "实时多模态",
+          "title": "OpenAI 上线 GPT-Live-1.2，支持边看边答",
+          "what": "GPT-Live-1.2 可在语音对话中同时处理实时摄像头或共享屏幕，成为 ChatGPT Plus、Pro、Business、Enterprise 的默认语音模型；API 每分钟音频0.05美元、分享视频0.07美元，后端工具另计。",
+          "why": "手机可以对着实物边展示边提问；视频入口和套餐仍需区分，Free、Go 默认用 Quip。",
+          "sources": [
+            {
+              "name": "OpenAI 发布公告",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+            },
+            {
+              "name": "OpenAI API 文档",
+              "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2"
+            }
+          ],
+          "sourceNote": "OpenAI 于12月18日公告；价格按 API 活跃会话计。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-19-02",
+          "category": "公司治理",
+          "title": "NVIDIA 披露黄仁勋复职前的董事会沟通",
+          "what": "美国参议员 Cory Booker 公开追问：NVIDIA 董事会回函披露，黄仁勋11月复职前，董事会成员或代表曾与财政部长 Scott Bessent、国家情报总监 Jay Clayton 等官员沟通。",
+          "why": "这是12月新增公开的治理信息，不是再次任命；参议员的追问及回函不是司法认定，也不能据此断言复职由某方决定。",
+          "sources": [
+            {
+              "name": "Booker 参议员办公室",
+              "url": "https://www.booker.senate.gov/news/press/booker-presses-nvidia-on-board-talks-with-bessent-and-clayton-after-huangs-resignation"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/china/nvidia-board-consulted-us-national-security-officials-before-huangs-return-2026-12-18/"
+            }
+          ],
+          "sourceNote": "Booker 于美国当地12月18日发文；路透19日07:25报道；原复职公告为11月23日。",
+          "publishedAt": "2026-12-19T07:25:18+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-19-03",
+          "category": "通用模型",
+          "title": "Google 发布面向高频任务的 Gemini Helium",
+          "what": "Google 将 Gemini Helium 推向 Gemini API、AI Studio、Antigravity 和部分 Gemini 企业及消费入口；公布的标准 API 价格为每百万输入、输出 token 分别1.50美元和7.50美元。",
+          "why": "新模型瞄准批量编码、文档和多模态任务，实际采购要看每项任务的完成率、用量和总耗时。",
+          "sources": [
+            {
+              "name": "Google DeepMind 公告",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+            },
+            {
+              "name": "Google API 价目表",
+              "url": "https://aistudio.google.com/docs/pricing"
+            }
+          ],
+          "sourceNote": "Google 于12月18日公告，各端按资格逐步推送。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-19-04",
+          "category": "科研监督",
+          "title": "OpenAI：参与答题的研究员对最重要的智能体决策答对约一半",
+          "what": "OpenAI 的内部研究中，排除批量流程后，Codex 11月作出的研究设计决策量约为4月的16倍；94名研究员共回应540道理解题，对自评最重要且实际作答的题，正确率为51%。",
+          "why": "结果只反映特定内部样本和事后测试，但说明检查结果之外，还需记录智能体改了哪些研究假设、材料和方法。",
+          "sources": [
+            {
+              "name": "OpenAI 研究公告",
+              "url": "https://openai.com/index/human-oversight-of-ai-research/"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/technology/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-2026-12-18/"
+            }
+          ],
+          "sourceNote": "OpenAI 于12月18日公开；路透19日05:11报道。",
+          "publishedAt": "2026-12-19T05:11:54+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-19-05",
+          "category": "开放权重",
+          "title": "Mistral 5 Nano 和 Flash 开放权重与 API 预览",
+          "what": "Mistral 正式推出 Nano、Flash 两款预览模型；每百万输入、输出 token 价格分别为 Nano 的0.105、0.30美元和 Flash 的0.21、0.60美元。",
+          "why": "开发者可按预算和部署条件比较两个档位；开放权重不代表所有用途均不受许可限制。",
+          "sources": [
+            {
+              "name": "Mistral 发布公告",
+              "url": "https://mistral.ai/news/mistral-5/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+            }
+          ],
+          "sourceNote": "Mistral 官方署12月17日，TechCrunch 18日02:29报道正式发布。",
+          "publishedAt": "2026-12-18T02:29:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-19-06",
+          "category": "国内产业政策",
+          "title": "九部门发布人形机器人产业标准体系建设指南",
+          "what": "工信部等九部门公开《国家人形机器人产业标准体系建设指南（2026版）》，提出到2028年完成至少100项关键标准，开展宣贯和实施推广的企事业单位超过200家。",
+          "why": "整机、部组件、应用和安全伦理纳入同一框架；100项是建设目标，不是已经生效的标准数。",
+          "sources": [
+            {
+              "name": "工业和信息化部",
+              "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_07ac797da30e4e739883264e1f5e65be.html"
+            }
+          ],
+          "sourceNote": "工信部官网12月18日公开。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-19-07",
+          "category": "实时模型",
+          "title": "Thinking Machines Lab 有限开放 Inkling Interaction",
+          "what": "Inkling Interaction 约有4100亿总参数、116亿激活参数，可在实时语音与视频交互中并行处理后台任务；美国可试网页演示，API 先面向少量设计伙伴。",
+          "why": "相比问完再等回答，连续感知和后台并行适用于边操作边协作；这次不是开放权重或 API 全面开放。",
+          "sources": [
+            {
+              "name": "Thinking Machines Lab",
+              "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+            },
+            {
+              "name": "Mira Murati 本人 X",
+              "url": "https://x.com/miramurati/status/2133650714086056393"
+            }
+          ],
+          "sourceNote": "团队文章署12月17日；创始人19:49 UTC 发帖介绍。",
+          "publishedAt": "2026-12-18T03:49:06+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-19-08",
+          "category": "开发者语音",
+          "title": "Meta 将 Muse Realtime Voice 接入 Model API",
+          "what": "Meta 向开发者开放 Muse Realtime Voice 1.0，提供200多种预设音色，API 支持11种语言，会话每分钟0.02美元，委派的模型推理另计。",
+          "why": "它把对话与后台办事分开，开发者可为已有智能体加上语音，不必重做整套工作流程。",
+          "sources": [
+            {
+              "name": "Meta 研究公告",
+              "url": "https://research.meta.ai/blog/muse-realtime-voice"
+            },
+            {
+              "name": "Meta 模型文档",
+              "url": "https://dev.meta.ai/models/muse-realtime-voice"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"
+            }
+          ],
+          "sourceNote": "Meta 官方署12月17日，TechCrunch 18日02:00报道。",
+          "publishedAt": "2026-12-18T02:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-19-09",
+          "category": "语音应用",
+          "title": "Claude 新增跨应用语音输入与移动端双向口译",
+          "what": "Anthropic 开始测试 Claude Desktop 的 Quick Write 和手机实时口译，语音模式扩至50种语言、听写扩至60种；口译测试面向部分付费套餐。",
+          "why": "语音输入不再仅限聊天窗口；听写、语音模式和实时口译是不同功能，不能把语言数量直接套用到口译。",
+          "sources": [
+            {
+              "name": "Claude 官方公告",
+              "url": "https://claude.com/resources/articles/talk-instead-of-type"
+            },
+            {
+              "name": "Claude 帮助中心",
+              "url": "https://support.claude.com/en/articles/19080023-use-live-translation"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/technology/anthropic-rolls-out-dictation-tool-desktop-expands-language-support-2026-12-17/"
+            }
+          ],
+          "sourceNote": "Claude 官方署12月17日，路透18日02:00报道。",
+          "publishedAt": "2026-12-18T02:00:48+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-19-10",
+          "category": "能源与算力",
+          "title": "美国 FERC 批准 Project Jupiter 配套输气项目",
+          "what": "美国联邦能源监管委员会批准 Transwestern 的 Green Chile 输气支线，为 Oracle 面向 OpenAI 建设的新墨西哥州 Project Jupiter 提供发电用气，设计日输送能力为40万 dekatherm。",
+          "why": "输气审批是算力项目的供能节点，不代表数据中心已经投运，也不替代州级空气许可等手续。",
+          "sources": [
+            {
+              "name": "FERC 审批命令",
+              "url": "https://www.ferc.gov/sites/default/files/2026-12/CP26-80-000.pdf"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/legal/litigation/ferc-oks-gas-pipeline-major-new-mexico-data-center-without-emissions-review-2026-12-17/"
+            }
+          ],
+          "sourceNote": "FERC 命令日期为当地12月17日，路透18日03:42报道。",
+          "publishedAt": "2026-12-18T03:42:06+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-19-11",
+          "category": "国内产业标准",
+          "title": "市场监管总局解读机器人20位产品标识码",
+          "what": "市场监管总局公布《机器人产品标识码》解读，说明 GB/T 48541—2026 的20位编码可区分制造商、产品、顺序号等，标准于2027年2月1日实施。",
+          "why": "标准可为个体识别和产品追溯提供统一口径，不等于工业、服务和特种机器人的存量设备已全部赋码。",
+          "sources": [
+            {
+              "name": "市场监管总局标准解读",
+              "url": "https://www.samr.gov.cn/bzjss/bzjd/art/2026/art_454cab12ff14447aa35b9fcf2ad4a3f1.html"
+            },
+            {
+              "name": "国家标准公开平台",
+              "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=47B53F742AD5665C919368CEACB79F51"
+            }
+          ],
+          "sourceNote": "市场监管总局12月18日09:35发布解读；标准此前已获批。",
+          "publishedAt": "2026-12-18T09:35:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-19-12",
+          "category": "办公应用",
+          "title": "OpenAI 推出 ChatGPT for Marketing",
+          "what": "OpenAI 发布 Marketing 插件，按用户接入的客户研究、品牌规范和历史活动资料，辅助制作活动简报、邮件、广告与视频。",
+          "why": "价值在于把同一套市场资料用于不同渠道；生成内容是否合规、与品牌一致仍需审核。",
+          "sources": [
+            {
+              "name": "OpenAI 产品公告",
+              "url": "https://openai.com/index/market-beyond-your-means/"
+            }
+          ],
+          "sourceNote": "OpenAI 于12月18日发布产品公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-19-13",
+          "category": "开发工具",
+          "title": "Claude Code 更新多分支代码审查",
+          "what": "Claude Code v2.1.352 增加堆叠分支审查，并支持按 MCP 工具参数细分拒绝和询问规则。",
+          "why": "多分支审查可分别定位问题；细粒度规则让团队不必为一个使用场景开放整项工具权限。",
+          "sources": [
+            {
+              "name": "Claude Code 版本日志",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
+            },
+            {
+              "name": "官方更新流",
+              "url": "https://github.com/anthropics/claude-code/blob/main/feed.xml"
+            }
+          ],
+          "sourceNote": "Anthropic GitHub 更新流标明18日02:33更新该版本记录。",
+          "publishedAt": "2026-12-18T02:33:47+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-19-14",
+          "category": "AI人物发言",
+          "title": "Mira Murati：交互方式决定人与 AI 能怎样协作",
+          "what": "Thinking Machines Lab 创始人兼 CEO Mira Murati 在介绍 Inkling Interaction 时表示，她希望实时交互让人和模型像共同推敲想法一样协作，而不是靠一轮轮提交提示。",
+          "why": "这是她对交互方向的判断，不代表实时模型在所有任务上已优于传统聊天。",
+          "sources": [
+            {
+              "name": "Mira Murati 本人 X",
+              "url": "https://x.com/miramurati/status/2133650714086056393"
+            },
+            {
+              "name": "团队发布说明",
+              "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+            },
+            {
+              "name": "nabulines 原帖转录",
+              "url": "https://news.nabulines.com/2026/12/17/mira-murati-launches-inkling-interaction-in-the-us"
+            }
+          ],
+          "sourceNote": "本人账号12月18日03:49发帖，结合团队发布说明及原帖转录核对。",
+          "publishedAt": "2026-12-18T03:49:06+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-19-15",
+          "category": "AI人物发言",
+          "title": "Pichai：Helium 面向高频任务与并行协作",
+          "what": "Alphabet 与 Google CEO Sundar Pichai 在 X 介绍 Helium，称它面向高频工作、并行子智能体和复杂日常任务，并强调速度与效率。",
+          "why": "这是产品方对效率的定位，判断是否省钱仍要比较同一任务的完成质量、等待时间与总成本。",
+          "sources": [
+            {
+              "name": "Sundar Pichai 本人 X",
+              "url": "https://x.com/sundarpichai/status/2133963942745776573"
+            },
+            {
+              "name": "TestingCatalog 原帖嵌引",
+              "url": "https://www.testingcatalog.com/google-launches-gemini-4-helium-on-gemini-apps-and-apis/"
+            }
+          ],
+          "sourceNote": "本人账号12月19日00:33发帖，发言由 TestingCatalog 嵌引核对。",
+          "publishedAt": "2026-12-19T00:33:45+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-19-16",
+          "category": "国内芯片传闻",
+          "title": "未证实：Huawei 据报拟在2027年出货逾200万颗 AI 芯片",
+          "what": "路透援引知情人士称，Huawei 向供应商提出2027年超过200万颗 AI 芯片的规划目标；报道同时称高带宽内存供应可能制约产量。",
+          "why": "供应链规划不等于实际订单或出货；没有公司公开公告证实所述目标。",
+          "sources": [
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/"
+            }
+          ],
+          "sourceNote": "路透12月18日13:34报道，已核实报道存在，目标和实现情况未证实。",
+          "publishedAt": "2026-12-18T13:34:40+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-19-17",
+          "category": "算力商业模式",
+          "title": "未证实：NVIDIA 据报向海外云商提出服务器租用及分成方案",
+          "what": "Bloomberg 援引知情人士称，NVIDIA 向海外云服务商提出保留服务器所有权并分享服务收入的条款，涉及 Vera Rubin 200 系统。",
+          "why": "如果签约，芯片商和云商的现金流及需求风险分配将不同；目前未见公司确认合同已经签订。",
+          "sources": [
+            {
+              "name": "Bloomberg 报道转载",
+              "url": "https://uk.finance.yahoo.com/news/nvidia-proposes-revenue-sharing-terms-184055921.html/"
+            }
+          ],
+          "sourceNote": "Bloomberg 转载页显示12月18日02:40首发，条款、客户和签约均未证实。",
+          "publishedAt": "2026-12-18T02:40:00+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期13条新闻、2条人物发言、2条未证实消息。除另注外，时间均为北京时间。核对了 NVIDIA 新闻室、投资者关系及 SEC 披露；本期新增的是董事会回函和国会追问，未见新任命。"
+    },
     {
       "id": "2026-12-18",
       "date": "2026-12-18",
