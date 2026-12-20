@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20 03:36",
+  "updatedAt": "2026-12-20 18:22",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-19",
+  "coverageEnd": "2026-12-20",
   "plans": [
     {
       "id": "20261102-0",
@@ -3313,6 +3313,74 @@
           ],
           "kickoff": "2026-12-20 01:30",
           "source": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261220-0",
+      "date": "2026-12-20",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "2026-12-20 18:21:16 竞彩猫同页国内固定奖金快照；足彩网交叉核对。",
+      "note": "中国体彩网接口未返回有效数据；官方奖金更新时间、终端实时可售与正式首发未核实。主备四场不重复，正常赛程下预计12月21日可查常规时间赛果。",
+      "legs": [
+        {
+          "number": "周日012",
+          "home": "阿森纳",
+          "away": "曼彻斯特联",
+          "pick": "主胜",
+          "odds": 1.26,
+          "score": null,
+          "kickoff": "2026-12-21 00:30",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周日011",
+          "home": "维戈塞尔塔",
+          "away": "马德里竞技",
+          "pick": "客胜",
+          "odds": 1.7,
+          "score": null,
+          "kickoff": "2026-12-20 23:15",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261220-1",
+      "date": "2026-12-20",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "2026-12-20 18:21:16 竞彩猫同页国内固定奖金快照；足彩网交叉核对。",
+      "note": "中国体彩网接口未返回有效数据；官方奖金更新时间、终端实时可售与正式首发未核实。主备四场不重复，正常赛程下预计12月21日可查常规时间赛果。",
+      "legs": [
+        {
+          "number": "周日002",
+          "home": "奈梅亨",
+          "away": "海牙",
+          "pick": "主胜",
+          "odds": 1.35,
+          "score": null,
+          "kickoff": "2026-12-20 19:15",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周日013",
+          "home": "柏林联合",
+          "away": "霍芬海姆",
+          "pick": "客胜",
+          "odds": 1.52,
+          "score": null,
+          "kickoff": "2026-12-21 00:30",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
