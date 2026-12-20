@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20 18:22",
+  "updatedAt": "2026-12-21 02:49",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-20",
   "plans": [
@@ -3332,11 +3332,14 @@
           "away": "曼彻斯特联",
           "pick": "主胜",
           "odds": 1.26,
-          "score": null,
+          "score": [
+            3,
+            2
+          ],
           "kickoff": "2026-12-21 00:30",
-          "source": "",
+          "source": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
           "handicap": null,
-          "finishedAt": null
+          "finishedAt": "2026-12-21 02:24"
         },
         {
           "number": "周日011",
@@ -3344,9 +3347,12 @@
           "away": "马德里竞技",
           "pick": "客胜",
           "odds": 1.7,
-          "score": null,
+          "score": [
+            0,
+            2
+          ],
           "kickoff": "2026-12-20 23:15",
-          "source": "",
+          "source": "https://www.atleticodemadrid.com/postpartidos/celta-atletico-de-madrid-20-12-2026-22-26",
           "handicap": null,
           "finishedAt": null
         }
@@ -3366,11 +3372,14 @@
           "away": "海牙",
           "pick": "主胜",
           "odds": 1.35,
-          "score": null,
+          "score": [
+            3,
+            0
+          ],
           "kickoff": "2026-12-20 19:15",
-          "source": "",
+          "source": "https://www.nec-nijmegen.nl/wedstrijden/wedstrijd/matchcenter-n.e.c.-ado-den-haag.htm",
           "handicap": null,
-          "finishedAt": null
+          "finishedAt": "2026-12-20 21:08"
         },
         {
           "number": "周日013",
@@ -3378,9 +3387,12 @@
           "away": "霍芬海姆",
           "pick": "客胜",
           "odds": 1.52,
-          "score": null,
+          "score": [
+            1,
+            5
+          ],
           "kickoff": "2026-12-21 00:30",
-          "source": "",
+          "source": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/1-fc-union-berlin-vs-tsg-hoffenheim/liveticker",
           "handicap": null,
           "finishedAt": null
         }
