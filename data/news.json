@@ -1,8 +1,162 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-20T08:04:15+08:00",
+  "updatedAt": "2026-12-21 08:04",
   "issues": [
+    {
+      "id": "2026-12-21",
+      "date": "2026-12-21",
+      "title": "AI早报｜2026年12月21日",
+      "summary": "今日最值得关注：美国参议院通过芯片出口管制法案，许可与防转运要求进入众议院审议阶段，仍未成为生效规则。",
+      "windowStart": "2026-12-20T00:00:00+08:00",
+      "windowEnd": "2026-12-21T08:02:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-21-01",
+          "category": "美国监管",
+          "title": "美国参议院通过芯片出口管制法案",
+          "what": "美国参议院以一致同意方式通过 S.6088（Export Controls Modernization Act）；相关版本仍须经过众议院程序。",
+          "why": "许可、设备管制及防止先进芯片转运的保障措施已进入国会下一阶段。参议院通过的是立法程序进展，不是立即生效的出口新规，也不同于已经公布的 BIS 实体清单。",
+          "sources": [
+            {
+              "name": "美国参议院议事记录",
+              "url": "https://www.senate.gov/legislative/LIS/floor_activity/12_19_2026_Senate_Floor.htm"
+            },
+            {
+              "name": "美联社原报道",
+              "url": "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac"
+            }
+          ],
+          "sourceNote": "参议院记录归档于美东12月19日的会期；美联社报道刊于北京时间12月21日03:46。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-21-02",
+          "category": "医疗AI与算力",
+          "title": "Sheba 联合 NVIDIA 拟建数字健康研发设施",
+          "what": "Israel Innovation Authority 公布 Sderot 项目约投资6,900万新谢克尔，Sheba Impact 将与 NVIDIA 合作，拟纳入约1万名研究参与者，并建设临床评估和算力设施。",
+          "why": "难点不只是买算力，还包括长期随访、数据治理和独立验证。1万人是计划队列，不代表已招募，也不代表模型已获临床验证。",
+          "sources": [
+            {
+              "name": "Israel Innovation Authority",
+              "url": "https://innovationisrael.org.il/en/press_release/tkuma-infrastucture/"
+            },
+            {
+              "name": "路透社",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/nvidia-help-develop-research-centre-with-israels-sheba-medical-center-2026-12-20/"
+            }
+          ],
+          "sourceNote": "主管机构公告当地12月20日；路透社北京时间12月21日02:33报道。",
+          "publishedAt": "2026-12-21T02:33:59+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-21-03",
+          "category": "开发工具",
+          "title": "OpenCode 连更：Helium 成为部分入口默认模型",
+          "what": "OpenCode 的 v2.6.5 将 Gemini Helium 设为部分新会话及终端登录的默认模型；v2.6.6 又将实验性 GUI 插件扩展至网页端及桌面端连接的远程服务器。",
+          "why": "这两次更新分别影响模型默认值和插件执行边界。已有项目若固定使用 Hydrogen 或依赖本地插件，值得核对入口配置。",
+          "sources": [
+            {
+              "name": "OpenCode v2.6.5",
+              "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.5"
+            },
+            {
+              "name": "OpenCode v2.6.6",
+              "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6"
+            }
+          ],
+          "sourceNote": "GitHub 发布记录分别折合北京时间12月20日05:22、15:28。",
+          "publishedAt": "2026-12-20T05:22:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-21-04",
+          "category": "本地推理",
+          "title": "llama.cpp 更新 OpenCL 与 CUDA 后端",
+          "what": "llama.cpp 在 b13550 至 b13557 的多个构建中调整 CUDA 推理内核的启动路径，并更新 OpenCL 的分块预填充和缓存融合。",
+          "why": "直接关系到不同设备跑本地模型时的兼容性和开销；改动列表不等于所有模型、显卡都提速，部署前仍需在目标设备复测。",
+          "sources": [
+            {
+              "name": "ggml-org v b13557",
+              "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13557"
+            },
+            {
+              "name": "ggml-org v b13550",
+              "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13550"
+            }
+          ],
+          "sourceNote": "b13557 在北京时间12月21日05:32发布。",
+          "publishedAt": "2026-12-21T05:32:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-21-05",
+          "category": "AI人物发言",
+          "title": "Elon Musk 解释 Grok Bot 使用额度的取舍",
+          "what": "xAI 创始人 Elon Musk 在 X 表示，Grok Bot 额度设计考虑两项条件：收入至少覆盖成本，或用户允许数据用于训练。",
+          "why": "这是创始人说明的经营原则，不等于各档额度、权限或隐私条款已经变更。具体使用权仍要看产品页面和账户设置。",
+          "sources": [
+            {
+              "name": "Elon Musk 原帖",
+              "url": "https://x.com/elonmusk/status/2134430783687499789"
+            },
+            {
+              "name": "原帖存录",
+              "url": "https://tree.news/news/regarding-grok-bot-usage-limits-we-are-operating-under-the-principle-that-g7sgkdgltaml"
+            }
+          ],
+          "sourceNote": "本人原帖发布时间：北京时间12月20日07:28。",
+          "publishedAt": "2026-12-20T07:28:50+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-21-06",
+          "category": "社交热点追踪",
+          "title": "延续话题：NVIDIA AI 账号质疑限制研究",
+          "what": "NVIDIA AI 官方账号12月20日09:18在 X 配发 Jensen Huang 谈开放研究的片段，帖子正文质疑限制研究，未点名 Anthropic；报道将其放在 Claude 新限制引发的讨论中。",
+          "why": "这是本期新增的企业回应信号，不是新的产品政策，也不是 Huang 当天接受采访。Axios 报道的浏览量只反映该帖当时的累计传播。",
+          "sources": [
+            {
+              "name": "NVIDIA AI 原帖",
+              "url": "https://x.com/NVIDIAAI/status/2134458337437864235"
+            },
+            {
+              "name": "Axios 原报道",
+              "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai"
+            }
+          ],
+          "sourceNote": "原帖发布时间可核对；Axios 北京时间12月20日23:39报道。",
+          "publishedAt": "2026-12-20T09:18:18+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-21-07",
+          "category": "投融资观察",
+          "title": "未证实：媒体称 OpenAI 面临更严格的融资条件",
+          "what": "Financial Times 援引知情人士报道，一些潜在贷款方要求更短的融资期限等保护条款；路透社转述该报道。",
+          "why": "若属实，算力扩张的融资期限和成本会更受关注。未见合同或公司公开确认，不能据此认定授信已调整、资金已断或任何交易已完成。",
+          "sources": [
+            {
+              "name": "Financial Times 原报道",
+              "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f"
+            },
+            {
+              "name": "路透社转述",
+              "url": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/"
+            }
+          ],
+          "sourceNote": "Financial Times 北京时间12月20日19:00首发；转述不算独立证实。",
+          "publishedAt": "2026-12-20T19:00:01+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "本期4条新闻、1条人物发言、1条热点追踪、1条未证实消息。已检查 NVIDIA 新闻室、投资者关系及公开监管文件，本窗口未核实新的任免或董事会公布调查结论。"
+    },
     {
       "id": "2026-12-20",
       "date": "2026-12-20",
