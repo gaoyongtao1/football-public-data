@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21 18:21:32",
+  "updatedAt": "2026-12-22 07:50",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-21",
   "plans": [
@@ -3412,9 +3412,12 @@
           "away": "本菲卡",
           "pick": "让负",
           "odds": 1.7,
-          "score": null,
+          "score": [
+            2,
+            5
+          ],
           "kickoff": "2026-12-22 02:45",
-          "source": "",
+          "source": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/15/7",
           "handicap": 2,
           "finishedAt": null
         },
@@ -3424,9 +3427,12 @@
           "away": "波尔图",
           "pick": "客胜",
           "odds": 1.26,
-          "score": null,
+          "score": [
+            3,
+            4
+          ],
           "kickoff": "2026-12-22 04:45",
-          "source": "",
+          "source": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/15/5",
           "handicap": null,
           "finishedAt": null
         }
@@ -3446,9 +3452,12 @@
           "away": "皇家贝蒂斯",
           "pick": "让负",
           "odds": 1.71,
-          "score": null,
+          "score": [
+            2,
+            1
+          ],
           "kickoff": "2026-12-22 04:00",
-          "source": "",
+          "source": "https://www.athletic-club.eus/equipos/athletic-club/2026-27/liga/partidos/athletic-club-vs-real-betis/1_8588/",
           "handicap": -1,
           "finishedAt": null
         },
@@ -3458,9 +3467,12 @@
           "away": "波尔图",
           "pick": "客胜",
           "odds": 1.26,
-          "score": null,
+          "score": [
+            3,
+            4
+          ],
           "kickoff": "2026-12-22 04:45",
-          "source": "",
+          "source": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/15/5",
           "handicap": null,
           "finishedAt": null
         }
