@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21 02:49",
+  "updatedAt": "2026-12-21 18:21:32",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-20",
+  "coverageEnd": "2026-12-21",
   "plans": [
     {
       "id": "20261102-0",
@@ -3393,6 +3393,74 @@
           ],
           "kickoff": "2026-12-21 00:30",
           "source": "https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/14/1-fc-union-berlin-vs-tsg-hoffenheim/liveticker",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261221-0",
+      "date": "2026-12-21",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "2026-12-21 18:20 竞彩猫同页国内固定奖金快照；懂球帝与竞彩雷达核对编号和赛程。",
+      "note": "中国体彩网接口未返回有效数据；官方奖金更新时间、终端实时可售和临场首发未核实。周一002普通玩法页面未开售，使用该场让球玩法。主备共用波尔图客胜；正常情况下均预计12月22日可查常规时间赛果。",
+      "legs": [
+        {
+          "number": "周一002",
+          "home": "里奥阿维",
+          "away": "本菲卡",
+          "pick": "让负",
+          "odds": 1.7,
+          "score": null,
+          "kickoff": "2026-12-22 02:45",
+          "source": "",
+          "handicap": 2,
+          "finishedAt": null
+        },
+        {
+          "number": "周一005",
+          "home": "法马利康",
+          "away": "波尔图",
+          "pick": "客胜",
+          "odds": 1.26,
+          "score": null,
+          "kickoff": "2026-12-22 04:45",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261221-1",
+      "date": "2026-12-21",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "2026-12-21 18:20 竞彩猫同页国内固定奖金快照；懂球帝与竞彩雷达核对编号和赛程。",
+      "note": "中国体彩网接口未返回有效数据；官方奖金更新时间、终端实时可售和临场首发未核实。周一002普通玩法页面未开售，使用该场让球玩法。主备共用波尔图客胜；正常情况下均预计12月22日可查常规时间赛果。",
+      "legs": [
+        {
+          "number": "周一004",
+          "home": "毕尔巴鄂竞技",
+          "away": "皇家贝蒂斯",
+          "pick": "让负",
+          "odds": 1.71,
+          "score": null,
+          "kickoff": "2026-12-22 04:00",
+          "source": "",
+          "handicap": -1,
+          "finishedAt": null
+        },
+        {
+          "number": "周一005",
+          "home": "法马利康",
+          "away": "波尔图",
+          "pick": "客胜",
+          "odds": 1.26,
+          "score": null,
+          "kickoff": "2026-12-22 04:45",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
