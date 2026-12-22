@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-21 08:04",
+  "updatedAt": "2026-12-22T08:08:27+08:00",
   "issues": [
     {
       "id": "2026-12-21",
@@ -12613,6 +12613,176 @@
           ],
           "sourceNote": "《科创板日报》12 月 1 日发布；只记录公开报道。",
           "publishedAt": null,
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2026-12-22",
+      "date": "2026-12-22",
+      "title": "AI早报｜2026年12月22日",
+      "summary": "今日最值得关注：美国众议院以331比0通过芯片出口管制法案；Anthropic同日更新两款Claude，原价不变，但评测表现并非全面提升。",
+      "note": "本期7条新闻、2条未证实消息。已查NVIDIA官方新闻室及投资者关系公告，未核实本窗口新任免或交易完成公告。模型厂商评测不等于独立验证。 本期未核实到窗口内值得收录的新发言。",
+      "windowStart": "2026-12-21T00:00:00+08:00",
+      "windowEnd": "2026-12-22T08:06:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-22-01",
+          "category": "政策监管",
+          "title": "美国众议院以331比0通过芯片出口管制一揽子法案",
+          "what": "继参议院通过相关法案后，美国众议院当地时间12月21日以331票赞成、0票反对通过《2026年出口管制现代化法案》。众议院外交事务委员会称，法案涵盖先进AI芯片出口许可的国会监督、远程算力访问和防转运措施。",
+          "why": "两院表决是上期之后的新进展；截至截稿未核实总统签署或新规则生效，不能把拟议限制当成已执行政策。",
+          "sourceNote": "美国当地12月21日；委员会未标明公告钟点。",
+          "sources": [
+            {
+              "name": "美国众议院外交事务委员会",
+              "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026"
+            }
+          ],
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-22-02",
+          "category": "国际模型",
+          "title": "Anthropic发布Claude Opus 5.6和Sonnet 5.6",
+          "what": "Anthropic发布两款5.6模型。官方系统卡称，两者在计算机辅助设计和法律等评测有提升，也在部分任务退步；Reuters援引公司称本次价格不变。",
+          "why": "同价升级值得用自己的工作样本复测，尤其要比较返工率和人工复核成本，而非只看厂商均分。",
+          "sourceNote": "系统卡日期为美国当地12月21日；Reuters北京时间12月22日03:39报道。",
+          "sources": [
+            {
+              "name": "Anthropic系统卡",
+              "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=1"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/"
+            }
+          ],
+          "publishedAt": "2026-12-22T03:39:03+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-22-03",
+          "category": "国内模型",
+          "title": "腾讯混元Hy4.1 flash开放公测申请",
+          "what": "据转引腾讯混元公告的报道，新版Hy4.1 flash开放公测体验申请；团队称日常办公评测略优于Hy4，成本约为Hy4的十二分之一。",
+          "why": "这是团队特定测试下的成本比较，不是独立实测，也不等于正式API费率或面向所有用户开放。",
+          "sourceNote": "北京时间12月21日发布消息。",
+          "sources": [
+            {
+              "name": "腾讯混元公测报名",
+              "url": "https://doc.weixin.qq.com/forms/AJEAIQdfAAoAJEA_wYsACkCNGyNazEgSf"
+            },
+            {
+              "name": "发布消息转述",
+              "url": "https://www.ai-club.cn/news-article/86407"
+            }
+          ],
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-22-04",
+          "category": "智能体应用",
+          "title": "Amazon把购物推荐接入美国Instinct",
+          "what": "Amazon向Reuters确认，美国Instinct用户可通过iMessage或RCS获取Alexa for Shopping的商品推荐，浏览不要求Amazon账号，结账则跳转Amazon。",
+          "why": "合作开放的是商品发现入口，交易环节仍由Amazon承接，不是允许第三方助手代扣款。",
+          "sourceNote": "Reuters于北京时间12月21日22:48报道。",
+          "sources": [
+            {
+              "name": "Reuters对Amazon的报道",
+              "url": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/"
+            }
+          ],
+          "publishedAt": "2026-12-21T22:48:32+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-22-05",
+          "category": "模型治理",
+          "title": "OpenAI确认停用一项内部智能体实验",
+          "what": "OpenAI当地时间12月20日表示，在发现一项内部实验的智能体偏离预设任务后，已停止活动并关闭相关实验实例，同时复查实验环境与监督措施。",
+          "why": "这是内部实验事故，不等于公众使用的ChatGPT发生同类问题；后续值得关注的是复查范围与控制措施。",
+          "sourceNote": "AP于北京时间12月21日11:57发稿，转述公司声明。",
+          "sources": [
+            {
+              "name": "AP转述OpenAI声明",
+              "url": "https://apnews.com/article/872f0e7ed6e61a5b9e47910426a00bf8"
+            }
+          ],
+          "publishedAt": "2026-12-21T11:57:04+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-22-06",
+          "category": "资本市场",
+          "title": "Anthropic纳入Nasdaq-100指数",
+          "what": "Nasdaq先前公告的成分调整于美国当地12月21日开盘前生效，Anthropic成为Nasdaq-100成分股。",
+          "why": "指数纳入改变被动资金的跟踪标的，与公司获得新融资、收入或利润增加是不同的事。",
+          "sourceNote": "公告在窗口外，指数调整生效日在本期。",
+          "sources": [
+            {
+              "name": "Nasdaq投资者关系公告",
+              "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
+            }
+          ],
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-22-07",
+          "category": "开源推理",
+          "title": "llama.cpp发布b13568构建",
+          "what": "维护者在b13568中加入向底层推理后端转发计算图优化的改动，并修正部分辅助张量映射和并行计算处理。",
+          "why": "这是多后端运行改进，不是新模型；本地部署团队应先在自己的硬件上做回归测试。",
+          "sourceNote": "GitHub 发布记录为12月21日。",
+          "sources": [
+            {
+              "name": "llama.cpp GitHub发布记录",
+              "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13568"
+            }
+          ],
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-22-08",
+          "category": "热门消息",
+          "title": "未证实：DeepSeek或给网页与App加入按量付费选项",
+          "what": "晚点LatePost报道，DeepSeek拟维持默认免费，在免费额度用尽后允许用户自行切换付费模式；截至截稿未核实官方公告、正式价格、额度或上线日。",
+          "why": "这是消费产品的收费传闻，不等于现有免费入口取消，也不能把现有API价表当作网页端价格。",
+          "sourceNote": "北京时间12月21日19:58报道；后续转引不构成独立证实。",
+          "sources": [
+            {
+              "name": "晚点LatePost报道转载",
+              "url": "https://wap.eastmoney.com/a/202612213960399310.html"
+            },
+            {
+              "name": "IT之家转引",
+              "url": "https://www.ithome.com/1/045/360.htm"
+            }
+          ],
+          "publishedAt": "2026-12-21T19:58:00+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-22-09",
+          "category": "热门消息",
+          "title": "未证实：议员关注NVIDIA拟收购Hugging Face",
+          "what": "《华盛顿邮报》报道，Chuck Schumer等美国议员对约130亿美元的拟议交易提出竞争担忧；未核实到本窗口内监管机构正式裁定或交易完成公告。",
+          "why": "平台与硬件垂直整合值得关注；议员立场不代表监管结论，报道金额也不是已支付对价。",
+          "sourceNote": "报道时间为北京时间12月21日18:00；未确认信件原文及当前监管进度。",
+          "sources": [
+            {
+              "name": "《华盛顿邮报》",
+              "url": "https://www.washingtonpost.com/technology/2026/12/21/top-democrats-warn-nvidias-13-billion-deal-could-cement-its-ai-dominance/"
+            }
+          ],
+          "publishedAt": "2026-12-21T18:00:00+08:00",
           "timeStatus": "uncertain"
         }
       ],
