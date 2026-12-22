@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22 07:50",
+  "updatedAt": "2026-12-22 19:21",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-21",
+  "coverageEnd": "2026-12-22",
   "plans": [
     {
       "id": "20261102-0",
@@ -3473,6 +3473,40 @@
           ],
           "kickoff": "2026-12-22 04:45",
           "source": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/15/5",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261222-0",
+      "date": "2026-12-22",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "2026-12-22 18:18 竞彩猫同页国内固定奖金快照；懂球帝与竞彩雷达核对编号和赛程。",
+      "note": "中国体彩网官方接口未返回有效数据；官方奖金更新时间、终端实时可售及临场首发未核实。周二003普通胜平负未开售，其让球玩法最低奖金2.10与布拉加1.28组合2.6880超上限，故无备选。两腿均预计12月23日可查常规时间赛果。国米若加时夺冠但90分钟平局，普通主胜不命中。",
+      "legs": [
+        {
+          "number": "周二001",
+          "home": "布拉加",
+          "away": "维塞乌学院",
+          "pick": "主胜",
+          "odds": 1.28,
+          "score": null,
+          "kickoff": "2026-12-23 02:45",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周二002",
+          "home": "国际米兰",
+          "away": "拉齐奥",
+          "pick": "主胜",
+          "odds": 1.7,
+          "score": null,
+          "kickoff": "2026-12-23 04:00",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
