@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22 19:21",
+  "updatedAt": "2026-12-23 06:02",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-22",
   "plans": [
@@ -3492,9 +3492,12 @@
           "away": "维塞乌学院",
           "pick": "主胜",
           "odds": 1.28,
-          "score": null,
+          "score": [
+            3,
+            2
+          ],
           "kickoff": "2026-12-23 02:45",
-          "source": "",
+          "source": "https://www.rtp.pt/noticias/desporto/sporting-de-braga-academico-de-viseu_e1787324",
           "handicap": null,
           "finishedAt": null
         },
@@ -3504,9 +3507,12 @@
           "away": "拉齐奥",
           "pick": "主胜",
           "odds": 1.7,
-          "score": null,
+          "score": [
+            1,
+            2
+          ],
           "kickoff": "2026-12-23 04:00",
-          "source": "",
+          "source": "https://prod.sslazio.it/it/news/match-report/ea-sports-fc-supercup-or-inter-lazio-le-formazioni-ufficiali-adw",
           "handicap": null,
           "finishedAt": null
         }
