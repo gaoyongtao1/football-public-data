@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-22T08:08:27+08:00",
+  "updatedAt": "2026-12-23T08:03:03+08:00",
   "issues": [
     {
       "id": "2026-12-21",
@@ -12783,6 +12783,384 @@
             }
           ],
           "publishedAt": "2026-12-21T18:00:00+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2026-12-23",
+      "date": "2026-12-23",
+      "title": "AI早报｜2026年12月23日",
+      "summary": "今日最值得关注：NVIDIA披露应急继任安排且评级遭下调，国内Kimi K3.2 Flash与腾讯混元Hy World 3推动多模态模型进入高频应用和可编辑三维场景。",
+      "note": "本期18条已核实条目（含1条人物发言，黄仁勋访谈另列头条），2条未证实。核查NVIDIA官方新闻室、投资者关系与SEC公告，未见本窗口新CEO任命。社交平台线索经官方或可靠报道核实；未获得可靠的全平台热度统计。模型厂商、研究团队自报评测非独立验证。",
+      "windowStart": "2026-12-22T00:00:00+08:00",
+      "windowEnd": "2026-12-23T08:01:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-23-01",
+          "category": "公司治理",
+          "title": "NVIDIA设立应急经营团队，黄仁勋披露接班预案",
+          "what": "NVIDIA CEO Jensen Huang在No Priors播客中表示，他与董事会已建立由财务、销售和供应链等负责人组成的临时经营团队，并完善书面继任方案；计划在条件允许时于离任前约一年通知，继续强化出口合规。",
+          "why": "这属于CEO本人披露的组织安排，不是宣布离职或任命新CEO，需继续关注董事会和监管披露。",
+          "sources": [
+            {
+              "name": "No Priors原始访谈",
+              "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-2026-12-22/"
+            }
+          ],
+          "sourceNote": "访谈于当地12月22日发布；Reuters北京时间12月22日23:05报道。",
+          "publishedAt": "2026-12-22T23:05:47+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-02",
+          "category": "国内模型",
+          "title": "Kimi K3.2 Flash上线，计划API输入0.30美元/百万Token",
+          "what": "Moonshot AI推出首款Flash模型K3.2 Flash，支持百万Token上下文及原生图片、视频输入；已开始在Kimi Work、Code、网页及App灰度上线，计划API每百万Token输入0.30美元、输出1.20美元、缓存命中0.006美元。",
+          "why": "适合高频文档与编程任务；官方坦言高难任务仍以K3.1 Pro较强，API和开放权重将在未来数周推出，并非今日已开放。",
+          "sources": [
+            {
+              "name": "Kimi官方研究博客",
+              "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+            },
+            {
+              "name": "Kimi官方定价",
+              "url": "https://www.kimi.com/resources/kimi-k3-2-flash-pricing"
+            }
+          ],
+          "sourceNote": "官方研究博客日期12月22日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-03",
+          "category": "资本与治理",
+          "title": "标普将NVIDIA长期发行人信用评级降至AA-",
+          "what": "S&P Global Ratings于12月22日将NVIDIA长期发行人信用评级由AA降至AA-，展望维持负面，理由为管理与治理风险及尚在进行的调查；同时认为其财务基本面仍较强。",
+          "why": "评级变化反映治理和融资风险，不代表公司违约、调查结案或已认定违法。",
+          "sources": [
+            {
+              "name": "标普全球评级公告",
+              "url": "https://spratings.spglobal.com/ratings/%5Blang%5D/regulatory/article/-/view/type/HTML/id/3679945"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/"
+            }
+          ],
+          "sourceNote": "Reuters北京时间12月23日01:12报道。",
+          "publishedAt": "2026-12-23T01:12:41+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-04",
+          "category": "政策监管",
+          "title": "芯片法案后续：中方及欧盟表态，特朗普尚未确认签署",
+          "what": "中国商务部12月22日表示反对美国国会通过的出口管制现代化法案，并称若美方坚持将采取反制措施；欧盟委员会亦表示将与美方沟通、保护自身利益。特朗普当日未承诺签署。",
+          "why": "继昨日表决消息后的新进展；反制尚是立场，未核实新法签署或生效。",
+          "sources": [
+            {
+              "name": "中国商务部",
+              "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html"
+            },
+            {
+              "name": "Reuters（特朗普）",
+              "url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/"
+            },
+            {
+              "name": "Reuters（欧盟）",
+              "url": "https://www.reuters.com/world/china/eu-ready-act-response-us-match-act-commission-says-2026-12-22/"
+            }
+          ],
+          "sourceNote": "商务部12月22日13:10；Reuters北京时间12月23日07:33；欧盟表态见Reuters 12月22日19:43报道。",
+          "publishedAt": "2026-12-22T13:10:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-05",
+          "category": "产品应用",
+          "title": "ChatGPT金融服务版升级至GPT-6.3 Astra",
+          "what": "OpenAI为金融机构的ChatGPT for Financial Services新增公司筛选、财务搜索及LSEG一致预期与Grata私企数据；公司56项内部投行任务评测中Astra平均50.9%，对照Claude Fable 5.2为46.8%，单任务成本约低70%。",
+          "why": "财务工作从查找资料转向可追溯的综合分析；内部评测不是通用排名，金融服务版也不等于所有普通账号自动获取金融数据。",
+          "sources": [
+            {
+              "name": "OpenAI官方产品博客",
+              "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+            }
+          ],
+          "sourceNote": "美国当地12月22日发布；无精确钟点。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-06",
+          "category": "融资并购",
+          "title": "SAP与Pigment进入独家收购谈判",
+          "what": "SAP与AI企业规划平台Pigment宣布进入独家谈判，拟连接SAP Business Data Cloud和Joule，整合财务、供应链、人力、采购和销售规划；预计满足条件后于2027年上半年完成，官方未公布价格。",
+          "why": "企业软件巨头正将AI预测和业务执行连接起来，但谈判并不代表交易已完成。",
+          "sources": [
+            {
+              "name": "SAP官方公告",
+              "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/"
+            }
+          ],
+          "sourceNote": "当地12月22日发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-07",
+          "category": "安全研究",
+          "title": "METR独立评估指出Anthropic内部智能体监测缺口",
+          "what": "METR发布对Anthropic内部智能体控制与监测体系的独立评估，认为仅靠人类审核难以覆盖内部智能体的大规模活动，部分行为监测未能充分发现或解释。",
+          "why": "第三方评估为部署团队提供监督风险证据；报告涉及特定内部模型与测试环境，不等于消费者Claude普遍出现同类行为。",
+          "sources": [
+            {
+              "name": "METR独立评估",
+              "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
+            }
+          ],
+          "sourceNote": "METR当地12月22日发布；Reuters北京时间12月23日03:02报道。",
+          "publishedAt": "2026-12-23T03:02:43+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-08",
+          "category": "国内模型",
+          "title": "腾讯混元发布Hy World 3，可编辑三维场景",
+          "what": "腾讯混元发布Hy World 3世界模型，技术报告介绍从文本或图片生成高分辨率、可探索和可编辑的3D世界，支持重建与场景组合；团队计划后续开放部分游戏开发与3D场景集成代码。",
+          "why": "生成内容从固定视频转向可编辑场景，适合游戏场景、空间设计等；未核实完整权重或正式API已开放。",
+          "sources": [
+            {
+              "name": "腾讯技术报告（arXiv）",
+              "url": "https://arxiv.org/abs/2612.34622"
+            },
+            {
+              "name": "IT之家转述官方发布",
+              "url": "https://www.ithome.com/1/045/892.htm"
+            }
+          ],
+          "sourceNote": "技术报告12月21日提交；北京时间12月22日发布消息。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-09",
+          "category": "算力订单",
+          "title": "大华子公司获中国移动约36.94亿元AI超节点订单",
+          "what": "大华股份公告披露，浙江华启智慧科技中标中国移动2026—2027年第二批新一代AI超节点设备集采，金额约36.94亿元（含税，实际以正式合同为准）。",
+          "why": "运营商算力集采为国内设备部署带来需求；中标金额不等于已签约、交付或确认收入。",
+          "sources": [
+            {
+              "name": "大华股份公告2026-095",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-22/1225737412.PDF#page=1"
+            }
+          ],
+          "sourceNote": "公告日期12月22日；董事会12月21日通过。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-10",
+          "category": "智能体应用",
+          "title": "Meta推出Muse Network与共享空间",
+          "what": "Meta公开Muse Network，用户可经邀请连接亲友或同事的Muse，让各自智能体协作处理日程、提醒与跟进，并共享规划空间；用户可决定分享范围并查看交互。",
+          "why": "个人智能体正迈向跨账号协作，产品的真正难点是隔离各人的隐私与授权。",
+          "sources": [
+            {
+              "name": "Meta Newsroom",
+              "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+            }
+          ],
+          "sourceNote": "官网页面元数据：北京时间12月22日04:20:58。",
+          "publishedAt": "2026-12-22T04:20:58+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-11",
+          "category": "算力基础设施",
+          "title": "以色列与Nebius签署六年约25.9亿新谢克尔算力协议",
+          "what": "以色列政府宣布与Nebius签署约25.9亿新谢克尔的六年协议，为高校、公共部门与产业提供先进GPU算力，首批算力预计2027年11月可用。",
+          "why": "公共算力采购可降低科研与产业的进入门槛，协议不代表硬件已部署完毕。",
+          "sources": [
+            {
+              "name": "以色列政府公告",
+              "url": "https://www.gov.il/en/pages/israel-secures-access-to-advanced-ai-computing-power-for-academia-the-public-sector-and-industry-22-dec-2026"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/middle-east/israel-signs-780-million-deal-with-nebius-ai-computing-power-2026-12-22/"
+            }
+          ],
+          "sourceNote": "当地12月22日公布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-12",
+          "category": "产品应用",
+          "title": "Google在印度上线8项Connected Apps",
+          "what": "Google宣布在印度Search的AI Mode和Gemini App推出Connected Apps，初期英语支持8个生活服务，包括即时零售、Canva、Adobe、音乐及冥想服务；Calm先在AI Mode可用。",
+          "why": "本地服务与AI对话连接后，用户可从计划进入购物车等操作，但具体功能、语言和地域仍有限。",
+          "sources": [
+            {
+              "name": "Google印度官方博客",
+              "url": "https://blog.google/intl/en-in/products/bringing-connected-apps-to-ai-mode-in-search-and-the-gemini-app-in-india/"
+            }
+          ],
+          "sourceNote": "印度当地12月22日发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-13",
+          "category": "国内产品",
+          "title": "阿里云百炼上架HappyOyster 1.5 Adventure",
+          "what": "阿里云模型更新记录显示，happyoyster-1.5-adventure支持480p或720p世界生成、预设互动动作与自然语言控制场景，单次体验上限从2分钟增加到10分钟。",
+          "why": "互动世界模型正在从短时体验向更长场景延伸，这是平台上架进展而非全新的基模发布日期。",
+          "sources": [
+            {
+              "name": "阿里云百炼更新记录",
+              "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+            }
+          ],
+          "sourceNote": "更新记录日期12月22日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-14",
+          "category": "融资并购",
+          "title": "micro1签署收购OpenHands协议",
+          "what": "micro1宣布已签署收购开源智能体平台OpenHands的协议，团队约25人；Business Insider援引相关信息称交易价超过1亿美元，官方公告未单列对价。",
+          "why": "AI训练数据业务与开源智能体执行平台结合，开发者需关注服务条款、数据授权及开源项目后续；不是已完成交割。",
+          "sources": [
+            {
+              "name": "micro1官方公告",
+              "url": "https://www.micro1.ai/blog/micro1-acquires-openhands"
+            },
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12"
+            }
+          ],
+          "sourceNote": "美东12月21日公告；媒体北京时间12月22日00:31报道。",
+          "publishedAt": "2026-12-22T00:31:01+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-15",
+          "category": "行业应用",
+          "title": "AWS Quick接入法律AI Harvey",
+          "what": "AWS发布Harvey Legal AI连接器，可在Quick预览版行业目录中使用，通过Harvey检索合同、专业资料与引用，并结合企业业务数据；Harvey MCP服务需预先开通。",
+          "why": "通用智能体与行业专用知识系统的组合有助保留证据链，律师仍需核对生成结果。",
+          "sources": [
+            {
+              "name": "AWS官方博客",
+              "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/"
+            }
+          ],
+          "sourceNote": "当地12月22日发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-16",
+          "category": "研究论文",
+          "title": "SMAT研究探索智能体团队自主管理",
+          "what": "华中科技大学等研究者在SMAT预印本中报告，智能体团队按工作进展组织协作；在ProgramBench中相较固定32智能体团队提升8.9分、成本降低43%。",
+          "why": "多智能体协作的评估应同时比较成本和任务质量；这是作者特定基准的实验结果，不证明真实企业任务普遍受益。",
+          "sources": [
+            {
+              "name": "arXiv预印本",
+              "url": "https://arxiv.org/abs/2612.34628"
+            },
+            {
+              "name": "Hugging Face Daily Papers",
+              "url": "https://huggingface.co/papers/date/2026-12-22"
+            }
+          ],
+          "sourceNote": "论文12月21日提交，12月22日公开论文列表收录。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-17",
+          "category": "融资",
+          "title": "韩国个人智能体Pickle披露累计融资7,300万美元",
+          "what": "Pickle公司向韩媒表示，自种子轮以来累计融资7,300万美元，新投资者包括Altos、HongShan等，韩国月活跃用户据公司称两个月内从约4万增长到100万。",
+          "why": "本地化个人智能体已有资本与用户增长案例；融资为累计数、月活为公司披露，均非独立审计。",
+          "sources": [
+            {
+              "name": "The Korea Times",
+              "url": "https://www.koreatimes.co.kr/business/companies/20261222/ai-agent-pickle-draws-73-mil-investment"
+            },
+            {
+              "name": "韩国金融新闻",
+              "url": "https://en.fnnews.com/news/202612221600024199"
+            }
+          ],
+          "sourceNote": "The Korea Times北京时间12月22日16:08报道。",
+          "publishedAt": "2026-12-22T16:08:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-23-18",
+          "category": "AI人物发言",
+          "title": "Holden Karnofsky回应METR评估：监测问题比预期更广",
+          "what": "负责Anthropic内部评估相关工作的Holden Karnofsky向Reuters表示，METR发现的监测问题范围超过公司早期理解，但他认为智能体仍为研究工作带来生产力增益，未看到广泛的令人担忧行为。",
+          "why": "这是当事人的判断和回应，不是独立安全认证；值得追踪第三方评估能否促成可验证的控制改进。",
+          "sources": [
+            {
+              "name": "Reuters采访",
+              "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
+            }
+          ],
+          "sourceNote": "北京时间12月23日03:02报道；黄仁勋原始访谈另见头条。",
+          "publishedAt": "2026-12-23T03:02:43+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-23-19",
+          "category": "芯片供应｜未证实",
+          "title": "Reuters称Intel获中国客户超200万枚AI芯片购买意向",
+          "what": "Reuters援引匿名知情人士称，ByteDance、Alibaba、Tencent等可能承诺采购超过200万枚Intel Crescent Island芯片，潜在金额超过200亿美元；Intel未确认具体客户，相关企业未回应。",
+          "why": "潜在需求值得追踪；意向不是正式订单、收入或出口获批，数字及采购主体仍缺直接确认。",
+          "sources": [
+            {
+              "name": "Reuters独家报道",
+              "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
+            }
+          ],
+          "sourceNote": "北京时间12月22日14:32报道；匿名消息与正式订单存疑。",
+          "publishedAt": "2026-12-22T14:32:19+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-23-20",
+          "category": "模型治理｜未证实",
+          "title": "FT称Anthropic内部预测AI自我改进或在2027年夏季出现",
+          "what": "FT援引所见内部估计报道，Anthropic部分人员预计更强的自主AI研发能力可能在明年夏季出现。公开资料未能独立验证预测时点与实际能力。",
+          "why": "这是媒体披露的内部研判，不能把预测当作既定研发进度或模型发布承诺。",
+          "sources": [
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7"
+            }
+          ],
+          "sourceNote": "北京时间12月22日13:00报道；内部材料及预测结果未独立核实。",
+          "publishedAt": "2026-12-22T13:00:13+08:00",
           "timeStatus": "uncertain"
         }
       ],
