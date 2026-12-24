@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-23T08:03:03+08:00",
+  "updatedAt": "2026-12-24T08:07:23+08:00",
   "issues": [
     {
       "id": "2026-12-21",
@@ -13161,6 +13161,496 @@
           ],
           "sourceNote": "北京时间12月22日13:00报道；内部材料及预测结果未独立核实。",
           "publishedAt": "2026-12-22T13:00:13+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2026-12-24",
+      "date": "2026-12-24",
+      "title": "AI早报｜2026年12月24日",
+      "summary": "今日最值得关注：Z.ai开放GLM-5.4旗舰权重，中国生成式AI用户达7.11亿，上海出台AI创业政策，SK hynix批准百亿美元半导体基金出资计划。",
+      "note": "本期23条已核实（含人物发言与延续话题），2条未证实。专项核对NVIDIA官方新闻室、投资者关系与SEC披露，未发现新的正式治理公告；芯片法案仍待处置。扫查X、Facebook、微博、抖音及媒体，未获得可比较的全平台热度统计。厂商和研究组自报测试不等于独立验证。",
+      "windowStart": "2026-12-23T00:00:00+08:00",
+      "windowEnd": "2026-12-24T08:03:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-24-01",
+          "category": "国内模型",
+          "title": "智谱开放GLM-5.4旗舰模型权重",
+          "what": "Z.ai公开此前发布的GLM-5.4模型权重，参数规模754B，采用Loop Transformer架构，提供MXFP8与BF16两个版本。",
+          "why": "这次是开放权重而非首次发布；有助于企业进行自主部署与复现，厂商关于能力的比较仍需独立评测。",
+          "sources": [
+            {
+              "name": "Hugging Face GLM-5.4",
+              "url": "https://huggingface.co/zai-org/GLM-5.4"
+            },
+            {
+              "name": "BF16模型卡",
+              "url": "https://huggingface.co/zai-org/GLM-5.4-BF16"
+            }
+          ],
+          "sourceNote": "北京时间12月23日晚公开。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-02",
+          "category": "政策与创业",
+          "title": "上海出台16项AI驱动创新创业举措",
+          "what": "上海公布沪府办〔2026〕26号文件，提出建设一人公司（OPC）创业社区、建设工具服务平台、探索词元补贴即用即补，优化登记与投融资服务。",
+          "why": "政策把AI创业支持延伸到小团队和个人；具体补贴额度和各项兑现情况仍待实施细则。",
+          "sources": [
+            {
+              "name": "上海市政府",
+              "url": "https://www.shanghai.gov.cn/nw12344/20261223/57b7e1f7214842e1b39cb06ede790937.html?siteId=1"
+            }
+          ],
+          "sourceNote": "12月23日公开，文件落款12月18日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-03",
+          "category": "产业基金",
+          "title": "SK hynix批准2027年百亿美元AI半导体出资计划",
+          "what": "SK hynix董事会12月23日批准2027年向AI及半导体领域相关外部基金现金出资100亿美元（约13.4万亿韩元），拟按季度分批缴付。",
+          "why": "反映头部存储厂商向AI生态扩展资本投入；金额及期限可变，非已经支付或自建新工厂。",
+          "sources": [
+            {
+              "name": "韩国DART披露",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001"
+            },
+            {
+              "name": "公示转载",
+              "url": "https://www.awakeplus.co.kr/data/view/20261224800001"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/"
+            }
+          ],
+          "sourceNote": "北京时间12月24日06:37:28披露。",
+          "publishedAt": "2026-12-24T06:37:28+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-04",
+          "category": "国内行业数据",
+          "title": "CNNIC报告：中国生成式AI用户达7.11亿",
+          "what": "CNNIC第58次《中国互联网络发展状况统计报告》显示，截至2026年9月，生成式AI用户规模7.11亿人，较2025年底增加1.09亿人，整体人口普及率50.6%。",
+          "why": "用户规模增长进入大众应用阶段；统计口径是调查估计的用户人数，不是某个应用的月活或付费人数。",
+          "sources": [
+            {
+              "name": "新华社发布会报道",
+              "url": "https://www.xinhuanet.com/tech/20261223/67e2abdc60f449689071e87837618233/c.html"
+            },
+            {
+              "name": "中国青年网",
+              "url": "https://news.youth.cn/jsxw/202612/t20261223_17029867.htm"
+            }
+          ],
+          "sourceNote": "北京时间12月23日发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-05",
+          "category": "多媒体科研",
+          "title": "OpenAI展示可编辑动画世界",
+          "what": "OpenAI发布Animating worlds演示，使用Voyager计划中的GPT-Ada等模型及专业工具构建可分别编辑的角色、光照、镜头与环境；其中包含复杂流体动画示范及从影片延展为游戏的研究。",
+          "why": "与只输出固定视频相比，编辑动画资产和可复用场景更接近实际制作流程；这是科研预览，并非面向所有用户的产品上线。",
+          "sources": [
+            {
+              "name": "OpenAI研究博客",
+              "url": "https://openai.com/index/animating-worlds/"
+            }
+          ],
+          "sourceNote": "官方12月23日发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-06",
+          "category": "AI制药",
+          "title": "Alibaba DAMO Academy与西湖大学合作研发新药获临床试验许可",
+          "what": "据达摩院12月23日披露，西湖大学刘晓东团队利用联合开发的虚拟干细胞AI模型“启元”研制帕金森病干细胞候选新药，获美国FDA新药临床试验许可（IND）。",
+          "why": "表明AI辅助细胞分化研究进入人体临床验证阶段；IND许可不是上市批准，疗效和安全性仍须试验验证。",
+          "sources": [
+            {
+              "name": "科创板日报",
+              "url": "https://www.cls.cn/detail/2569923"
+            },
+            {
+              "name": "第一财经转引达摩院官微",
+              "url": "https://www.yicai.com/brief/103502942.html"
+            }
+          ],
+          "sourceNote": "北京时间12月23日11:59报道。",
+          "publishedAt": "2026-12-23T11:59:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-07",
+          "category": "国内开源",
+          "title": "SenseTime发布SenseNova Decision 4B",
+          "what": "SenseTime公开Apache 2.0许可的4B多模态决策模型，支持文本、图像、视频与256K上下文；可直接输出决策概率、定位框和视频时间段。",
+          "why": "面向多模态筛选与定位任务降低生成开销；公布的指标为团队评测，实际速度与能力需按场景验证。",
+          "sources": [
+            {
+              "name": "SenseNova官方模型卡",
+              "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B"
+            }
+          ],
+          "sourceNote": "官方模型卡标注12月23日；仓库日期存在时区差异。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-08",
+          "category": "算力与资本",
+          "title": "New Era签订180MW算力园区15年租约",
+          "what": "New Era Energy & Digital公告，德州TCDC一期签署180MW带电场地15年租约，初始租期预计租金合计约52亿美元，计划2027年9月交付，承租方未公布。",
+          "why": "长期租约能为建设提供收入预期，但52亿美元是合同期预计合计，并非已收到现金。",
+          "sources": [
+            {
+              "name": "SEC 8-K附件",
+              "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-ex99_1.htm"
+            },
+            {
+              "name": "SEC正式披露",
+              "url": "https://www.sec.gov/Archives/edgar/data/2028336/000119312526507404/nuai-20261222.htm"
+            }
+          ],
+          "sourceNote": "当地12月23日公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-09",
+          "category": "行业科研",
+          "title": "Google多智能体研究解析核磁共振谱",
+          "what": "Google Research用化学规则、三维机器学习和谱图模拟结合多智能体工作流，在20个精选公开化合物难题上首选19/20正确、前三候选20/20正确。",
+          "why": "把AI推理与可核验实验谱图结合，可能为结构鉴定提效；结果仅来自特定小样本，不代表任意化合物均达95%。",
+          "sources": [
+            {
+              "name": "Google Research",
+              "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"
+            }
+          ],
+          "sourceNote": "官方12月23日发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-10",
+          "category": "产业资本",
+          "title": "CNBC统计NVIDIA年内投资至少700亿美元",
+          "what": "CNBC依据公开资料及Dealroom统计报道，NVIDIA 2026年参与148轮融资，投资至少700亿美元；NVIDIA SEC财报单列截至10月25日财政年度前九个月股票证券购买约581亿美元。",
+          "why": "媒体统计与财报期间、口径不同，不能相加；投资关系与芯片需求之间的关联值得关注，但并非这些资金必然成为NVIDIA收入。",
+          "sources": [
+            {
+              "name": "CNBC原始报道",
+              "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+            },
+            {
+              "name": "SEC财报",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+            },
+            {
+              "name": "StockAnalysis转引",
+              "url": "https://stockanalysis.com/news/nvidia-invests-70-billion-ai-companies-2026/"
+            }
+          ],
+          "sourceNote": "12月23日媒体统计，非本日新增的单笔投资。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-11",
+          "category": "政策与产业",
+          "title": "国家发改委、国家数据局部署服务业数据赋能行动",
+          "what": "两部门公开发改数据〔2026〕1801号文件，提出数据中试、智能物流、AI伴游及合规医疗数据协同等服务业提质举措。",
+          "why": "强调数据与真实服务流程结合；这是行动部署，不是已经建成的项目或已实现效益。",
+          "sources": [
+            {
+              "name": "国家发展改革委",
+              "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410783.html"
+            }
+          ],
+          "sourceNote": "12月23日公开，文件落款12月9日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-12",
+          "category": "医疗标准",
+          "title": "六项智能医疗器械国家标准发布",
+          "what": "市场监管总局公布6项新国标，其中4项涉及AI医疗器械数据集、标注、追溯和预训练模型，另2项涉及医用机器人，统一于2027年12月1日实施。",
+          "why": "为训练数据质量控制与医疗AI产品审查提供规范依据，不意味着现有产品自动获得认证。",
+          "sources": [
+            {
+              "name": "市场监管总局",
+              "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_9879cf8ebb9347d5846d408ccacd9412.html"
+            }
+          ],
+          "sourceNote": "北京时间12月23日10:30发布。",
+          "publishedAt": "2026-12-23T10:30:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-13",
+          "category": "商业风险",
+          "title": "WhiteFiber调整云算力业务战略",
+          "what": "WhiteFiber在SEC披露拟优先采用轻资本托管模式，转化部分专用算力协议或解除尚未部署的合同，预计云服务合同总值及完全部署年化收入显著低于原指引，并提交5亿美元储架注册。",
+          "why": "融资和监管变化正影响算力企业资本开支；注册额不是已募集资金，新的收入具体数尚未公布。",
+          "sources": [
+            {
+              "name": "SEC 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/ea0316414-8k_whitefiber.htm"
+            }
+          ],
+          "sourceNote": "当地12月23日披露。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-14",
+          "category": "海外算力",
+          "title": "Freedom Holding更新哈萨克斯坦算力采购计划",
+          "what": "Freedom Holding更新约4亿美元NVIDIA设备采购规划，披露首期拟部署432台B300服务器、6.5MW供电规模，目标2027年推出公共GPU云。",
+          "why": "新增的是项目规格和进展；仍需美国出口许可，计划并非已交付或投入运营。",
+          "sources": [
+            {
+              "name": "Freedom Holding公告",
+              "url": "https://www.prnewswire.com/news-releases/freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-in-kazakhstan-302974563.html"
+            }
+          ],
+          "sourceNote": "北京时间12月24日05:06。",
+          "publishedAt": "2026-12-24T05:06:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-15",
+          "category": "物理AI",
+          "title": "物原科技推出TensorAxiom工业仿真模型",
+          "what": "物原科技公布工业仿真基础模型TensorAxiom，称覆盖12个领域30项任务，在指定实验中实现约千倍仿真加速，并使用逾一亿训练样本。",
+          "why": "仿真提速有望降低工业设计迭代成本，但数据与性能来自厂商披露，不能推广到所有工况。",
+          "sources": [
+            {
+              "name": "厂商供稿/机器人日报",
+              "url": "https://robot-daily.com/post/1528"
+            },
+            {
+              "name": "爱范儿",
+              "url": "https://www.ifanr.com/digest/1703994"
+            }
+          ],
+          "sourceNote": "北京时间12月23日11:59供稿。",
+          "publishedAt": "2026-12-23T11:59:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-16",
+          "category": "开源科研",
+          "title": "Nested-MoE探索按显存预算灵活部署",
+          "what": "Nested-MoE预印本提出一次后训练适配多种显存预算；Qwen3.5-35B-A3B半容量配置在作者评测中保留97.1%平均分、BF16权重显存减少45.9%。",
+          "why": "对边缘部署和资源受限推理有参考价值，但不能把平均分保留率视为全部任务能力不变。",
+          "sources": [
+            {
+              "name": "arXiv预印本",
+              "url": "https://arxiv.org/abs/2612.37744"
+            },
+            {
+              "name": "项目开源代码",
+              "url": "https://github.com/Transl9/Nested-MoE"
+            }
+          ],
+          "sourceNote": "北京时间12月23日02:59提交。",
+          "publishedAt": "2026-12-23T02:59:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-17",
+          "category": "应用研究",
+          "title": "ProsusAI披露推荐系统奖励指标失效案例",
+          "what": "ProsusAI公布餐饮首页推荐强化学习实验：旧奖励模型在留出集AUC达0.96，但空列表的平均预测分比真实列表高，优化后偏爱空白首页。",
+          "why": "说明漂亮的离线预测指标不一定正确衡量用户获得的服务质量，需要增加反事实评估与真实业务指标。",
+          "sources": [
+            {
+              "name": "ProsusAI研究文章",
+              "url": "https://huggingface.co/blog/ProsusAI/we-asked-our-model-to-build-a-better-homepage-it-l"
+            }
+          ],
+          "sourceNote": "12月23日公开。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-18",
+          "category": "企业AI",
+          "title": "Coforge推出面向金融企业的Lexicon知识层",
+          "what": "Coforge向印度交易所披露Lexicon，采用BIAN与FIBO行业标准，整合企业领域知识、数据血缘与访问控制，面向银行等金融机构。",
+          "why": "有望让企业AI更好理解行业语义并支持追溯审计；产品实际效果尚需客户实践验证。",
+          "sources": [
+            {
+              "name": "印度国家证券交易所公告",
+              "url": "https://nsearchives.nseindia.in/corporate/COFORGE_23122026143055_IntimationofPressReleasellDecember232026signed.pdf#page=2"
+            }
+          ],
+          "sourceNote": "12月23日披露。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-19",
+          "category": "模型应用",
+          "title": "Google扩展Gemini Helium安全用途预览",
+          "what": "Google更新Gemini Helium官方文章，将特定网络安全用途的访问范围扩展至获批Fairwind Program账户，通过Gemini企业接口使用，其他产品集成仍待后续。",
+          "why": "面向具有审核资格的安全专业用户，属于受控预览而非公众全面开放。",
+          "sources": [
+            {
+              "name": "Google官方更新",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+            }
+          ],
+          "sourceNote": "Google官方12月23日更新。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-20",
+          "category": "AI产品",
+          "title": "Grok Bot限时上调个人计划每周额度",
+          "what": "Grok Bot官方账号宣布个人计划每周使用额度临时翻倍，持续至1月4日；Elon Musk随后转发并推荐作为节日礼物。 同日另宣布iMessage私聊及好友群聊支持，更新移动端可试用。",
+          "why": "有助于节日期间高频使用者，属于阶段性福利而非永久额度或新模型上线。",
+          "sources": [
+            {
+              "name": "Grok Bot原帖",
+              "url": "https://x.com/bot/status/2135511441415491678"
+            },
+            {
+              "name": "Musk转发",
+              "url": "https://x.com/elonmusk/status/2135516928831574522"
+            },
+            {
+              "name": "Grokati原帖核对",
+              "url": "https://www.grokati.com/articles/2026-12-22-grok-bot-doubled-weekly-limits"
+            },
+            {
+              "name": "iMessage原帖",
+              "url": "https://x.com/bot/status/2135437161763844393"
+            },
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/"
+            }
+          ],
+          "sourceNote": "北京时间12月23日02:07、07:02两次发布；X直访受限，经原帖编号及媒体、镜像核对。",
+          "publishedAt": "2026-12-23T07:02:58+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-21",
+          "category": "延续话题",
+          "title": "Claude Opus 5.6限制引发数学研究者反馈",
+          "what": "The Verge采访数学研究者，报道部分正常高等数学问题遭Opus 5.6拒答。此前Anthropic已公开新版本对风险领域引入更严限制。",
+          "why": "体现安全限制与合法科研需求之间的现实张力；报道是部分用户反馈，不代表所有高等数学任务无法完成。",
+          "sources": [
+            {
+              "name": "The Verge采访",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+            },
+            {
+              "name": "Anthropic版本公告",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+            }
+          ],
+          "sourceNote": "北京时间12月23日23:13报道。",
+          "publishedAt": "2026-12-23T23:13:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-22",
+          "category": "政策追踪",
+          "title": "美国AI芯片出口法案仍待总统处置",
+          "what": "美国国会已通过AI芯片出口相关法案，Reuters在12月23日继续报道总统尚面临签署、否决等选择；中国外交部当日重申原有立场。",
+          "why": "此为延续话题，法案最终状态仍须以正式公布为准；没有确认新禁令已生效或新的反制措施落地。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-2026-12-23/"
+            },
+            {
+              "name": "中国外交部答记者问",
+              "url": "https://asean.china-mission.gov.cn/eng/fyrth/202612/t20261223_12085118.htm"
+            }
+          ],
+          "sourceNote": "Reuters北京时间12月24日01:47报道。",
+          "publishedAt": "2026-12-24T01:47:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-24-23",
+          "category": "AI人物发言",
+          "title": "Neel Nanda与Samuel Marks讨论智能体监管风险",
+          "what": "围绕前期METR评估，即将加入METR的研究员Neel Nanda认为识别和阻止失控行为的能力可能正在下降；Anthropic可扩展监督负责人Samuel Marks接受主要事实，但对当前模型风险的判断较为乐观，正共同设计评估。",
+          "why": "这两种立场是专业人士判断而非实际失控确认；新讨论突显持续独立评估与可审计监督的重要性。",
+          "sources": [
+            {
+              "name": "Neel Nanda原帖",
+              "url": "https://x.com/NeelNanda5/status/2135564247140581714"
+            },
+            {
+              "name": "Samuel Marks原帖",
+              "url": "https://x.com/saprmarks/status/2135505055453478912"
+            },
+            {
+              "name": "The Verge核对",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+            }
+          ],
+          "sourceNote": "发言北京时间12月23日06:37、10:32；X直访受限，原帖编号及报道核对。",
+          "publishedAt": "2026-12-23T10:32:00+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-24-24",
+          "category": "热门消息｜未证实",
+          "title": "媒体称SpaceX明年或采购约2500亿美元NVIDIA芯片",
+          "what": "MarketWatch转引《纽约时报》报道称SpaceX预计2027年采购约2500亿美元NVIDIA芯片；尚未核实双方正式合同金额及交付条件。",
+          "why": "若实现，单一客户需求规模将十分可观，但媒体预测不是已签订且可确认收入，不应直接纳入公司营收。",
+          "sources": [
+            {
+              "name": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639"
+            },
+            {
+              "name": "Anadolu Agency",
+              "url": "https://www.aa.com.tr/en/americas/spacex-on-track-to-buy-250b-worth-of-nvidia-chips-in-2027-report/4168964"
+            }
+          ],
+          "sourceNote": "北京时间12月23日20:20报道；未核实正式合同。",
+          "publishedAt": "2026-12-23T20:20:00+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-24-25",
+          "category": "热门消息｜未证实",
+          "title": "媒体称AI辅助密码学研究可能加快迁移压力",
+          "what": "Axios报道部分研究者使用强AI模型探索密码学数学问题，并引述企业安全人士对迁移时间的担忧；尚未核验报道所涉及全部研究成果与匿名消息。",
+          "why": "值得关注密码安全标准迁移，但不代表现有加密已被普遍破解，更不能据此确定失效日期。",
+          "sources": [
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock"
+            }
+          ],
+          "sourceNote": "北京时间12月23日18:20报道；事实与推断仍待公开研究核验。",
+          "publishedAt": "2026-12-23T18:20:06+08:00",
           "timeStatus": "uncertain"
         }
       ],
