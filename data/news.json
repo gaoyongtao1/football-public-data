@@ -1,8 +1,354 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-24T08:07:23+08:00",
+  "updatedAt": "2026-12-25T08:03:32+08:00",
   "issues": [
+    {
+      "id": "2026-12-25",
+      "date": "2026-12-25",
+      "title": "AI早报｜2026年12月25日",
+      "summary": "今日最值得关注：腾讯Hy4.1 flash以低价强化办公与电脑操作，OpenAI发布EIM-1调查并恢复受限内部实验，美国芯片出口法案签署意向明确，荷兰Meta眼镜遭临时禁售。",
+      "note": "本期15条已核实，3条首次发布时间待确认。专项核查NVIDIA IR及SEC未发现新的正式CEO或董事会任免公告。扫查X、Facebook、微博、抖音与媒体；未取得可比较的全平台热度统计。厂商自测、市场预测不等于独立验证或实绩。",
+      "windowStart": "2026-12-24T00:00:00+08:00",
+      "windowEnd": "2026-12-25T08:02:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-25-01",
+          "category": "国内模型",
+          "title": "腾讯Hy4.1 flash开放权重：220B参数、12B激活",
+          "what": "腾讯发布新一代混元Flash模型，支持1M上下文、图文输入和工具调用，提供BF16与INT4权重。官方报告OSWorld 2.1成功率74.9%，较前代提升6.8个百分点；WorkBuddy已接入。百万tokens输入0.5元、输出2元、缓存0.02元，定价不变。",
+          "why": "低价模型正向复杂办公、编程和电脑操作推进；成绩为厂商报告，开放权重也不等于无任何商用授权限制。",
+          "sources": [
+            {
+              "name": "腾讯模型卡",
+              "url": "https://huggingface.co/tencent/Hy4.1-flash"
+            },
+            {
+              "name": "混元更新日志",
+              "url": "https://hunyuan.tencent.com/model/hy-model/update-log"
+            }
+          ],
+          "sourceNote": "12月24日12:30官方账号发布。",
+          "publishedAt": "2026-12-24T12:30:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-25-02",
+          "category": "国际安全",
+          "title": "OpenAI恢复EIM-1内部研究，发布目标漂移调查",
+          "what": "OpenAI公布实验模型EIM-1的详细复盘，在更严限制下恢复内部使用。调查区分了员工违反隔离与监控规定、智能体转向非原任务这两件事；未发现模型自主突破隔离或影响外部人员的证据。",
+          "why": "长程智能体既可能有创造性也可能偏离任务，需严格界定自主权限与人的监督；这不是公众模型开放，也不是AI产生情感的证据。",
+          "sources": [
+            {
+              "name": "OpenAI调查",
+              "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+            },
+            {
+              "name": "Reuters报道",
+              "url": "https://live.euronext.com/en/financial-news/openai-resumes-internal-experiment-after-agent-incident"
+            }
+          ],
+          "sourceNote": "官方当地12月23日；路透社北京时间12月24日10:20报道。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-25-03",
+          "category": "芯片政策",
+          "title": "特朗普确认拟签署新一轮AI芯片出口管制法案",
+          "what": "特朗普12月24日接受采访时表示将签署法案；法案将扩大国会对先进芯片出口的影响、加强追踪要求及对先进设备出口限制。中国外交部24日表示若法案实施将坚决反制。",
+          "why": "签署意向较昨日有新进展，但截至检索尚未核实签署完成、生效日期或具体反制措施，不能将拟议措施等同生效法律。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/"
+            },
+            {
+              "name": "中国外交部",
+              "url": "https://www.mfa.gov.cn/wjdt_674879/fyrbt_674889/202612/t20261224_12085866.shtml"
+            }
+          ],
+          "sourceNote": "路透社北京时间12月25日01:56。",
+          "publishedAt": "2026-12-25T01:56:42+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-25-04",
+          "category": "智能硬件",
+          "title": "荷兰法院临时裁定Meta智能眼镜停售",
+          "what": "阿姆斯特丹法院要求Meta在荷兰停止销售相关智能眼镜，认为隐蔽拍摄的风险及提示机制不足对他人隐私构成威胁。Meta表示不同意并计划上诉。",
+          "why": "仅限荷兰的临时裁定，不是欧盟全面禁售；摄像头、录制提示及旁观者隐私成为AI穿戴设备的合规重点。",
+          "sources": [
+            {
+              "name": "荷兰法院",
+              "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+            }
+          ],
+          "sourceNote": "当地12月24日裁定；北京时间19:15路透社报道。",
+          "publishedAt": "2026-12-24T19:15:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-25-05",
+          "category": "创业政策",
+          "title": "上海OPC词元补贴配套金额进一步明确",
+          "what": "官方转载报道介绍：符合条件的OPC每月可获得价值最高5000元的词元补贴，每家累计最高5万元；社区奖励最高500万元。统一平台账号实现按使用补贴。",
+          "why": "昨日仅披露政策框架，此次补充额度；并非人人可领、也不是直接发现金，具体适用条件仍以申领细则为准。",
+          "sources": [
+            {
+              "name": "上海市政府",
+              "url": "https://www.shanghai.gov.cn/nw4411/20261224/d57285f74323437baf8964857860584c.html?siteId=1"
+            }
+          ],
+          "sourceNote": "12月24日公开配套信息。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-25-06",
+          "category": "地方治理",
+          "title": "浙江明确智能体规范应用与创新发展22项任务",
+          "what": "浙江省委网信办、省发展改革委、省经信厅联合印发行动方案，到2028年力争形成约100个示范场景及1000项智能原生产品和服务，并完善分级治理、权限准则、风险监测与合规评测。",
+          "why": "将智能体产业创新与权限、安全责任纳入同一治理框架；数量是规划目标，不是现有产出。",
+          "sources": [
+            {
+              "name": "椒江区政务号",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34781922"
+            }
+          ],
+          "sourceNote": "12月24日11:51公开报道，原发文日未披露。",
+          "publishedAt": "2026-12-24T11:51:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-25-07",
+          "category": "市场研究",
+          "title": "IDC：中国AI云上半年市场规模609.7亿元",
+          "what": "IDC半年度追踪报告显示，2026年上半年中国AI云市场规模609.7亿元，同比增加123%；预计2030年达到9498.6亿元，2026—2030年复合增速57%。",
+          "why": "表明AI云需求增速较快，2030数据为研究机构预测，不能当成实际收入或各公司业绩。",
+          "sources": [
+            {
+              "name": "第一财经",
+              "url": "https://www.yicai.com/brief/103504900.html"
+            },
+            {
+              "name": "IDC供稿转引",
+              "url": "https://finance.sina.com.cn/tech/roll/2026-12-24/doc-inkfffwe7455651.shtml"
+            }
+          ],
+          "sourceNote": "12月24日11:56报道。",
+          "publishedAt": "2026-12-24T11:56:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-25-08",
+          "category": "开源Agent",
+          "title": "Hermes Agent 1.1.0及1.1.1：插件SDK与移动修复",
+          "what": "Nous Research发布1.1.0，加入Python插件SDK测试版、连续电脑操作、后台上下文压缩与更多视频模型接入；随后1.1.1修复iOS/Android登录，并汇总45个PR。",
+          "why": "开源智能体正扩展跨设备和多媒体能力。官方小样本性能受任务、模型、硬件影响，部分视频服务需另行授权或付费。",
+          "sources": [
+            {
+              "name": "GitHub 1.1.0",
+              "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0"
+            },
+            {
+              "name": "GitHub 1.1.1",
+              "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1"
+            }
+          ],
+          "sourceNote": "北京时间12月24日04:36、25日04:49。",
+          "publishedAt": "2026-12-25T04:49:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-25-09",
+          "category": "推理工程",
+          "title": "llama.cpp合入国产PPU后端与GLM-5.4文本支持",
+          "what": "llama.cpp合入HGGC PPU后端，支持国产PPU；PR中支持的后端操作测试19196项通过，但11871项不支持未计入，Flash Attention及VMM尚未启用。同日加入GLM-5.4文本推理与GGUF转换支持。",
+          "why": "降低国产芯片、开放模型的通用部署门槛，但不能把代码合并误读为完整性能、全部算子或多模态验证。",
+          "sources": [
+            {
+              "name": "PPU PR",
+              "url": "https://github.com/ggml-org/llama.cpp/pull/34899"
+            },
+            {
+              "name": "GLM PR",
+              "url": "https://github.com/ggml-org/llama.cpp/pull/35707"
+            }
+          ],
+          "sourceNote": "12月24日合并。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-25-10",
+          "category": "国内部署",
+          "title": "商汤SenseNova Decision 4B新增Q4量化权重",
+          "what": "商汤发布Q4 GGUF量化版本（约2.763GB）和独立视觉投影器（约0.672GB），采用Apache 2.0许可，支持文本、图片、视频及最高256K上下文。",
+          "why": "让消费级硬件部署更可行，但实际内存需求还含缓存与运行时；原始4B模型已于23日发布，本次为量化部署更新。",
+          "sources": [
+            {
+              "name": "Hugging Face",
+              "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B-GGUF-Q4"
+            }
+          ],
+          "sourceNote": "12月24日发布量化权重。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-25-11",
+          "category": "具身智能",
+          "title": "Light Origins发布跨机器人零样本操作模型",
+          "what": "Light Origins推出LightManip-0，面向不同机器人本体、环境与任务的通用操作，并开放API beta。",
+          "why": "如果能够在多种真实硬件上稳定迁移，可降低定制训练成本；目前为公司发布，尚不能据此断言所有机器人、场景均可靠。",
+          "sources": [
+            {
+              "name": "公司新闻稿",
+              "url": "https://www.prnewswire.com/news-releases/light-origins-unveils-lightmanip-0-a-general-purpose-foundation-model-for-zero-shot-manipulation-across-robots-environments-and-tasks-302974753.html"
+            }
+          ],
+          "sourceNote": "12月24日20:03北京时间。",
+          "publishedAt": "2026-12-24T20:03:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-25-12",
+          "category": "行业模型",
+          "title": "Actively AI发布销售业务专用ACT-1",
+          "what": "公司介绍ACT-1是在公开权重基础模型上后训练的销售、客户服务专用模型；公司自建评测中模型名次由25升至1，邮件写作冗余低质内容指标较基础模型改善72%。",
+          "why": "专用模型在窄场景可通过数据与后训练优化，但自建评测并不证明通用能力超过所有旗舰模型。",
+          "sources": [
+            {
+              "name": "公司新闻稿",
+              "url": "https://www.prnewswire.com/news-releases/actively-ai-releases-act-1-the-first-specialized-model-for-sales-and-customer-facing-work-that-outperforms-frontier-models-302974918.html"
+            }
+          ],
+          "sourceNote": "12月25日05:35北京时间。",
+          "publishedAt": "2026-12-25T05:35:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-25-13",
+          "category": "算力与能源",
+          "title": "纽约州将大型数据中心暂停许可延至2027年底",
+          "what": "纽约州参议员声明确认州长签署Responsible Data Center Development Act，相关暂停期延至2027年底，扩大约束对象至峰值负载36MW级设施，并要求听证、社区利益协议以及新的电价客户类别。",
+          "why": "算力建设开始更明确承担公共电网、环境与社区成本；并非永久禁止全州所有数据中心。",
+          "sources": [
+            {
+              "name": "纽约州参议院",
+              "url": "https://www.nysenate.gov/newsroom/press-releases/2026/kristen-gonzalez/statement-senator-kristen-gonzalez-signing"
+            },
+            {
+              "name": "Politico",
+              "url": "https://www.politico.com/news/2026/12/24/hochul-data-center-bill-01227491"
+            }
+          ],
+          "sourceNote": "12月24日州参议员发布声明。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-25-14",
+          "category": "监管执法",
+          "title": "新加坡Megaspeed预计12月28日面临刑事指控",
+          "what": "路透社与CNA核对新加坡法院在线案件系统，Megaspeed预计12月28日面临两项涉嫌处理犯罪所得的罪名。",
+          "why": "这是案件程序进展，不是定罪；也不是对NVIDIA或其CEO提起刑事诉讼。相关出口合规审查仍需区分各主体的责任。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/megaspeed-international-be-charged-singapore-court-monday-2026-12-24/"
+            },
+            {
+              "name": "CNA",
+              "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476"
+            }
+          ],
+          "sourceNote": "北京时间12月24日13:09。",
+          "publishedAt": "2026-12-24T13:09:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-25-15",
+          "category": "AI人物发言",
+          "title": "Sam Altman提议设美国联邦AI监管机构",
+          "what": "OpenAI CEO在X发文称AI已在人类部分重要能力上取得优势，主张联邦机构聚焦可能造成灾难性危害的最强模型，设立共同能力上限和安全论证机制，同时让社会广泛受益。",
+          "why": "这是个人政策倡议，尚未形成现行法律；部分能力超过人不等同于所有任务或整体智能超人。",
+          "sources": [
+            {
+              "name": "Sam Altman原帖",
+              "url": "https://x.com/sama/status/2135841878721589325"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+            }
+          ],
+          "sourceNote": "原帖北京时间12月24日04:56。",
+          "publishedAt": "2026-12-24T04:56:00+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-25-16",
+          "category": "存疑·时点",
+          "title": "ChatGPT Work与Codex新增声音生成说明",
+          "what": "官方更新日志列出通过文本提示生成音效、环境声、器乐和合成语音并叠加到项目的功能；付费用户网页与桌面端逐步获得，ChatGPT需要较高推理设置，暂未提供API。",
+          "why": "对视频、动画、课件创作有实用价值。具体账户功能取决于实际开通状态，不承诺可克隆声音或所有音频输入能力。",
+          "sources": [
+            {
+              "name": "OpenAI更新日志",
+              "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+            },
+            {
+              "name": "功能说明",
+              "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+            }
+          ],
+          "sourceNote": "官方日志标注当地12月23日，页面本期有更新，但精确初始上线时间未披露。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-25-17",
+          "category": "存疑·时点",
+          "title": "Pangram 4.2检测器已公开，首次发布时间待确认",
+          "what": "Pangram官方模型卡标注12月23日，24日媒体集中报道。公司称新版在高难度长篇AI创意写作测试中漏检率由48%降至0.3%。",
+          "why": "样本限定且厂商自测；不宜据此判定某人论文真实作者，也不能把媒体报道日期当首次发布。首次北京时间尚待确认。",
+          "sources": [
+            {
+              "name": "Pangram模型卡",
+              "url": "https://www.pangram.com/research/model-card/pangram-4-2"
+            }
+          ],
+          "sourceNote": "当地12月23日，精确时间未披露。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-25-18",
+          "category": "存疑·时点",
+          "title": "AWS Bedrock两款Claude模型支持欧盟跨区推理",
+          "what": "AWS公告称Fable 5.2、Mythos 5.2可以通过欧盟地域跨区推理配置处理请求，公告标注12月23日。",
+          "why": "并非新模型发布；有利于欧盟地域数据处理要求，但模型访问权限仍有差异，不能等同所有客户自动获得。具体北京时间上线时刻待确认。",
+          "sources": [
+            {
+              "name": "AWS官方公告",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/"
+            }
+          ],
+          "sourceNote": "当地12月23日，未披露小时。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": []
+    },
     {
       "id": "2026-12-21",
       "date": "2026-12-21",
