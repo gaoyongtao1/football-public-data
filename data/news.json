@@ -1,8 +1,346 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-25T08:03:32+08:00",
+  "updatedAt": "2026-12-26T08:06:31+08:00",
   "issues": [
+    {
+      "id": "2026-12-26",
+      "date": "2026-12-26",
+      "title": "AI早报｜2026年12月26日",
+      "windowStart": "2026-12-25T00:00:00+08:00",
+      "windowEnd": "2026-12-26T08:05:00+08:00",
+      "summary": "今日最值得关注：蚂蚁Ling-3.3-flash完善开源部署，阿里快乐虾米2.0进入按首计费创作，日本加码物理AI研发，Musk披露Grok循环模型调整及训练计划。",
+      "items": [
+        {
+          "id": "2026-12-26-01",
+          "category": "国内模型",
+          "title": "蚂蚁Ling-3.3-flash公开模型卡，vLLM合入适配",
+          "what": "蚂蚁inclusionAI的Ling-3.3-flash模型约560B总参数、25B激活，支持1M上下文及文本、图像、视频输入，采用MIT许可。Artificial Analysis独立指数v5.1.1为41，前代为30；vLLM已合入相关支持。",
+          "why": "开放权重与推理生态同步推进，但大模型部署仍需较高算力；评测分数不代表全任务表现。",
+          "sources": [
+            {
+              "name": "模型卡",
+              "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+            },
+            {
+              "name": "Artificial Analysis",
+              "url": "https://artificialanalysis.ai/models/ling-3-3-flash"
+            },
+            {
+              "name": "vLLM合并记录",
+              "url": "https://github.com/vllm-project/vllm/pull/77379"
+            }
+          ],
+          "sourceNote": "权重仓库12月24日已创建，12月25日完整模型卡及适配有新进展。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-26-02",
+          "category": "生成式创作",
+          "title": "阿里HappyShrimp 2.0：最长10分钟，API按首计费",
+          "what": "快乐虾米2.0上线百炼及国内网页、Android端，可从文本生成音乐，融合最多3条参考音频并编辑局部片段，输出10秒至10分钟、44.1kHz音频；API无参考每首0.2元、有参考每首0.4元。",
+          "why": "降低音乐内容生产和局部修改成本；参考音频及输出的使用仍需遵守授权与平台规则。",
+          "sources": [
+            {
+              "name": "阿里云文档",
+              "url": "https://help.aliyun.com/zh/model-studio/happyshrimp-2-0"
+            },
+            {
+              "name": "第一财经",
+              "url": "https://www.yicai.com/brief/103507354.html"
+            }
+          ],
+          "sourceNote": "北京时间12月25日17:25报道。",
+          "publishedAt": "2026-12-25T17:25:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-26-03",
+          "category": "独立评测",
+          "title": "DeepRSI v1.1：Opus 5.6在48小时科研任务居首",
+          "what": "Artificial Analysis与Hillclimb公布13项源于真实机器学习研究的私有任务，每项上限48小时或3500轮。Claude Opus 5.6 Max Elo为1987，GPT-6.3 Astra Max为1794；前者在7项任务最高，领先193分。",
+          "why": "长程AI科研有了更接近实际工作的检验；这不是所有能力的排行榜，任务范围有限，违规结果计零。",
+          "sources": [
+            {
+              "name": "Artificial Analysis评测",
+              "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1"
+            },
+            {
+              "name": "官方X",
+              "url": "https://x.com/ArtificialAnlys/status/2136162065693966674"
+            }
+          ],
+          "sourceNote": "官方账号北京时间12月25日02:08公布。",
+          "publishedAt": "2026-12-25T02:08:19+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-26-04",
+          "category": "国际研发",
+          "title": "日本支持Sakana AI从预训练开发语言与世界模型",
+          "what": "日本NEDO公布Sakana AI从5份申请中入选物理AI研发计划，期限为2026至2028财年；经产相称将支持最高220亿日元。计划用研究人员与智能体协作研发语言模型和世界模型。",
+          "why": "日本着力建设自主基础模型和物理AI能力；经费上限不等于已拨付资金，新模型仍在研发。",
+          "sources": [
+            {
+              "name": "NEDO公告",
+              "url": "https://www.nedo.go.jp/koubo/CD3_100447.html"
+            },
+            {
+              "name": "Sakana AI",
+              "url": "https://sakana.ai/nedo-sawara/"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/articles/2072926"
+            }
+          ],
+          "sourceNote": "12月25日公布；共同通信日本12:54报道。",
+          "publishedAt": "2026-12-25T11:54:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-26-05",
+          "category": "开源模型",
+          "title": "日本NII推出8B推理模型和实时日语语音模型",
+          "what": "日本NII发布约86亿参数LLM-jp-4.2-8B-Thinking和实时全双工LLM-jp-Live，两者均标Apache 2.0；前者机构五项综合自测67.14、前代55.45，后者训练采用约5万小时合成语音对话。",
+          "why": "公开日语模型对本地部署、自然语音交互有价值；机构自测与训练语料规模不等于独立普适成绩。",
+          "sources": [
+            {
+              "name": "NII推理模型",
+              "url": "https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/"
+            },
+            {
+              "name": "NII语音模型",
+              "url": "https://www.nii.ac.jp/news/release/2026/1225-2.html"
+            }
+          ],
+          "sourceNote": "12月25日官方发布，具体小时未披露。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-26-06",
+          "category": "具身智能",
+          "title": "潜界科技Versal开放4B、9B、16B机器人模型权重",
+          "what": "LatentVerse发布Versal，利用清洗后的21446小时公开示范预训练；9B在22项真实任务中，两种训练未见机器人平均完成率52.5%，训练覆盖的YAM为92.7%。权重采用CC BY-NC 4.0。",
+          "why": "跨机器人迁移取得可观察结果，但精细任务仍可能需额外示范和纠正；非商用许可不能等同自由商用。",
+          "sources": [
+            {
+              "name": "Versal官方项目",
+              "url": "https://github.com/LatentVerseTech/Versal"
+            }
+          ],
+          "sourceNote": "12月25日公布，数据为研究团队报告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-26-07",
+          "category": "国内治理",
+          "title": "TC260发布四项AI生成合成内容指南征求意见",
+          "what": "全国网安标委就终端智能助手、智能对话、辅助办公场景的生成合成内容标识及检测评价方法四项实践指南公开征求意见。",
+          "why": "不同智能体交互场景的标识将更具体；目前属征求意见，非生效规则。原通知反馈日期早于发布日期，需以官方更正为准。",
+          "sources": [
+            {
+              "name": "TC260通知",
+              "url": "https://www.tc260.org.cn/tc260/tzgg/202612/04ae3d2f4f764f3db3b5380b6ddd810f.shtml"
+            }
+          ],
+          "sourceNote": "12月25日官方公开。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-26-08",
+          "category": "国际治理",
+          "title": "印度MeitY就AI监管框架公开征求意见",
+          "what": "印度电子和信息技术部就前沿AI安全评估、风险阈值、AI Safety Institute评测职责及各方责任征求意见，截止2027年1月31日。",
+          "why": "可能影响模型上市前评估与机构分工，目前是咨询文件，不是已经生效的法规。",
+          "sources": [
+            {
+              "name": "印度政府征集页面",
+              "url": "https://innovateindia.mygov.in/ai-consultation/"
+            },
+            {
+              "name": "MeitY咨询文件",
+              "url": "https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf"
+            }
+          ],
+          "sourceNote": "当地12月24日晚公开，媒体北京时间12月25日00:35报道。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-26-09",
+          "category": "汽车智能化",
+          "title": "长安天枢科技拟获67亿元增资",
+          "what": "长安汽车披露天枢科技征集10名合格意向投资者拟增资38亿元，中国长安及辰致科技另拟增资29亿元；交易完成后长安汽车持股约48.07%，将不再并表。",
+          "why": "智能驾驶与汽车AI供应链独立融资受到关注；拟增资不等于全部到账，交易完成前不应视为已失去控制权。",
+          "sources": [
+            {
+              "name": "长安公告转载全文",
+              "url": "https://www.cfi.net.cn/p20261225000878.html"
+            },
+            {
+              "name": "东方财富",
+              "url": "https://finance.eastmoney.com/a/202612253964536269.html"
+            }
+          ],
+          "sourceNote": "12月25日晚公告，20:27转载公告全文。",
+          "publishedAt": "2026-12-25T20:27:15+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-26-10",
+          "category": "地方政策",
+          "title": "广州花都出台机器人产业十条措施",
+          "what": "花都区印发新花府办规〔2026〕6号，有效期3年，支持整机、关键零部件、AI算法、训练场和概念验证，并推进算力优惠、产业基金及场景开放。",
+          "why": "地方产业政策从研发延伸到应用和基础设施；并未公布适用于所有企业的现金补贴比例。",
+          "sources": [
+            {
+              "name": "广州市政府",
+              "url": "https://www.gz.gov.cn/gfxwj/qjgfxwj/hdq/qfb/content/post_11171403.html"
+            }
+          ],
+          "sourceNote": "12月25日印发并施行。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-26-11",
+          "category": "市场研究",
+          "title": "延续话题：IDC补充中国AI云Token调用量同比超4倍",
+          "what": "在昨日已报上半年AI云609.7亿元基础上，IDC原报告补充全市场Token调用同比超4倍，前两大厂商份额合计超过五成。",
+          "why": "新增调用量和集中度信息说明需求及竞争格局；2030年9498.6亿元仍是IDC预测，并非实际收入。",
+          "sources": [
+            {
+              "name": "IDC原报告",
+              "url": "https://www.idc.com/resource-center/blog/2030%E5%B9%B4%E4%B8%AD%E5%9B%BDai%E4%BA%91%E5%B8%82%E5%9C%BA%E5%B0%86%E8%BF%88%E5%90%91%E4%B8%87%E4%BA%BF%E8%A7%84%E6%A8%A1%EF%BC%9A2026h1%E8%A7%84%E6%A8%A1609-7%E4%BA%BF%E5%85%83%E3%80%81%E5%90%8C/"
+            }
+          ],
+          "sourceNote": "IDC官网12月25日发布，补充原报告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-26-12",
+          "category": "产学合作",
+          "title": "Sakana Fugu拟接入日本NII国产LLM",
+          "what": "日本NII与Sakana AI签署协议，将LLM-jp接入多模型编排系统Fugu，研究任务分配、模型改良与机密数据安全，计划2027年向高校及研究机构试用。",
+          "why": "通过多模型协同实现本地模型与科研工具结合；试用及性能、安全目标尚未落地。",
+          "sources": [
+            {
+              "name": "Sakana AI合作公告",
+              "url": "https://sakana.ai/nii-press-release/"
+            }
+          ],
+          "sourceNote": "12月25日签署协议。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-26-13",
+          "category": "AI人物发言",
+          "title": "Elon Musk披露Grok 4.8转向1.8T循环模型",
+          "what": "Musk在X称Grok 4.8改用1.8T循环模型，正在强化学习，预计圣诞节后推出至少Beta；3.6T循环模型已开始训练，并称使用22万GB300、估计约20天完成。",
+          "why": "循环架构可能改变训练与推理效率，但模型效果、GPU数量及进度均为本人披露或估算，并无独立评测和正式上线确认。",
+          "sources": [
+            {
+              "name": "Musk原帖",
+              "url": "https://x.com/elonmusk/status/2136222634945790377"
+            },
+            {
+              "name": "追加发言",
+              "url": "https://x.com/elonmusk/status/2136508265571721228"
+            }
+          ],
+          "sourceNote": "北京时间12月25日06:08、12月26日01:03发言。",
+          "publishedAt": "2026-12-25T06:08:59+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-26-14",
+          "category": "未证实·公司治理",
+          "title": "吴永辉被曝将离开字节Seed，尚无官方确认",
+          "what": "澎湃新闻25日从多个信源报道原Seed核心负责人吴永辉拟离开；The Information较早也报道其向员工告知离职决定。字节12月8日组织调整已由CEO梁汝波兼任Seed Model负责人。",
+          "why": "这是人才流动的重要线索；目前离职日期、交接安排及官方回应未确认，不推断离职与模型表现存在因果。",
+          "sources": [
+            {
+              "name": "澎湃新闻",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34780711"
+            },
+            {
+              "name": "The Information",
+              "url": "https://www.theinformation.com/articles/bytedances-former-ai-head-leave-company"
+            }
+          ],
+          "sourceNote": "澎湃原创发布北京时间12月25日08:01；较早报道为背景。",
+          "publishedAt": "2026-12-25T08:01:00+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-26-15",
+          "category": "未证实·商业合作",
+          "title": "Amazon被曝与Meta、OpenAI洽谈AI购物合作",
+          "what": "Financial Times援引知情人士称Amazon讨论让两家公司智能体接入购物服务，谈判仍涉及数据共享等问题；报道同时提及已与Instinct合作。",
+          "why": "购物智能体将影响电商入口与广告价值；洽谈不等于签约、全面上线或可以自动支付。",
+          "sources": [
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191"
+            }
+          ],
+          "sourceNote": "北京时间12月25日19:00报道，潜在协议未获官方确认。",
+          "publishedAt": "2026-12-25T19:00:00+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-26-16",
+          "category": "未证实·算力融资",
+          "title": "媒体称SoftBank旗下SB Energy暂停IPO计划",
+          "what": "Bloomberg援引知情人士称SB Energy上市计划暂缓；SoftBank拒绝评论，公司仍称分阶段融资建设，俄亥俄州数据中心一期计划2028年投运。",
+          "why": "大型AI基建面临融资和建设周期压力。5000亿美元为项目规划规模，并非已投入；暂停IPO也不表示项目取消。",
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://news.bloomberglaw.com/antitrust/softbanks-500-billion-data-center-bet-tested-by-unit-ipo-pause"
+            },
+            {
+              "name": "Bloomberg转载",
+              "url": "https://www.energyconnects.com/news/utilities/2026/december/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/"
+            }
+          ],
+          "sourceNote": "北京时间12月25日10:03报道；上市计划未获正式公告。",
+          "publishedAt": "2026-12-25T10:03:00+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-26-17",
+          "category": "存疑·时点与数据",
+          "title": "范式智能Phai-E1端侧机器人规划模型",
+          "what": "12月25日媒体报道4B端侧规划模型Phai-E1并引述结合Pi0.5后，LIBERO及LIBERO-Pro四子项平均表现由0.53升至0.75。Hugging Face可见团队模型记录。",
+          "why": "分层规划与动作执行值得关注，但首发时间、完整测试条件以及指标尚未由原始模型卡独立核实。",
+          "sources": [
+            {
+              "name": "模型页面",
+              "url": "https://huggingface.co/PhaiModelLab/Phai-E1"
+            },
+            {
+              "name": "新浪财经转载",
+              "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfkfzc6971302.shtml"
+            }
+          ],
+          "sourceNote": "12月25日媒体报道，官方完整数据待核。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        }
+      ],
+      "note": "本期13条已核实（含明确归因的人物发言），4条事实或时点存疑。专项核查NVIDIA IR与SEC未发现新的正式CEO、董事会任免公告；美国AI芯片出口管制法案仍未核实总统正式签署，不重复昨天的签署意向。扫查X、Facebook、微博、抖音及媒体，未取得全平台可比热度统计。厂商自测、个人预测与规划不等于独立实绩。",
+      "images": []
+    },
     {
       "id": "2026-12-25",
       "date": "2026-12-25",
