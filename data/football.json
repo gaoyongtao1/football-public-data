@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25 18:22",
+  "updatedAt": "2026-12-26 18:20",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-22",
+  "coverageEnd": "2026-12-26",
   "plans": [
     {
       "id": "20261102-0",
@@ -3513,6 +3513,74 @@
           ],
           "kickoff": "2026-12-23 04:00",
           "source": "https://prod.sslazio.it/it/news/match-report/ea-sports-fc-supercup-or-inter-lazio-le-formazioni-ufficiali-adw",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261226-0",
+      "date": "2026-12-26",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-26 18:20，竞彩猫页面快照与500彩票网分场国内固定奖金记录及足彩网交叉核对。体彩官网未返回有效数据；官方奖金更新时间、终端实时可售和临场首发未核实。 周六008奖金记录14:58，周六011奖金记录17:41。",
+      "note": "组合1.9448。德比郡近5轮不败、普雷斯顿近5轮3平2负；狼队前12轮不败、斯旺西近3轮不胜。德比客场胜率低，狼队刚输球，存在平局风险；两腿均预计12月27日01:00结束，实际可能变化。与备选不共用比赛。",
+      "legs": [
+        {
+          "number": "周六008",
+          "home": "普雷斯顿",
+          "away": "德比郡",
+          "pick": "让负",
+          "odds": 1.43,
+          "score": null,
+          "kickoff": "2026-12-26 23:00",
+          "source": "",
+          "handicap": -1,
+          "finishedAt": null
+        },
+        {
+          "number": "周六011",
+          "home": "狼队",
+          "away": "斯旺西",
+          "pick": "主胜",
+          "odds": 1.36,
+          "score": null,
+          "kickoff": "2026-12-26 23:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261226-1",
+      "date": "2026-12-26",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-26 18:20，竞彩猫页面快照与500彩票网分场国内固定奖金记录及足彩网交叉核对。体彩官网未返回有效数据；官方奖金更新时间、终端实时可售和临场首发未核实。 周六007奖金记录14:09，周六016奖金记录16:09。",
+      "note": "组合1.9575。伊普斯维奇第19且场均失球超过2球，布伦特福德主力门将停赛、主队换帅；利物浦上轮2:1胜热刺，赫尔城头号射手和队长缺阵，但前8个联赛主场不败，利物浦后防伤停。两腿分别预计12月27日01:00和03:30结束，实际可能变化。与主推不共用赛事。",
+      "legs": [
+        {
+          "number": "周六007",
+          "home": "伊普斯维奇",
+          "away": "布伦特福德",
+          "pick": "客胜",
+          "odds": 1.45,
+          "score": null,
+          "kickoff": "2026-12-26 23:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周六016",
+          "home": "赫尔城",
+          "away": "利物浦",
+          "pick": "客胜",
+          "odds": 1.35,
+          "score": null,
+          "kickoff": "2026-12-27 01:30",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
