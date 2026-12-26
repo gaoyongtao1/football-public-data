@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27 01:51",
+  "updatedAt": "2026-12-27 03:50",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-26",
   "plans": [
@@ -3572,9 +3572,12 @@
           "away": "布伦特福德",
           "pick": "客胜",
           "odds": 1.45,
-          "score": null,
+          "score": [
+            0,
+            0
+          ],
           "kickoff": "2026-12-26 23:00",
-          "source": "",
+          "source": "https://www.brentfordfc.com/en/matches/mens/ipswich-town-v-brentford-premier-league-20261226",
           "handicap": null,
           "finishedAt": null
         },
@@ -3584,9 +3587,12 @@
           "away": "利物浦",
           "pick": "客胜",
           "odds": 1.35,
-          "score": null,
+          "score": [
+            1,
+            1
+          ],
           "kickoff": "2026-12-27 01:30",
-          "source": "",
+          "source": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
           "handicap": null,
           "finishedAt": null
         }
