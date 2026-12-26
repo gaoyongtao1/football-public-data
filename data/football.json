@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26 18:20",
+  "updatedAt": "2026-12-27 01:51",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-26",
   "plans": [
@@ -3532,9 +3532,12 @@
           "away": "德比郡",
           "pick": "让负",
           "odds": 1.43,
-          "score": null,
+          "score": [
+            1,
+            1
+          ],
           "kickoff": "2026-12-26 23:00",
-          "source": "",
+          "source": "https://www.livescore.mobi/football/england/championship/preston-north-end-vs-derby-county/1802632/?tz=2",
           "handicap": -1,
           "finishedAt": null
         },
@@ -3544,9 +3547,12 @@
           "away": "斯旺西",
           "pick": "主胜",
           "odds": 1.36,
-          "score": null,
+          "score": [
+            2,
+            2
+          ],
           "kickoff": "2026-12-26 23:00",
-          "source": "",
+          "source": "https://www.expressandstar.com/sport/football/wolverhampton-wanderers/wolves-suffer-boxing-day-agony-after-swansea-city-stoppage-time-goal-9527157",
           "handicap": null,
           "finishedAt": null
         }
