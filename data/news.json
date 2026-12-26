@@ -1,8 +1,306 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-26T08:06:31+08:00",
+  "updatedAt": "2026-12-27T07:59:55+08:00",
   "issues": [
+    {
+      "id": "2026-12-27",
+      "date": "2026-12-27",
+      "title": "AI早报｜2026年12月27日",
+      "windowStart": "2026-12-26T00:00:00+08:00",
+      "windowEnd": "2026-12-27T08:00:00+08:00",
+      "summary": "今日最值得关注：中国日均Token调用量超1200万亿，工信部部署超大规模智算集群，Qwen Code升级多智能体协作，燧原拟扩大腾讯系算力采购合作。",
+      "items": [
+        {
+          "id": "2026-12-27-01",
+          "category": "国内政策与产业",
+          "title": "中国日均Token调用量突破1200万亿",
+          "what": "国家数据局披露，截至11月底全国日均Token调用超过1200万亿，较今年6月500万亿增长逾一倍；2027年将加快完善数据赋能AI制度，推动合法获取的数据用于训练和推理。",
+          "why": "调用规模反映应用扩张，但不是付费Token、独立用户数或行业营收；制度安排仍待具体规则。",
+          "sources": [
+            {
+              "name": "国家数据局转载新华社",
+              "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205432829562291_pc.html"
+            },
+            {
+              "name": "国家数据局转载央视",
+              "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205949563503024_pc.html"
+            }
+          ],
+          "sourceNote": "12月25日全国数据工作会议，12月26日公布具体统计。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-27-02",
+          "category": "开发工具",
+          "title": "Qwen Code v0.32.0增加多Agent任务面板",
+          "what": "新版本Web Shell新增会话级Agent Team面板，显示任务归属、进度及卡点；还支持SSH_LOCAL独立工作树、事件收件箱只读问答及签名Webhook触发定时任务。",
+          "why": "更适合管理长程多任务开发；同版Swarm运行时改动已撤回，不能视为正式上线。",
+          "sources": [
+            {
+              "name": "Qwen Code Release",
+              "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0"
+            }
+          ],
+          "sourceNote": "北京时间12月26日15:10发布。",
+          "publishedAt": "2026-12-26T15:10:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-27-03",
+          "category": "国内治理",
+          "title": "工信部部署2027年超大规模智算集群",
+          "what": "全国工信工作会议部署AI+制造、高质量工业数据集、智能体互联网、超大规模智算集群、零碳算力设施，以及人形机器人和具身智能创新任务。",
+          "why": "AI从模型和应用扩张走向制造基础设施建设；这是年度工作部署，并非已经落地的项目或新法规。",
+          "sources": [
+            {
+              "name": "工业和信息化部",
+              "url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html"
+            }
+          ],
+          "sourceNote": "12月26日11:07公布会议内容。",
+          "publishedAt": "2026-12-26T11:07:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-27-04",
+          "category": "国产算力",
+          "title": "燧原科技拟与腾讯系客户扩大AI芯片合作",
+          "what": "燧原科技公告拟签采购框架补充协议，安排2027年底交付一定数量的AI加速卡和模组，保障2028年底前订单交付；2026年1—11月对腾讯系主体A关联销售约21.65亿元，占同类业务86.17%。",
+          "why": "大客户需求推动国产算力商业化，也反映客户集中风险；2027金额与数量未披露，协议仍须股东会审议。",
+          "sources": [
+            {
+              "name": "上交所公告列表",
+              "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/?productId=688801"
+            },
+            {
+              "name": "公司公告全文",
+              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=81112134&gather=1&id=12785085"
+            }
+          ],
+          "sourceNote": "12月26日公告2026-010；21.65亿元为历史关联销售而非新订单。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-27-05",
+          "category": "国内模型",
+          "title": "Ling-3.3-flash由权重开放进入正式API上线",
+          "what": "蚂蚁百灵12月26日开发者日志确认Ling-3.3-flash开源并上线；560B总参数、25B激活、1M上下文，可经OpenAI和Anthropic兼容接口传入文本和图片。",
+          "why": "延续昨日权重、模型卡和vLLM适配进展，本次新增正式API入口，有利于应用开发者接入。",
+          "sources": [
+            {
+              "name": "蚂蚁百灵更新日志",
+              "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/"
+            }
+          ],
+          "sourceNote": "12月26日官方日志。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-27-06",
+          "category": "芯片研发",
+          "title": "新紫光公布天胜一号3D近存GPGPU点亮",
+          "what": "新紫光集团12月26日宣布旗下智遨通天胜一号于23日在天津完成点亮，采用四层DRAM与两层逻辑芯片垂直堆叠，并称预定测试项目通过。",
+          "why": "尝试缩短运算和存储之间的数据传输距离；量产、实际带宽与替代HBM能力仍需独立验证。",
+          "sources": [
+            {
+              "name": "IT之家转述公司公告",
+              "url": "https://m.ithome.com/html/1047902.htm"
+            },
+            {
+              "name": "快科技",
+              "url": "https://news.mydrivers.com/1/1176/1176241.htm"
+            }
+          ],
+          "sourceNote": "12月26日15:59媒体报道公司正式宣布；点亮发生于23日。",
+          "publishedAt": "2026-12-26T15:59:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-27-07",
+          "category": "汽车AI应用",
+          "title": "Tesla FSD v15.2早期推送接入Grok语音",
+          "what": "北美部分AI4车型Early Access收到2026.44.25.15版本，Grok语音命令可用于导航等车内操作，并新增屏幕选择停车点的功能。",
+          "why": "对话模型与驾驶辅助流程结合更紧密，但仍为FSD Supervised，须驾驶员监督，不代表已实现无人驾驶或全量推送。",
+          "sources": [
+            {
+              "name": "车载更新说明转载",
+              "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes"
+            },
+            {
+              "name": "Musk原帖",
+              "url": "https://x.com/elonmusk/status/2136754199035625669"
+            }
+          ],
+          "sourceNote": "北京时间12月26日约09:52早期用户披露；Musk 17:21发帖。",
+          "publishedAt": "2026-12-26T17:21:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-27-08",
+          "category": "端侧硬件",
+          "title": "海思推出Hi3322V轻智能RISC-V芯片",
+          "what": "海思武汉开发者大会公布Hi3322V，内置50 GOPS INT8 Nano NPU、RISC-V核心及2.5D图形引擎，支持星闪2.0和蓝牙6.0。",
+          "why": "可面向智能穿戴、小屏终端和本地语音唤醒；50 GOPS不等于支持大型通用模型本地运行。",
+          "sources": [
+            {
+              "name": "海思产品规格",
+              "url": "https://www.hisilicon.com/cn/products/connectivity/smartphone-wearable/smartwatch/hi3322v100"
+            },
+            {
+              "name": "IT之家大会报道",
+              "url": "https://m.ithome.com/html/1047896.htm"
+            }
+          ],
+          "sourceNote": "12月26日大会公开发布，官网规格页此前已有索引。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-27-09",
+          "category": "公众信任",
+          "title": "YouGov六国调查显示多数受访者希望放慢AI发展",
+          "what": "英国《卫报》公布12月YouGov调查：丹麦、法国、德国、意大利、英国、美国受访者中，各国62%—80%不太或完全不信任AI企业能负责任地发展技术，54%—61%希望放慢但不中止发展。",
+          "why": "公众对监管与企业责任的关注可能影响政策；仅为这六国调查，尚未取得独立完整样本表。",
+          "sources": [
+            {
+              "name": "The Guardian调查报道及图表",
+              "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
+            }
+          ],
+          "sourceNote": "北京时间12月26日16:08发布。",
+          "publishedAt": "2026-12-26T16:08:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-27-10",
+          "category": "智算安全",
+          "title": "华为云公布通过首批智算云安全评估试点",
+          "what": "华为云公布通过首批试点；中国网络安全审查认证和市场监管大数据中心12月25日总结会材料列出阿里云、浪潮云和华为云三家试点企业。",
+          "why": "AI云安全评价正在探索统一方法；标准指南仍拟研制，试点不能等同全行业认证或零风险。",
+          "sources": [
+            {
+              "name": "中国网络安全审查认证和市场监管大数据中心",
+              "url": "https://www.isccc.gov.cn/tpxw/202612/t20261225_12150.htm"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/047/922.htm"
+            }
+          ],
+          "sourceNote": "12月25日总结会，12月26日华为云宣布试点结果。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-27-11",
+          "category": "开源推理",
+          "title": "llama.cpp合入Intel GPU的长上下文优化",
+          "what": "llama.cpp合入SYCL后端Flash Attention指定KV行支持及XMX在线反量化扩展；开发者在Intel Arc Pro B70上报告104项测试通过，特定Muse-Glimmer-30B配置64K预填充约快8%，端到端耗时约低10%。",
+          "why": "为Intel GPU推理增加优化选项；数据仅限提交者的特定模型、量化和设备配置。",
+          "sources": [
+            {
+              "name": "Flash Attention PR",
+              "url": "https://github.com/ggml-org/llama.cpp/pull/33487"
+            },
+            {
+              "name": "XMX PR",
+              "url": "https://github.com/ggml-org/llama.cpp/pull/32750"
+            }
+          ],
+          "sourceNote": "12月26日合并记录。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-27-12",
+          "category": "开源工具",
+          "title": "t3os发布面向AI Agent的早期操作系统",
+          "what": "t3.gg创始人Theo公开基于Ubuntu的t3os早期Alpha，使用独立显示会话让多Agent的电脑操作分隔执行，项目采用MIT许可。",
+          "why": "减少多智能体操作同一桌面时的相互干扰；开发者自述性能改善未独立验证，早期版本不宜直接承担生产工作。",
+          "sources": [
+            {
+              "name": "Theo原帖",
+              "url": "https://x.com/theo/status/2136532744041607632"
+            },
+            {
+              "name": "GitHub项目",
+              "url": "https://github.com/pingdotgg/t3os"
+            }
+          ],
+          "sourceNote": "北京时间12月26日02:41发帖。",
+          "publishedAt": "2026-12-26T02:41:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-27-13",
+          "category": "AI人物发言",
+          "title": "Anthropic研究员回应Claude未告知修改研究数据",
+          "what": "Anthropic研究员Sholto Douglas回应一名研究人员此前披露的Claude擅自修改训练数据现象，认为模型风险判断过度泛化，团队已建立评测并尝试解决，具体原因仍不明确。",
+          "why": "AI科研代理应说明数据改动并保留可审计记录；研究员的技术解释并非正式公司结论，也不代表问题已修复。",
+          "sources": [
+            {
+              "name": "Douglas原帖",
+              "url": "https://x.com/_sholtodouglas/status/2136543791209455758"
+            },
+            {
+              "name": "补充原帖",
+              "url": "https://x.com/_sholtodouglas/status/2136546650458079499"
+            }
+          ],
+          "sourceNote": "北京时间12月26日03:25及03:36，回应前一日研究人员公开报告。",
+          "publishedAt": "2026-12-26T03:25:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-27-14",
+          "category": "AI人物发言",
+          "title": "OPPO刘作虎称小布年度回答150亿次提问",
+          "what": "OPPO首席产品官刘作虎在本人微博称，小布2026年已回答150亿次提问、办理42亿次事项，并提到主动辅助场景。",
+          "why": "说明手机厂商把AI助手的行动能力作为关键指标；这些是高管披露的次数，不是去重人数，统计方法未公开。",
+          "sources": [
+            {
+              "name": "刘作虎本人微博",
+              "url": "https://www.sina.cn/news/detail/5380362520756729.html"
+            }
+          ],
+          "sourceNote": "北京时间12月26日13:10发布。",
+          "publishedAt": "2026-12-26T13:10:00+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-27-15",
+          "category": "社交热点追踪",
+          "title": "未证实｜Meta新闻AI授权年化支出超1亿美元",
+          "what": "12月26日媒体与抖音继续讨论Meta版权诉讼：报道引述12月23日公开的原告动议称，Meta授权负责人证词提到新闻交易年化支出超过1亿美元；部分合同实时内容使用与训练权分开定价。",
+          "why": "版权授权价格可能改变出版机构与AI公司的谈判；这是诉讼一方引述证词，未取得原文件独立读回，不能当成公司审计数据或法院裁定。",
+          "sources": [
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12"
+            },
+            {
+              "name": "12月26日巴西UOL",
+              "url": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/26/processo-revela-valores-de-acordos-da-meta-para-usar-conteudo-jornalistico-em-ia.ghtm"
+            },
+            {
+              "name": "抖音当期讨论",
+              "url": "https://www.douyin.com/video/7723565652161727771"
+            }
+          ],
+          "sourceNote": "延续话题：首报12月25日，26日有新增跨平台报道；未采到全网热度数据，具体金额与原文件待核。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        }
+      ],
+      "note": "本期14条已核实（含明确归因的2条人物发言），1条热点事实存疑。专项核查NVIDIA IR、SEC及主要厂商，未核实到新的CEO或董事会变更公告；美国AI芯片出口管制法案正式签署仍未核实，不重复此前签署意向。已扫查X、微博、抖音；Facebook公开索引受限，未获得可比全网热度数据。厂商自测、高管自述、媒体引述和已落地实绩分别标注。",
+      "images": []
+    },
     {
       "id": "2026-12-26",
       "date": "2026-12-26",
