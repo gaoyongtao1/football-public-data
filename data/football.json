@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27 03:50",
+  "updatedAt": "2026-12-27 18:20",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-26",
+  "coverageEnd": "2026-12-27",
   "plans": [
     {
       "id": "20261102-0",
@@ -3593,6 +3593,74 @@
           ],
           "kickoff": "2026-12-27 01:30",
           "source": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261227-0",
+      "date": "2026-12-27",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-27 18:17–18:19，竞彩猫同页国内固定奖金快照、500彩票网分场记录及懂球帝赛程交叉核对。体彩官网返回验证页；官方更新时间、终端实时可售及临场首发未核实。 周日005记录17:12，周日006记录16:05。",
+      "note": "组合2.1054。森林近5轮不败、曼联近10轮仅1胜且两名中卫缺阵，但森林近6个客场未胜，曼联上轮进攻回升。阿森纳连续两轮胜、领先6分，水晶宫锋线伤停，但近5场各项赛事不败，阿森纳近8场未零封。两腿预计12月28日02:30与05:00结束，实际可能变化。与备选共用006，阿森纳不胜两组均失效。",
+      "legs": [
+        {
+          "number": "周日005",
+          "home": "曼联",
+          "away": "诺丁汉森林",
+          "pick": "让负",
+          "odds": 1.74,
+          "score": null,
+          "kickoff": "2026-12-28 00:30",
+          "source": "",
+          "handicap": -1,
+          "finishedAt": null
+        },
+        {
+          "number": "周日006",
+          "home": "水晶宫",
+          "away": "阿森纳",
+          "pick": "客胜",
+          "odds": 1.21,
+          "score": null,
+          "kickoff": "2026-12-28 03:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261227-1",
+      "date": "2026-12-27",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-27 18:17–18:19，竞彩猫同页国内固定奖金快照、500彩票网分场记录及懂球帝赛程交叉核对。体彩官网返回验证页；官方更新时间、终端实时可售及临场首发未核实。 周日006记录16:05，周一001记录13:00。",
+      "note": "组合2.0207。阿森纳近两轮连胜但水晶宫近5场不败；悉尼连胜奥克兰和珀斯、Sekine回归大名单，但麦克阿瑟前三个联赛客场2胜1平，悉尼上轮末段逆转。两腿预计12月28日05:00及18:00结束，实际可能变化。与主推共用006，不是独立分散风险。",
+      "legs": [
+        {
+          "number": "周日006",
+          "home": "水晶宫",
+          "away": "阿森纳",
+          "pick": "客胜",
+          "odds": 1.21,
+          "score": null,
+          "kickoff": "2026-12-28 03:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周一001",
+          "home": "悉尼FC",
+          "away": "麦克阿瑟FC",
+          "pick": "主胜",
+          "odds": 1.67,
+          "score": null,
+          "kickoff": "2026-12-28 16:00",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
