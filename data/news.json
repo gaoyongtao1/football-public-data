@@ -1,8 +1,321 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-27T07:59:55+08:00",
+  "updatedAt": "2026-12-28T07:59:33+08:00",
   "issues": [
+    {
+      "id": "2026-12-28",
+      "date": "2026-12-28",
+      "title": "AI早报｜2026年12月28日",
+      "windowStart": "2026-12-27T00:00:00+08:00",
+      "windowEnd": "2026-12-28T08:00:00+08:00",
+      "summary": "今日最值得关注：美国AI芯片出口管制法案拟无签字成为法律，SK hynix启动HBM4E量产，Google Gemini开始部署密码分析防护，OpenAI公开八篇数学新稿。",
+      "items": [
+        {
+          "id": "2026-12-28-01",
+          "category": "全球监管",
+          "title": "Trump改变签署立场：拟让AI芯片出口管制法案无签字成为法律",
+          "what": "美国总统Donald Trump当地12月27日表示，不签署也不否决S.6088《2026年出口管制现代化法案》，拟让其按程序自动成为法律；美联社报道预计2027年1月1日。",
+          "why": "法案将对特定数据中心芯片向关切国家的出口及远程算力访问设置许可规则；与12月24日称将签署不同，目前尚不能称已经生效。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d"
+            },
+            {
+              "name": "美国政府印务局法案原文",
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+            }
+          ],
+          "sourceNote": "北京时间12月28日05:39 Reuters报道。",
+          "publishedAt": "2026-12-28T05:39:55+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-28-02",
+          "category": "芯片与算力",
+          "title": "SK hynix启动HBM4E量产，单引脚速率超过16Gbps",
+          "what": "SK hynix完成HBM4E研发并正式启动量产，首款为8层32GB，使用1c DRAM及12nm基础芯片；厂商称单引脚速率超过16Gbps、能效比HBM4提升超过20%。",
+          "why": "先进AI加速器需要更高带宽与能效，初期量产主要用于多客户验证和系统优化，并不等于大规模商业交付；出货数量和价格未披露。",
+          "sources": [
+            {
+              "name": "SK hynix中文官网",
+              "url": "https://news.skhynix.com/cn/mass-production-hbm4e/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/"
+            }
+          ],
+          "sourceNote": "12月27日官网公告，Reuters北京时间08:12报道。",
+          "publishedAt": "2026-12-27T08:12:25+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-28-03",
+          "category": "模型安全",
+          "title": "Google为Gemini Carbon与Neon部署密码分析专项防护",
+          "what": "Google DeepMind表示已开始为最新Gemini Carbon、Neon推出特定密码分析防护，并计划更新生成式AI禁止用途政策；普通数学学习、防御性安全工作及迁移后量子密码仍在支持范围。",
+          "why": "专家研究与模型滥用的边界更明确，但防护可能产生误拒绝；这不是全面禁止数学研究，也不代表现行加密普遍被破解。",
+          "sources": [
+            {
+              "name": "Google DeepMind",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+            },
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12"
+            }
+          ],
+          "sourceNote": "12月27日官方披露，Business Insider北京时间12月28日03:34报道。",
+          "publishedAt": "2026-12-28T03:34:25+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-28-04",
+          "category": "开发工具",
+          "title": "DeepSeek Harness 0.4.0首个候选版支持会话全文搜索",
+          "what": "DeepSeek Harness v0.4.0-rc.1新增覆盖标题、消息、思考和工具调用的会话全文检索，可独立配置标题、翻译、时间线及自动审查辅助模型，并支持一个工作区关联多个本地目录。",
+          "why": "开发智能体从单次对话走向长期知识管理与多工具协作；这是候选版本，不是稳定版或新大模型。",
+          "sources": [
+            {
+              "name": "DeepSeek官方GitHub",
+              "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1"
+            }
+          ],
+          "sourceNote": "北京时间12月27日00:14发布。",
+          "publishedAt": "2026-12-27T00:14:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-28-05",
+          "category": "汽车智能",
+          "title": "比亚迪天神之眼C城市领航纯视觉OTA分批上线",
+          "what": "比亚迪12月27日晚发布会宣布面向34款车型、超过300万现有用户分批推出天神之眼C纯视觉城市领航辅助功能，并承诺相关软件及功能终身免费。",
+          "why": "低成本辅助驾驶进入存量车辆规模化升级阶段；不同车型和OTA批次以实际开放为准，辅助功能并非无人驾驶。",
+          "sources": [
+            {
+              "name": "新京报记者现场报道",
+              "url": "https://www.bjnews.com.cn/detail/1798382078129532.html"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/048/226.htm"
+            }
+          ],
+          "sourceNote": "12月27日23:12新京报报道。",
+          "publishedAt": "2026-12-27T23:12:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-28-06",
+          "category": "企业合作",
+          "title": "地平线披露与比亚迪五年合作框架及拟认购安排",
+          "what": "地平线12月27日晚公告双方于25日签署五年框架，合作覆盖智驾、智舱、车规半导体和具身智能等；拟认购113,405,059股，每股3.439港元，另有92,857,142份初始行权价4.20港元认股权证。",
+          "why": "初始认购约3.9亿港元，全额行权后潜在总额约7.8亿港元，仍需相关批准，不能视为资金已到位；显示汽车软硬件协同进一步深化。",
+          "sources": [
+            {
+              "name": "港交所合作公告",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700022_c.pdf"
+            },
+            {
+              "name": "港交所发行公告",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700037.pdf"
+            },
+            {
+              "name": "新华财经",
+              "url": "https://www.cnfin.com/gs-lb/detail/20261227/4514372_1.html"
+            }
+          ],
+          "sourceNote": "港交所12月27日18:08和18:13披露。",
+          "publishedAt": "2026-12-27T18:13:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-28-07",
+          "category": "科研进展",
+          "title": "OpenAI公开八篇数学新稿，作者主张完整BSD公式",
+          "what": "OpenAI官方math仓库12月27日合并八篇数学手稿及Lean形式化材料，作者主张证明数域上阿贝尔簇完整Birch–Swinnerton-Dyer公式；附11个Comparator陈述，同时订正12月19日稿件命题18.3的生成元计数。",
+          "why": "部分识别仍依赖Lean以外的比较结果，不能把作者预印稿与形式化材料等同独立审稿或数学界公认千禧难题已解决。",
+          "sources": [
+            {
+              "name": "OpenAI官方PR #11",
+              "url": "https://github.com/openai/math/pull/11"
+            },
+            {
+              "name": "合并提交",
+              "url": "https://github.com/openai/math/commit/0364b3e06d1c3b91010358658966a9ae79491f15"
+            }
+          ],
+          "sourceNote": "12月27日合并提交；稿件标注12月25日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-28-08",
+          "category": "开发工具",
+          "title": "Codex连续发布0.181.0测试版并扩展SDK",
+          "what": "OpenAI Codex官方GitHub连续发布0.181.0 alpha测试版，主分支新增TypeScript SDK线程上下文排队接口、隔离动态工具任务、Python SDK最新代码差异返回及Token成本估算等改进。",
+          "why": "智能体开发的会话、成本和工具调度能力继续完善；主分支变更不等于所有功能已在稳定版或ChatGPT面向用户上线。",
+          "sources": [
+            {
+              "name": "Codex官方GitHub Releases",
+              "url": "https://github.com/openai/codex/releases"
+            },
+            {
+              "name": "TypeScript SDK文档",
+              "url": "https://github.com/openai/codex/blob/main/sdk/typescript/README.md"
+            },
+            {
+              "name": "提交记录",
+              "url": "https://github.com/openai/codex/commits?after=2c2394b0b219ba456938f3e8bd0c588f6b16e1f2+34"
+            }
+          ],
+          "sourceNote": "12月27日开发版及主分支更新。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-28-09",
+          "category": "AI应用安全",
+          "title": "新加坡警方与CSA联合披露近期数据泄露涉及智能体工具",
+          "what": "新加坡警方与网络安全局12月27日联合声明，近期针对当地组织的数据泄露涉及AI赋能的智能体工具，相关人员据信在境外；警方已确认部分嫌疑人的身份。",
+          "why": "合法测试工具也可能被滥用，机构需要及时修补、限制权限并保留调查证据；案件仍在调查，不能将所有泄露归因于AI。",
+          "sources": [
+            {
+              "name": "CNA引述警方与CSA联合声明",
+              "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081"
+            },
+            {
+              "name": "The Straits Times",
+              "url": "https://www.straitstimes.com/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa"
+            }
+          ],
+          "sourceNote": "12月27日联合声明。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-28-10",
+          "category": "产业融资",
+          "title": "Naver确认投资具身智能数据初创OpenGraph Labs",
+          "what": "韩国Naver向Newsis确认近期投资美国具身智能数据创业公司OpenGraph Labs，后者以触觉手套和第一视角相机收集人类操作数据；本轮投资金额未公布。",
+          "why": "具身智能的竞争正在延伸至精细操作数据与采集基础设施；本轮为早期投资，并非大规模商业收入。",
+          "sources": [
+            {
+              "name": "Newsis",
+              "url": "https://files.newsis.com/view/NISX20261227_0003924937"
+            },
+            {
+              "name": "Seoul Economic Daily",
+              "url": "https://en.sedaily.com/business/2026/12/27/naver-invests-in-tactile-data-startup-backed-by-nvidia"
+            }
+          ],
+          "sourceNote": "北京时间12月27日17:29披露。",
+          "publishedAt": "2026-12-27T17:29:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-28-11",
+          "category": "算力前瞻",
+          "title": "百度智能云探索昆仑芯太空算力联合验证",
+          "what": "百度智能云太空智能负责人张健男12月26日会议披露，团队与数家创业公司探索昆仑芯抗辐射改造，拟2027年下半年开展联合验证；每日经济新闻12月27日报道。",
+          "why": "太空计算仍需验证芯片对辐射、热控和功耗的适应性；型号、合作方和卫星名称未公布，并非芯片已在轨部署。",
+          "sources": [
+            {
+              "name": "每日经济新闻",
+              "url": "https://www.nbd.com.cn/articles/2026-12-27/4688554.html"
+            }
+          ],
+          "sourceNote": "12月27日首发报道；发言为26日会议背景。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-28-12",
+          "category": "市场观察",
+          "title": "AI基础设施债务的信用风险对冲需求上升",
+          "what": "Financial Times报道Oracle、SpaceX、Alphabet、Amazon、Meta、Broadcom和NVIDIA等企业债务相关信用违约互换近期价格处于高位或创高。",
+          "why": "大规模AI基建举债让投资者更关注现金流和信用风险；对冲价格变化不等于实际违约、融资失败或公司治理变动，具体市场报价未独立核实。",
+          "sources": [
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+            }
+          ],
+          "sourceNote": "北京时间12月28日01:00报道。",
+          "publishedAt": "2026-12-28T01:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-28-13",
+          "category": "AI人物发言",
+          "title": "Varun Mohan称Antigravity远程智能体部署扩至所有用户",
+          "what": "Google Antigravity负责人Varun Mohan在X宣布远程Agent直接部署应用扩展至所有Antigravity用户；官方文档中，符合条件的Starter个人账户可免费部署最多10个应用、使用Cloud Run域名且无需信用卡。",
+          "why": "让开发流程覆盖从写代码到部署；实际账户资格、额度及功能到达仍以官方产品为准。",
+          "sources": [
+            {
+              "name": "Varun Mohan本人X",
+              "url": "https://x.com/_mohansolo/status/2136898716070227969"
+            },
+            {
+              "name": "Antigravity官方文档",
+              "url": "https://antigravity.google/docs/apps/"
+            }
+          ],
+          "sourceNote": "北京时间12月27日02:55本人发帖。",
+          "publishedAt": "2026-12-27T02:55:30+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-28-14",
+          "category": "AI人物发言",
+          "title": "Logan Kilpatrick预告AI Studio扩展第三方编程智能体部署",
+          "what": "Google AI Studio负责人Logan Kilpatrick在X预告Codex、Claude Code和OpenCode等将可直接免费部署AI Studio应用，目前属早期测试。",
+          "why": "第三方开发智能体如果接入统一部署入口，将降低工具切换成本；发言不是已全面上线或所有账号永久免费承诺。",
+          "sources": [
+            {
+              "name": "Logan Kilpatrick本人X",
+              "url": "https://x.com/OfficialLoganK/status/2137237622418530322"
+            }
+          ],
+          "sourceNote": "北京时间12月28日01:22本人发帖。",
+          "publishedAt": "2026-12-28T01:22:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-28-15",
+          "category": "AI人物发言",
+          "title": "Musk公布Grok 4.8候选内部评测截图，称仍在改进",
+          "what": "Elon Musk回应Tim Sweeney并展示旧内部评测图：1.8T候选为56.8分、第6，另称500B Baby Grok即将推出、图中46.7分、第13。图表为未完成测试区间中点，与47个公开模型比较。",
+          "why": "这是本人公布的预发布内部评估，尚非Artificial Analysis正式榜单；没有确认正式版本、完整独立测试和发布时间，不能等同Grok 4.8发布。",
+          "sources": [
+            {
+              "name": "Elon Musk本人X（候选）",
+              "url": "https://x.com/elonmusk/status/2137052839180681674"
+            },
+            {
+              "name": "Elon Musk本人X（Baby）",
+              "url": "https://x.com/elonmusk/status/2137056991436538192"
+            },
+            {
+              "name": "TestingCatalog",
+              "url": "https://www.testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch/"
+            }
+          ],
+          "sourceNote": "北京时间12月27日13:07、13:24发帖；延续此前Grok候选训练话题。",
+          "publishedAt": "2026-12-27T13:07:00+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [],
+      "images": [],
+      "note": "本期15条已核实（含3条AI圈人物发言）；已扫描主要模型企业、监管及芯片企业官方渠道、可靠媒体与社交原帖。未发现NVIDIA新的CEO或董事会重大变动正式披露；SEC动态列表获取有限。Facebook未能独立核实新的原帖；未将旧闻和网传Gemini 4 Neon 2预测评分列为新事实。本期未纳入符合窗口、具备可核验新进展的存疑条目。新闻为来源归因，不构成投资建议。"
+    },
     {
       "id": "2026-12-27",
       "date": "2026-12-27",
