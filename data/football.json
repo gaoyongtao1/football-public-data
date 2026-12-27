@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27 18:20",
+  "updatedAt": "2026-12-28 05:51",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-27",
   "plans": [
@@ -3612,9 +3612,12 @@
           "away": "诺丁汉森林",
           "pick": "让负",
           "odds": 1.74,
-          "score": null,
+          "score": [
+            2,
+            0
+          ],
           "kickoff": "2026-12-28 00:30",
-          "source": "",
+          "source": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
           "handicap": -1,
           "finishedAt": null
         },
@@ -3624,9 +3627,12 @@
           "away": "阿森纳",
           "pick": "客胜",
           "odds": 1.21,
-          "score": null,
+          "score": [
+            1,
+            1
+          ],
           "kickoff": "2026-12-28 03:00",
-          "source": "",
+          "source": "https://www.sofascore.com/news/crystal-palace-1-1-arsenal-disasis-late-header-earns-palace-a-point",
           "handicap": null,
           "finishedAt": null
         }
@@ -3646,9 +3652,12 @@
           "away": "阿森纳",
           "pick": "客胜",
           "odds": 1.21,
-          "score": null,
+          "score": [
+            1,
+            1
+          ],
           "kickoff": "2026-12-28 03:00",
-          "source": "",
+          "source": "https://www.sofascore.com/news/crystal-palace-1-1-arsenal-disasis-late-header-earns-palace-a-point",
           "handicap": null,
           "finishedAt": null
         },
