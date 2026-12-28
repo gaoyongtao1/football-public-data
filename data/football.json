@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28 18:18",
+  "updatedAt": "2026-12-28 18:52",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-27",
   "plans": [
@@ -3667,9 +3667,12 @@
           "away": "麦克阿瑟FC",
           "pick": "主胜",
           "odds": 1.67,
-          "score": null,
+          "score": [
+            1,
+            1
+          ],
           "kickoff": "2026-12-28 16:00",
-          "source": "",
+          "source": "https://www.sofascore.com/football/match/macarthur-fc-sydney-fc/wucsHIYc",
           "handicap": null,
           "finishedAt": null
         }
