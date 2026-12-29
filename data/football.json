@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30 05:49",
+  "updatedAt": "2026-12-30 06:49",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-29",
   "plans": [
@@ -3732,9 +3732,12 @@
           "away": "查尔顿",
           "pick": "主胜",
           "odds": 1.4,
-          "score": null,
+          "score": [
+            1,
+            0
+          ],
           "kickoff": "2026-12-30 03:45",
-          "source": "",
+          "source": "https://www.skysports.com/football/news/13621971/norwich-1-0-charlton-anthony-musaba-scores-in-narrow-canaries-win",
           "handicap": null,
           "finishedAt": null
         },
@@ -3744,9 +3747,12 @@
           "away": "曼城",
           "pick": "客胜",
           "odds": 1.4,
-          "score": null,
+          "score": [
+            0,
+            0
+          ],
           "kickoff": "2026-12-30 04:15",
-          "source": "",
+          "source": "https://www.mancity.com/news/mens/everton-v-city-29-december-2026-63934169",
           "handicap": null,
           "finishedAt": null
         }
