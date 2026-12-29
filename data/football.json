@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28 18:52",
+  "updatedAt": "2026-12-29 18:19",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-27",
+  "coverageEnd": "2026-12-29",
   "plans": [
     {
       "id": "20261102-0",
@@ -3673,6 +3673,74 @@
           ],
           "kickoff": "2026-12-28 16:00",
           "source": "https://www.sofascore.com/football/match/macarthur-fc-sydney-fc/wucsHIYc",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261229-0",
+      "date": "2026-12-29",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-29 18:17–18:19，竞彩猫与500彩票网分场国内固定奖金互证；体彩官方页面未能获取，官方奖金更新时间、终端可售及正式首发未核实。周二002记录16:54，周二006记录11:04。",
+      "note": "组合1.9592；雷克瑟姆近三个联赛主场全胜，布莱克本12月五场仅1分且坎特韦尔停赛，风险为主队进攻伤病及低比分平局。米堡主场8胜3平，博尔顿近6轮5胜、客场11轮17分，米堡近两轮仅进1球。预计12月30日04:00及05:45结束，实际可能变化；与备选不共用比赛。",
+      "legs": [
+        {
+          "number": "周二002",
+          "home": "雷克瑟姆",
+          "away": "布莱克本",
+          "pick": "主胜",
+          "odds": 1.58,
+          "score": null,
+          "kickoff": "2026-12-30 02:00",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周二006",
+          "home": "米德尔斯堡",
+          "away": "博尔顿",
+          "pick": "主胜",
+          "odds": 1.24,
+          "score": null,
+          "kickoff": "2026-12-30 03:45",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261229-1",
+      "date": "2026-12-29",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-29 18:17–18:19，竞彩猫与500彩票网分场国内固定奖金互证；体彩官方页面未能获取，官方奖金更新时间、终端可售及正式首发未核实。周二007记录11:04，周二014记录17:15。",
+      "note": "组合1.9600；诺维奇联赛12场不败，风险为近5轮4平、换帅、伤病及查尔顿上轮胜南安普敦。曼城联赛两连胜距榜首4分，埃弗顿7轮不胜，但曼城此前客场不稳，密集赛程及身体对抗存在平局风险。预计12月30日05:45及06:15结束，实际可能变化；与主推不共用比赛。",
+      "legs": [
+        {
+          "number": "周二007",
+          "home": "诺维奇",
+          "away": "查尔顿",
+          "pick": "主胜",
+          "odds": 1.4,
+          "score": null,
+          "kickoff": "2026-12-30 03:45",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周二014",
+          "home": "埃弗顿",
+          "away": "曼城",
+          "pick": "客胜",
+          "odds": 1.4,
+          "score": null,
+          "kickoff": "2026-12-30 04:15",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
