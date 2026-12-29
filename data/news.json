@@ -1,8 +1,546 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-28T07:59:33+08:00",
+  "updatedAt": "2026-12-29 08:01",
   "issues": [
+    {
+      "id": "2026-12-29",
+      "date": "2026-12-29",
+      "title": "AI圈新闻早报｜2026年12月29日",
+      "summary": "今日最值得关注：我国人工智能法草案进入全国人大常委会初次审议，Kimi K3.2 Flash开放API、摩尔线程披露旗舰GPU及十万卡集群方案，技术应用提速的同时安全和治理要求更加具体。",
+      "note": "时间均为北京时间。已确认条目指公布、报道或发言确实发生在统计窗口内；厂商自测、人物判断、诉讼指控及未证实报道不等同于独立验证事实。NVIDIA等主要企业的治理事项已作专项扫查，未发现本期可确认的NVIDIA CEO或董事会重大变动。",
+      "windowStart": "2026-12-28T00:00:00+08:00",
+      "windowEnd": "2026-12-29T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-29-01",
+          "category": "政策监管",
+          "title": "我国人工智能法草案提请初次审议，共六章81条",
+          "what": "12月28日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议，涉及技术发展、应用推广、全生命周期安全风险防治、分类分级治理、关键人工智能的特别规定、国际合作与法律责任。",
+          "why": "这是人工智能领域基础性、综合性立法的重要新节点；草案尚未通过或生效，不能把拟议规定当成现行法，也不能据报道推定具体监管阈值。",
+          "sources": [
+            {
+              "name": "新华社",
+              "url": "https://www1.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html"
+            },
+            {
+              "name": "数字中国建设官方网站",
+              "url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261228_5409280.htm"
+            }
+          ],
+          "sourceNote": "12月28日上午，初次审议。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-02",
+          "category": "大模型/API",
+          "title": "Kimi K3.2 Flash正式开放API，支持百万Token上下文",
+          "what": "Kimi宣布K3.2 Flash API开放，支持100万Token上下文及原生图片、视频输入，提供五档推理强度；人民币每百万Token输入2元、输出8元、缓存命中输入0.04元，国际站对应0.30、1.20、0.006美元。",
+          "why": "这是12月22日应用上线后的新进展，使高频文档处理、批量推理、并行智能体任务可通过API接入；价格不代表任务总成本，也未确认权重开放。",
+          "sources": [
+            {
+              "name": "Kimi官方X",
+              "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682"
+            },
+            {
+              "name": "Kimi API文档",
+              "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart"
+            },
+            {
+              "name": "IT之家（人民币价格）",
+              "url": "https://m.ithome.com/html/1048778.htm"
+            }
+          ],
+          "sourceNote": "12月28日21:51中文渠道公布，29日00:03官方X确认。",
+          "publishedAt": "2026-12-29T00:03:20+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-03",
+          "category": "硬件算力",
+          "title": "摩尔线程披露四款GPU新品及十万卡集群方案",
+          "what": "摩尔线程自愿性公告称拟在MUSA开发者大会发布旗舰计算GPU MTT S6000、推理GPU MTT T1000及两款显卡MTT S180、MTT X500；十万卡级集群方案技术层面拟支持十万亿级参数模型训练。",
+          "why": "国产GPU由单卡向集群体系扩展，但披露的是拟发布产品及技术方案，仍待商业化验证，相关产品尚未形成销售收入。",
+          "sources": [
+            {
+              "name": "公司公告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
+            },
+            {
+              "name": "每日经济新闻",
+              "url": "https://www.nbd.com.cn/articles/2026-12-28/4689611.html"
+            }
+          ],
+          "sourceNote": "12月28日盘后披露，公告落款12月29日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-04",
+          "category": "AI安全/隐私",
+          "title": "Anthropic停用Claude Desktop部分账户设备检查试验",
+          "what": "Anthropic技术人员Addy Osmani确认，Claude Desktop曾对部分账户试验设备检查以识别账户农场与转售行为，称未读取聊天，已停止测试；独立开发者核实20.3155.2版移除了相关组件。",
+          "why": "反滥用不能替代透明的数据收集说明；外围分析显示组件可生成136字段报告，但并不等于每个用户均传输了这些字段，受影响账户数和保留期未披露。",
+          "sources": [
+            {
+              "name": "Addy Osmani本人X",
+              "url": "https://x.com/addyosmani/status/2137276318526148657"
+            },
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+            }
+          ],
+          "sourceNote": "12月28日03:55本人回应；随后媒体核验新版。",
+          "publishedAt": "2026-12-28T03:55:57+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-05",
+          "category": "芯片监管",
+          "title": "新加坡正式起诉Megaspeed，涉及576台含NVIDIA芯片的服务器",
+          "what": "新加坡警方通报Megaspeed International被控两项涉嫌串谋非法转移犯罪所得服务器罪名，涉及576台含NVIDIA芯片的服务器、价值约1.6184亿美元；该案迄今共5人、7家公司被起诉。",
+          "why": "此前仅预告拟起诉，本期进入正式程序；这是对涉案贸易主体的指控，不是判决，也不意味着NVIDIA公司或其管理层被起诉。",
+          "sources": [
+            {
+              "name": "新加坡警察部队",
+              "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/singapore-prosecutors-say-they-have-informed-megaspeed-intent-press-charges-2026-12-28/"
+            }
+          ],
+          "sourceNote": "12月28日10:20警方正式公告。",
+          "publishedAt": "2026-12-28T10:20:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "category": "半导体监管",
+          "title": "美国公布拟将长鑫存储CXMT移出1260H名单的通知",
+          "what": "美国国防部副部长签署决定，将长鑫存储从2026年6月公布的1260H中国军事企业名单中移除；通知于美国当地12月28日08:45提交公开预览，计划12月29日正式刊登。",
+          "why": "这是依据8月18日联邦上诉法院裁决作出的具体名单调整，对中国DRAM产业具有意义；允许未来基于补充依据重新列名，也不会自动取消其他出口管制或采购限制。",
+          "sources": [
+            {
+              "name": "美国联邦公报公开预览",
+              "url": "https://public-inspection.federalregister.gov/2026-26493.pdf"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/"
+            }
+          ],
+          "sourceNote": "12月28日21:45北京时间公开预览；正式刊登原定美国当地12月29日。",
+          "publishedAt": "2026-12-28T21:45:00+08:00",
+          "timeStatus": "confirmed",
+          "id": "2026-12-29-06"
+        },
+        {
+          "id": "2026-12-29-07",
+          "category": "AI治理/诉讼",
+          "title": "美国AI安全诉讼披露研究人员证词，OpenAI与Anthropic回应",
+          "what": "Reuters根据罗得岛州等四州检察长12月16日发布的诉讼材料，报道七名现任或前研究人员就安全流程与产品上线压力提交宣誓陈述；OpenAI与Anthropic向媒体否认相关指控，Meta拒绝评论。",
+          "why": "本期新增的是媒体对材料的深入报道及公司回应，并非新提起诉讼；诉讼寻求更严格的独立安全审查，证词中的指控尚未获法院认定，Reuters也未能独立核实。",
+          "sources": [
+            {
+              "name": "罗得岛州总检察长诉讼专页",
+              "url": "https://riag.ri.gov/ai"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/"
+            }
+          ],
+          "sourceNote": "12月29日01:07 Reuters报道及新回应；诉讼材料12月16日已公开。",
+          "publishedAt": "2026-12-29T01:07:20+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-08",
+          "category": "AI安全",
+          "title": "Mistral确认此前安全事件影响少量Vibe沙箱",
+          "what": "Mistral确认11月发生的安全事件涉及少量Vibe Code及Vibe Work沙箱，已通知受影响客户、停用相关环境并吊销有关凭证；部分外泄数据的具体范围仍未披露。",
+          "why": "智能体沙箱包含代码与环境凭证，事件凸显企业需核查隔离、密钥轮换及最小权限；这是本期披露进展，并非本期新发生的攻击。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
+            },
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+            }
+          ],
+          "sourceNote": "12月28日07:58 Reuters报道。",
+          "publishedAt": "2026-12-28T07:58:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-09",
+          "category": "政策/产品",
+          "title": "韩国政府回应免费AI for All服务报错，公布后续研发目标",
+          "what": "韩国总统室12月28日简报表示正全力修复本土免费AI服务的用户报错，Kakao、SK Telecom、KT三个联盟推进技术研发，计划2027年上半年启动前沿研发，年底追赶中国开放权重模型。",
+          "why": "国家级普惠AI不能只看模型排名，服务稳定度与可用性同样重要；追赶是政府设定的目标，尚非已验证成果。",
+          "sources": [
+            {
+              "name": "韩国总统室",
+              "url": "https://www.president.go.kr/briefings/t0v4idHE"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/"
+            }
+          ],
+          "sourceNote": "12月28日15:15 Reuters报道官方简报。",
+          "publishedAt": "2026-12-28T15:15:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-10",
+          "category": "具身智能",
+          "title": "腾讯混元发布Hypa具身智能体研究框架",
+          "what": "腾讯公布Hunyuan Physical Agent（Hypa），复用已有Coding Agent运行框架，通过五类接口连接物理环境；Hy4-Hypa在RoboDojo-Sim与RoboTwin 2.0仿真测试中表现提升。",
+          "why": "尝试将通用智能体运行机制延伸到机器人感知、规划和动作执行；结果来自仿真，真实机器人验证与框架进一步开放仍是计划。",
+          "sources": [
+            {
+              "name": "腾讯混元研究",
+              "url": "https://hy.tencent.com/research/hypa?langVersion=zh"
+            }
+          ],
+          "sourceNote": "12月28日研究公布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-11",
+          "category": "具身智能/开放权重",
+          "title": "原力灵机开放5B具身模型DM1-Flash",
+          "what": "Dexmal发布5B参数DM1-Flash及推理代码，采用Apache 2.0许可，兼顾显式推理与快速动作；厂商披露推理模式下178项任务、534次真机零样本试验中成功336次（62.92%）。",
+          "why": "真实任务覆盖与推理速度值得观察，但实验结果受具体任务与平台影响，不能推断所有机器人泛化或超过全部其他模型。",
+          "sources": [
+            {
+              "name": "Dexmal官方X",
+              "url": "https://x.com/Dexmal_AI/status/2137473187172773952"
+            },
+            {
+              "name": "Dexmal GitHub",
+              "url": "https://github.com/dexmal/opendm"
+            },
+            {
+              "name": "Hugging Face模型页",
+              "url": "https://huggingface.co/Dexmal/DM1-Flash"
+            }
+          ],
+          "sourceNote": "12月28日发布，厂商自测。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-12",
+          "category": "开放权重/文档",
+          "title": "蚂蚁数科开放DT-OCR-1.0权重和代码",
+          "what": "DT-OCR-1.0采用0.8B识别模型与版面解析模型组成的处理链路，可识别文字、公式及表格；厂商报告OmniDocBench v1.6得97.83、Real5得94.07，单A800并发160时4.09页/秒。",
+          "why": "此前已推出工具，本期开放模型与代码；两项评测分数不是通用准确率，跨页表格拼接和图表问答仍不支持。",
+          "sources": [
+            {
+              "name": "蚂蚁数科GitHub",
+              "url": "https://github.com/ant-research/DT-OCR"
+            },
+            {
+              "name": "Hugging Face",
+              "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0"
+            }
+          ],
+          "sourceNote": "12月28日开放权重及代码，厂商评测。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-13",
+          "category": "开放权重/视频",
+          "title": "Sand AI开放MAGI-2基础视频模型权重",
+          "what": "Sand AI开放MAGI-2基础版权重及推理代码，约482B总参数、27B激活参数，支持文生视频、图生视频及参考生成与音视频同步，基础版支持540p/720p、25或12.5帧/秒。",
+          "why": "本次开放不同于先前产品发布；非商业用途可免费使用，营利机构内部评估也需书面许可，不属于自由商用开源。",
+          "sources": [
+            {
+              "name": "Sand AI GitHub",
+              "url": "https://github.com/SandAI-org/MAGI-2"
+            },
+            {
+              "name": "Hugging Face",
+              "url": "https://huggingface.co/sand-ai/MAGI-2"
+            }
+          ],
+          "sourceNote": "12月29日00:00左右，官方发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-14",
+          "category": "多模态/开放权重",
+          "title": "蚂蚁inclusionAI更新Duo v1.2，新增蒸馏和量化版",
+          "what": "Duo v1.2更新基础权重并加入四步蒸馏及FP8量化版本，用于双工实时音视频对话，研发者展示持续约3小时的会话演示，改善发言交替与视觉问题响应。",
+          "why": "面向持续交互的成本和延迟优化是亮点；演示并非独立稳定性验证，下一代Duo 2.0仍未发布。",
+          "sources": [
+            {
+              "name": "inclusionAI官方X",
+              "url": "https://x.com/TheInclusionAI/status/2137550386437476480"
+            },
+            {
+              "name": "Duo GitHub",
+              "url": "https://github.com/inclusionAI/Duo"
+            },
+            {
+              "name": "Hugging Face蒸馏版",
+              "url": "https://huggingface.co/inclusionAI/Duo-1.2-distill"
+            }
+          ],
+          "sourceNote": "12月28日22:05官方X发布。",
+          "publishedAt": "2026-12-28T22:05:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "category": "模型优化",
+          "title": "图灵量子发布QuSlim 1.0模型压缩软件",
+          "what": "图灵量子宣布发布QuSlim 1.0，将量子优化与量子机器学习方法引入模型压缩过程；厂商称GLM-5.3从约7530亿参数减少约1836亿（24.38%），8并发长输入测试估算百万输出Token的GPU成本降低约20%。",
+          "why": "在既有GPU资源条件下降低推理成本值得关注，但该比例为特定模型、并发和计价假设下的厂商估算，不能外推所有场景，亦非量子硬件已普遍加速大模型的证明。",
+          "sources": [
+            {
+              "name": "证券时报（图灵量子消息）",
+              "url": "https://www.stcn.com/article/detail/4398879.html"
+            },
+            {
+              "name": "IT之家（公司测试数据）",
+              "url": "https://m.ithome.com/html/1048766.htm"
+            }
+          ],
+          "sourceNote": "12月28日产品公布，厂商测试及估算。",
+          "publishedAt": null,
+          "timeStatus": "confirmed",
+          "id": "2026-12-29-15"
+        },
+        {
+          "category": "推理优化",
+          "title": "Reflection披露Beam 1.0量化部署细节：百万上下文可用四块B300",
+          "what": "Reflection发布Beam 1.0最新推理工程详解，501B总参数模型的FP8、NVFP4权重分别约469、274 GiB，相比BF16的934 GiB，可在4块而非8块NVIDIA B300 GPU上部署完整百万Token上下文。",
+          "why": "公司在22项基准上报告两种量化版的中位分数相对BF16分别为99.93%和98.98%；这是新公开的部署技术与数据，非新模型发布，实际吞吐量取决于并发、上下文及推理后端。",
+          "sources": [
+            {
+              "name": "Reflection官方技术博客",
+              "url": "https://reflection.ai/blog/beam-inference-efficiency"
+            },
+            {
+              "name": "Beam模型卡",
+              "url": "https://reflection.ai/beam-model-card"
+            }
+          ],
+          "sourceNote": "12月28日官方技术文章，厂商测试。",
+          "publishedAt": null,
+          "timeStatus": "confirmed",
+          "id": "2026-12-29-16"
+        },
+        {
+          "id": "2026-12-29-17",
+          "category": "AI编程",
+          "title": "Qwen Code v0.33.1更新本地Codex接入与隔离工作区",
+          "what": "Qwen Code正式发布v0.33.1，Web Shell支持在Qwen聊天界面调用本地Codex并流式展示进度，多隔离工作区共享本地worker，增加Hosted Plan模式及CLI加密备份恢复。",
+          "why": "编程智能体开始联通聊天入口、执行环境与工作区，用户应区分本地执行权限和云端计划模式。",
+          "sources": [
+            {
+              "name": "Qwen Code GitHub发布日志",
+              "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1"
+            }
+          ],
+          "sourceNote": "12月28日11:28正式版本。",
+          "publishedAt": "2026-12-28T11:28:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-18",
+          "category": "智能体/开源",
+          "title": "Hermes Agent v1.1.2加入版本历史和自动任务建议",
+          "what": "Nous Research发布Hermes Agent v1.1.2，包含343项合并请求；桌面端增加文件版本比较和恢复、跨机器群聊，试验性重复任务定时建议仅对部分新装且同意共享指标的用户开放。",
+          "why": "可恢复的文件历史与可控的自动任务建议有助长期代理执行；定时建议需用户允许后才保存，并非向全部用户自动开启。",
+          "sources": [
+            {
+              "name": "Nous Research GitHub发布日志",
+              "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2"
+            }
+          ],
+          "sourceNote": "12月28日10:40稳定版，三项CI失败获豁免。",
+          "publishedAt": "2026-12-28T10:40:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-19",
+          "category": "算力服务",
+          "title": "Zettabyte推出自助GPU云，支持按时使用H100",
+          "what": "Zettabyte宣布开放自助AI云服务，H100可按小时使用，H100、H200、B300可按至少一个月预留，从单卡扩展至整节点，并提供网页CLI和AI编程智能体接入。",
+          "why": "中小团队无需先签大额长期合同即可启动训练与推理；厂商称H100价格低于市场均值逾10%，实际费率随容量变化。",
+          "sources": [
+            {
+              "name": "Zettabyte公开新闻稿",
+              "url": "https://www.prnewswire.com/apac/news-releases/zettabyte-launches-self-service-ai-cloud-for-llm-training-and-inference-302975169.html"
+            }
+          ],
+          "sourceNote": "12月28日22:00发布。",
+          "publishedAt": "2026-12-28T22:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-20",
+          "category": "融资/国产算力",
+          "title": "微珩启元完成两轮数亿元融资，推进云端推理芯片量产",
+          "what": "华兴资本旗下华兴证券披露，已协助杭州微珩启元完成Pre-A及Pre-A+轮融资，合计数亿元人民币；资金将用于“扶光”平台蔡伦C100、刘徽L200系列云端AI推理芯片量产及整机、超节点研发。",
+          "why": "近存计算架构试图减少大模型推理数据搬运开销；融资是已披露进展，两款新芯片量产和相关性能仍需后续验证。",
+          "sources": [
+            {
+              "name": "证券时报（华兴资本消息）",
+              "url": "https://www.stcn.com/article/detail/4398976.html"
+            },
+            {
+              "name": "智通财经（公告）",
+              "url": "https://cn.investing.com/news/stock-market-news/article-3729386"
+            }
+          ],
+          "sourceNote": "12月28日披露，融资总额为约数。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-21",
+          "category": "融资并购",
+          "title": "IndraMind收购Graphext相关技术资产",
+          "what": "IndraMind宣布达成收购Graphext相关资产的协议，涵盖Graphext、Datoflow、Datocat、Achent四款软件及其知识产权，用于智能体与数据分析业务。",
+          "why": "企业智能体的竞争正在扩展到数据治理和可分析工作流；交易金额未披露，也不应理解为收购整家公司。",
+          "sources": [
+            {
+              "name": "Indra Group官网",
+              "url": "https://www.indragroup.com/en/news/indramind-acquires-graphexts-assets-to-expand-its-capabilities-in-terms-of-agentic-ai-and-advanced-data-analytics"
+            }
+          ],
+          "sourceNote": "12月28日官方公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-22",
+          "category": "企业人事",
+          "title": "新石器宣布郎咸朋出任技术合伙人",
+          "what": "新石器宣布曾负责理想汽车智能驾驶的郎咸朋出任技术合伙人，负责技术战略与研发体系；现任CTO朱帆继续负责自动驾驶部门。",
+          "why": "人才流动反映智能驾驶与无人配送技术链的交叉；企业推进L4及百万台规模的说法属于目标，不是已量产数字。",
+          "sources": [
+            {
+              "name": "IT之家（公司消息）",
+              "url": "https://www.ithome.com/1/048/419.htm"
+            }
+          ],
+          "sourceNote": "12月28日公开宣布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-23",
+          "category": "AI人物发言",
+          "title": "Elon Musk称Grok 1.8T达到领先芯片设计表现",
+          "what": "xAI创始人Elon Musk在X称，Grok 1.8T候选模型在真实芯片设计中达到或超过公开可用的前沿模型。",
+          "why": "这是对特定工程能力的新增主张，不是独立测试结论；未给出任务集、可核验分数或公开模型版本。",
+          "sources": [
+            {
+              "name": "Elon Musk本人X",
+              "url": "https://x.com/elonmusk/status/2137253348294434837"
+            }
+          ],
+          "sourceNote": "12月28日02:24发言；本人主张，尚缺第三方验证。",
+          "publishedAt": "2026-12-28T02:24:41+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-29-24",
+          "category": "AI人物发言",
+          "title": "David Sacks再谈开放权重与AI监管的争议",
+          "what": "前美国白宫AI与加密事务负责人、PCAST联席主席David Sacks在X批评Anthropic有关内部模型与智能体监管的立场，认为开放权重政策应受到不同对待。",
+          "why": "反映监管路径和开放生态之间仍有争论；其对公司及风险的评价属于个人观点，不是新的监管认定。",
+          "sources": [
+            {
+              "name": "David Sacks本人X",
+              "url": "https://x.com/DavidSacks/status/2137275693809676505"
+            }
+          ],
+          "sourceNote": "12月28日03:53本人发言。",
+          "publishedAt": "2026-12-28T03:53:28+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-29-25",
+          "category": "热门消息｜未证实",
+          "title": "FT称OpenAI第四季度收入低于内部目标",
+          "what": "《Financial Times》援引知情人士称，OpenAI在夏季达到约500亿美元年化收入后增长放缓，第四季度未及内部目标，并拟2027年上半年IPO；部分投资者对1.25万亿美元融资估值提出质疑。",
+          "why": "反映模型服务的收入与算力资本开支受到密切审视；年化收入并非实际年度收入，季度数字、融资估值和IPO日期均未获官方确证。",
+          "sources": [
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a"
+            }
+          ],
+          "sourceNote": "12月28日13:00，媒体援引匿名知情人士，财务与计划尚未证实。",
+          "publishedAt": "2026-12-28T13:00:11+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-29-26",
+          "category": "热门消息｜未证实",
+          "title": "Reuters称三家中国大型银行拟增加2027年网络安全预算",
+          "what": "Reuters援引知情人士称，工行、农行、建行拟将2027年网络安全预算增加约10%至15%，并扩展抵御未来量子计算威胁的密码技术试点。",
+          "why": "AI带来的安全和密码迁移问题可能拉动金融科技支出，但银行及监管方没有确认这些预算，不能把媒体所述计划当作已发生支出。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/"
+            }
+          ],
+          "sourceNote": "12月28日报道，匿名来源，计划待核。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-29-27",
+          "category": "热门消息｜未证实",
+          "title": "媒体称NVIDIA近期调整芯片测试团队",
+          "what": "Business Insider援引匿名消息及公开职业资料称，NVIDIA本月较早宣布芯片测试团队重组，Liang Xue担任总监并领导产品开发工程团队。",
+          "why": "这可能反映复杂GPU设计带来的测试组织变化；目前未找到公司官方确认或CEO、董事会任免公告，重组具体发生日期亦不明。",
+          "sources": [
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12"
+            }
+          ],
+          "sourceNote": "12月28日18:00报道；事件日期及官方确认均存疑。",
+          "publishedAt": "2026-12-28T18:00:01+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-29-28",
+          "category": "热门消息｜未证实",
+          "title": "Reuters称意大利欧盟AI超级工厂投标审议遇阻",
+          "what": "Reuters援引两名知情人士称，Telecom Italia（TIM）取消原定12月29日审议欧盟AI超级工厂投标的董事会会议，相关投标提交截止为12月30日。",
+          "why": "意大利此前有意竞逐欧盟规划中的大型AI算力设施，取消会议可能影响投标，但尚未证实政府放弃投标或项目正式取消。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-2026-12-28/"
+            }
+          ],
+          "sourceNote": "12月29日01:13，匿名知情人士消息；未获官方确认。",
+          "publishedAt": "2026-12-29T01:13:25+08:00",
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": []
+    },
     {
       "id": "2026-12-28",
       "date": "2026-12-28",
