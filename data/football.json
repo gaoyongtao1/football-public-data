@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29 18:19",
+  "updatedAt": "2026-12-30 05:49",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-29",
   "plans": [
@@ -3692,9 +3692,12 @@
           "away": "布莱克本",
           "pick": "主胜",
           "odds": 1.58,
-          "score": null,
+          "score": [
+            0,
+            1
+          ],
           "kickoff": "2026-12-30 02:00",
-          "source": "",
+          "source": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/report/8383712953330341232",
           "handicap": null,
           "finishedAt": null
         },
@@ -3704,9 +3707,12 @@
           "away": "博尔顿",
           "pick": "主胜",
           "odds": 1.24,
-          "score": null,
+          "score": [
+            3,
+            2
+          ],
           "kickoff": "2026-12-30 03:45",
-          "source": "",
+          "source": "https://www.skysports.com/football/middlesbrough-vs-bolton-wanderers/7306843215778844232",
           "handicap": null,
           "finishedAt": null
         }
