@@ -1,8 +1,626 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-29 08:01",
+  "updatedAt": "2026-12-30 08:00",
   "issues": [
+    {
+      "id": "2026-12-30",
+      "date": "2026-12-30",
+      "title": "AI圈新闻早报｜2026年12月30日",
+      "summary": "今日最值得关注：Google披露两款Gemini 4模型代码遭窃，OpenAI完整BSD猜想形式化证明获MIT独立机器核验，摩尔线程正式发布新一代GPU；AI安全治理与基础模型能力同步迎来重要进展。",
+      "windowStart": "2026-12-29T00:00:00+08:00",
+      "windowEnd": "2026-12-30T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-30-01",
+          "category": "安全与治理",
+          "title": "Google披露两款Gemini 4模型代码遭窃，尚未确认权重是否外泄",
+          "what": "Alphabet披露，12月24日至25日独立云测试环境遭入侵，Gemini 4 Hydrogen与Carbon部分版本的代码副本被复制；Google称已阻断访问，暂未发现模型被篡改、内部人员参与、客户/用户/训练数据未经授权访问或其他模型（包括未发布下一代）被访问，产品正常运行。",
+          "why": "前沿模型实验室的知识产权、测试环境隔离与身份权限管理受到直接考验；代码范围尚未披露，不能把代码外泄直接等同于模型权重外泄。",
+          "sources": [
+            {
+              "name": "Google官方博客",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+            },
+            {
+              "name": "Alphabet SEC 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+            },
+            {
+              "name": "SEC受理记录",
+              "url": "https://www.sec.gov/Archives/edgar/data/1652044/0001652044-26-000091-index.html"
+            }
+          ],
+          "sourceNote": "12月29日Google公告；Alphabet向SEC提交8-K，受理时间北京时间22:24:27。",
+          "publishedAt": "2026-12-29T22:24:27+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-02",
+          "category": "科研突破",
+          "title": "OpenAI完整BSD猜想形式化证明：MIT数学家报告88项检查全部通过",
+          "what": "MIT数学家Andrew V. Sutherland更新独立核验结果：针对OpenAI提出的11个Lean挑战，每项8次检查共88次全部通过，其中2项基于公开提交，另外9项应用作者提供的两个补丁后通过，原提交的Lean内核曾因内存不足无法完成检查。",
+          "why": "这是此前报道的形式化研究的重要增量，说明指定形式陈述通过独立机器核验；但形式化挑战与论文及数学原命题是否完全对应仍需数学界审查，不能宣称最终公认解决。",
+          "sources": [
+            {
+              "name": "MIT Andrew Sutherland核验原文",
+              "url": "https://math.mit.edu/~drew/full-bsd/"
+            },
+            {
+              "name": "OpenAI math公开提交",
+              "url": "https://github.com/openai/math/commit/0364b3e06d1c"
+            }
+          ],
+          "sourceNote": "MIT核验页面12月29日14:46更新（北京时间）。",
+          "publishedAt": "2026-12-29T14:46:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-03",
+          "category": "芯片与算力",
+          "title": "摩尔线程MUSA大会正式发布MTT S6000与T1000",
+          "what": "12月29日大会实际发布新一代旗舰GPU MTT S6000、C256超节点、推理GPU T1000、C32节点、96GB显存全功能显卡S180及MUSA 6；厂商称S6000支持FP4至FP64，AI算力相对S5000提升至3倍，同配置SGX6000H训练性能达前代5倍，32张T1000的C32节点提供28 PFLOPS算力与6TB统一编址显存。",
+          "why": "国产训练、推理与软硬件生态同时升级；公司性能口径仍需外部实测，十万卡集群为技术方案并非已部署规模。",
+          "sources": [
+            {
+              "name": "新华社经济参考报",
+              "url": "https://www.jjckb.cn/20261229/84c88cb7b0da4a4aa091f7db34e1ae8d/c.html"
+            },
+            {
+              "name": "上市公司公告",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
+            }
+          ],
+          "sourceNote": "12月29日大会现场报道，前一日发布的是计划，此次为实际发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-04",
+          "category": "政策",
+          "title": "上海发布“模塑申城2.0”实施方案，2028年目标产业超8500亿元",
+          "what": "上海市政府公布智能经济发展方案，到2028年重点领域智能体应用普及率目标85%，形成100个以上标志性智能原生产品和服务、推动2万台具身智能机器人实景应用、孵化3000家以上AI相关创新企业，AI产业规模目标超过8500亿元。",
+          "why": "政策从支持模型建设转向算力、数据、智能体渗透和机器人场景落地的产业链协同；各数字为规划目标，不是现有成果。",
+          "sources": [
+            {
+              "name": "上海市人民政府方案",
+              "url": "https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html"
+            },
+            {
+              "name": "上海市政府政策解读",
+              "url": "https://www.shanghai.gov.cn/wzjd/20261229/64ffb7e418e64ab888e4de1234fb1db2.html"
+            }
+          ],
+          "sourceNote": "12月29日市政府公布方案和解读。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-05",
+          "category": "融资",
+          "title": "蚂蚁灵波Robbyant完成60亿元人民币A轮融资",
+          "what": "公司确认完成60亿元A轮交割，20余家战略和财务投资者参与，蚂蚁集团跟投；资金主要用于具身原生基础模型研发与商业部署。",
+          "why": "机器人企业融资正向通用具身模型、数据和实际交付能力集中；60亿元是融资规模，不是公司估值。",
+          "sources": [
+            {
+              "name": "新华财经（公司确认）",
+              "url": "https://www.cnfin.com/gs-lb/detail/20261229/4515233_1.html"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/"
+            }
+          ],
+          "sourceNote": "12月29日公司公告，Reuters北京时间10:04:34报道。",
+          "publishedAt": "2026-12-29T10:04:34+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-06",
+          "category": "政策监管",
+          "title": "美国众院安排五大AI公司CEO听证，参院另发六人邀请",
+          "what": "美国众院能源与商务委员会候任主席Frank Pallone宣布2027年2月9日听证，Dario Amodei、Sundar Pichai、Mark Zuckerberg、Sam Altman、Elon Musk预计出席；参院HELP委员会候任主席Bernie Sanders另邀请这五位及Satya Nadella讨论就业、教育、儿童与医疗等问题。",
+          "why": "新一届国会将AI安全与社会影响列入监管议程；众院听证安排不代表法案已经通过，参院邀请亦不等于确认出席日期。",
+          "sources": [
+            {
+              "name": "众院能源与商务委员会",
+              "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+            },
+            {
+              "name": "Bernie Sanders参议院官网",
+              "url": "https://www.sanders.senate.gov/press-releases/news-sanders-calls-on-ai-ceos-to-testify-before-help-committee/"
+            }
+          ],
+          "sourceNote": "12月29日当地两项官方公告；众院公告无具体小时。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-07",
+          "category": "开源模型",
+          "title": "面壁MiniCPM-o 5.5正式开放35B-A3B全双工多模态模型",
+          "what": "OpenBMB继12月23日开放API后，12月29日按Apache 2.0开放模型权重、代码和部署指南，支持持续视听、语音输出、推理与工具调用交错运行；官方在M4 iPad特定优化方案中报告内存从42.4降至7.58GiB、P95决策延迟从2.28降至0.88秒。",
+          "why": "端侧实时助手更有机会在交互尚未结束时执行操作；优化数据属于厂商指定设备与设置，不能推广至所有设备。",
+          "sources": [
+            {
+              "name": "OpenBMB GitHub",
+              "url": "https://github.com/OpenBMB/MiniCPM-o"
+            },
+            {
+              "name": "官方技术说明",
+              "url": "https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/minicpm_o5dot5_en.md"
+            },
+            {
+              "name": "Hugging Face模型卡",
+              "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+            }
+          ],
+          "sourceNote": "12月29日官方GitHub及Hugging Face更新；具体上线小时未核定。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-08",
+          "category": "隐私与安全",
+          "title": "Anthropic扩大说明反欺诈试验：iOS、Android亦曾参与",
+          "what": "Anthropic更新帮助中心，称12月15日至27日的桌面试验覆盖不到10%的个人账户，排除Team、Enterprise、API及终端Claude Code；移动端也有类似试验并已停用，正删除相关试验数据（法律要求保留的有限情形除外）。公司称未读取聊天、文档或输入，承认曾收集设备标识、硬件、系统和网络设置且代码范围过宽。",
+          "why": "昨日已追踪桌面扫描停用，今天新披露移动端范围、账户口径和数据处置；不能把厂商声明等同独立审计。",
+          "sources": [
+            {
+              "name": "Anthropic帮助中心",
+              "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+            }
+          ],
+          "sourceNote": "12月29日Anthropic官方帮助中心更新；移动端冗余代码清理由后续更新处理。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-09",
+          "category": "开发工具",
+          "title": "OpenAI Codex Cloud新增iPhone/iPad应用交互预览",
+          "what": "官方开发者社区发布新功能，符合Codex Cloud权限的Plus、Pro、Business用户可在移动端或桌面描述iOS应用、在聊天旁进行交互预览与迭代，不必先配置本地Xcode；需要原生签名、实机安装时仍需Mac和Xcode。",
+          "why": "移动端从审阅生成代码拓展至可体验原型；云端预览不是直接将应用发布至App Store。",
+          "sources": [
+            {
+              "name": "OpenAI开发者社区",
+              "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446"
+            },
+            {
+              "name": "Codex Cloud帮助文档",
+              "url": "https://help-lb.openai.com/en/articles/20001545-using-codex-cloud"
+            }
+          ],
+          "sourceNote": "官方开发者社区12月28日20:16 UTC，即北京时间12月29日04:16。",
+          "publishedAt": "2026-12-29T04:16:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-10",
+          "category": "产品应用",
+          "title": "OpenAI示范ChatGPT与Codex生成3D世界音景",
+          "what": "OpenAI开发者博客12月29日介绍GPT-6.3 Astra结合音频模型，在ChatGPT和Codex中生成并分层组织立体声环境音、音效、对白及原创音乐，并借助音频理解试听迭代；示例展示实时3D场景随位置变化动态调整声场。",
+          "why": "这把3D应用构建从视觉与代码延伸至声音资产协作，尤其适用于互动内容和教学场景原型；官方文章未提供单独音频模型名称、价格或普遍开放范围。",
+          "sources": [
+            {
+              "name": "OpenAI Developers技术博客",
+              "url": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better"
+            }
+          ],
+          "sourceNote": "12月29日官方技术文章；描述功能及示范而非确认全新独立模型发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-11",
+          "category": "产品应用",
+          "title": "腾讯元宝团队个人AI助手“小元”上线安卓渠道",
+          "what": "12月29日小元进入华为、小米、vivo等安卓应用商店，此前iOS版已于12月25日上架；当前仍需邀请码，面向出行、生活服务、办公提醒、记忆及屏幕共享，涉及下单或拨号等操作需用户确认。",
+          "why": "国内消费级智能体竞争开始覆盖持续记忆与跨应用行动，但邀请码和权限确认仍是使用边界。",
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/362.htm"
+            },
+            {
+              "name": "App Store开发者说明",
+              "url": "https://apps.apple.com/cn/app/%E5%B0%8F%E5%85%83-%E4%BD%A0%E7%9A%84%E4%B8%AA%E4%BA%BAai/id6826061699"
+            }
+          ],
+          "sourceNote": "12月29日安卓渠道上线报道；App Store开发者说明为功能背景。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-12",
+          "category": "社交热点追踪",
+          "title": "DeepSeek同日三次出现性能下降，均已恢复",
+          "what": "官方状态页记录12月29日北京时间15:25—15:59、16:41—17:09及19:54—20:35三段异常，官方分别列示约34、28、40分钟，涉及对话服务及不同V4系列API；三次均标记已解决，未披露具体受影响用户量或请求失败比例。",
+          "why": "真实服务可用性是模型能力之外的部署指标；第三方热榜12月29日20:45采样也收录DeepSeek故障相关话题，但榜单仅是该次采样，不代表全网热度。",
+          "sources": [
+            {
+              "name": "DeepSeek状态页（首次）",
+              "url": "https://status.deepseek.com/incidents/7449614145160"
+            },
+            {
+              "name": "第二次",
+              "url": "https://status.deepseek.com/incidents/7449690973320"
+            },
+            {
+              "name": "第三次",
+              "url": "https://status.deepseek.com/incidents/7450284270117"
+            },
+            {
+              "name": "第三方热榜存档",
+              "url": "https://explain.nul-een.com/?post=4871"
+            }
+          ],
+          "sourceNote": "DeepSeek官方状态页12月29日三项事件；第三方热榜20:45北京时间。",
+          "publishedAt": "2026-12-29T15:25:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-13",
+          "category": "产业与算力",
+          "title": "联想万全签约酒泉混合词元工厂",
+          "what": "联想与甘肃酒泉市签署合作协议，规划建设万卡级异构算力集群、年产词元超千万亿，提出年度绿电消费100%覆盖、PUE控制在1.10以内、相较常规水平词元吞吐量提升5倍和综合成本下降7成等建设目标。",
+          "why": "算力投资开始与当地绿电资源和按词元计量的服务模式深度结合；上述规模、能效与成本均为规划口径，尚非实际运行测量。",
+          "sources": [
+            {
+              "name": "新华财经",
+              "url": "https://www.cnfin.com/gs-lb/detail/20261229/4515505_1.html"
+            },
+            {
+              "name": "联想合作伙伴网活动",
+              "url": "https://tongxiang.lenovo.com.cn/activity"
+            }
+          ],
+          "sourceNote": "12月29日签约发布活动，联想合作伙伴网记录北京时间08:00—10:00。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-14",
+          "category": "具身智能",
+          "title": "京东宣布在宿迁落地六大全球运营中心",
+          "what": "京东CEO许冉在成果发布会上宣布落地智能体全球运控中心，同步启用机器人、无人车、无人机运控中心并与已有客服、培训中心协同；未来5年计划采购300万台机器人、100万台无人车、10万架无人机并布局80余个机器人产业基地。",
+          "why": "实体AI从单机研发走向远程调度、维护、培训和真实场景数据运营；采购数量属于企业未来规划，不是已部署数量。",
+          "sources": [
+            {
+              "name": "新浪科技现场报道",
+              "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfurpq1899489.shtml"
+            },
+            {
+              "name": "凤凰网现场报道",
+              "url": "https://news.ifeng.com/c/8zFb3OedJxu"
+            }
+          ],
+          "sourceNote": "12月29日下午现场公开讲话及报道。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-15",
+          "category": "具身智能",
+          "title": "智平方发布AlphaBrain 2.0技术报告，探索小时级机器人记忆",
+          "what": "智平方12月29日介绍AlphaBrain 2.0，技术报告提出固定大小状态记忆SynapMem及运行不确定性监测，团队报告LIBERO成功率98.3%、AlphaBot 2真机任务平均77.50%；企业称开源模型，但直接权重和代码下载状态未独立核实。",
+          "why": "研究重点是长任务记忆与安全控制，指标属于论文团队测试；不能据此推断所有机器人通用或已规模化商用。",
+          "sources": [
+            {
+              "name": "作者预印本",
+              "url": "https://arxiv.org/abs/2612.45040"
+            },
+            {
+              "name": "第一财经",
+              "url": "https://www.yicai.com/brief/103511597.html"
+            }
+          ],
+          "sourceNote": "12月29日企业发布报道，技术预印本已公开；模型权重开放状态待核。",
+          "publishedAt": "2026-12-29T14:36:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-16",
+          "category": "具身智能",
+          "title": "智元发布NORA超拟人机器人概念版",
+          "what": "智元29日发布NORA（诺拉）概念版，身高174厘米、体重49千克，厂商称全身103个自由度、可呈现30余种微表情，搭载WITA-Omni等模型，面向文娱和零售；商用版预计2027年推出，未公布售价。",
+          "why": "具身智能进一步探索表情、语言和服务场景的交互能力；概念机演示不代表量产、可靠性或商业化能力已验证。",
+          "sources": [
+            {
+              "name": "新京报",
+              "url": "https://www.bjnews.com.cn/detail/1798533818129714.html"
+            },
+            {
+              "name": "证券时报",
+              "url": "https://egs.stcn.com/news/detail/2378848.html"
+            }
+          ],
+          "sourceNote": "12月29日14:30发布活动；参数为厂商披露。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-17",
+          "category": "开源模型",
+          "title": "蚂蚁LLaDA3.0-Live更新全双工语音模型",
+          "what": "inclusionAI于12月29日更新模型文件、README及公开项目资料，Thinker采用7.9B MoE、激活1.3B，支持中英文边听边说、打断及后台委派任务；团队报告Conversational Dynamics 94.3/100、平均打断600毫秒、恢复990毫秒。",
+          "why": "语音模型开始兼顾实时自然交流和代理执行；指标为团队自报，不等于所有真实网络和设备的端到端表现。",
+          "sources": [
+            {
+              "name": "Hugging Face提交记录",
+              "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live/commits/main"
+            },
+            {
+              "name": "GitHub项目",
+              "url": "https://github.com/inclusionAI/LLaDA3.0-Live"
+            },
+            {
+              "name": "技术论文",
+              "url": "https://arxiv.org/abs/2612.44721"
+            }
+          ],
+          "sourceNote": "初始权重12月28日22:35北京时间，早于本期；本次模型文件提交12月29日16:30。",
+          "publishedAt": "2026-12-29T16:30:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-18",
+          "category": "开源工具",
+          "title": "Microsoft发布Agensh v1.6，多代理协作扩展至非编码任务",
+          "what": "Microsoft的Agensh v1.6新增面向任意任务的技能支持，Claude Code、Codex、Copilot等可组织代理团队处理报告、数据分析及编程，实时查看任务进展、动态调整代理与共享可更正上下文；新增Terminal-Bench及Terminal-Bench-Science评测任务。",
+          "why": "协作框架从并行编码转向通用工作流，仍需衡量协调成本、权限与成果验收；此次发布未公布新的跑分。",
+          "sources": [
+            {
+              "name": "Microsoft Agensh v1.6",
+              "url": "https://github.com/microsoft/Agensh/releases/tag/v1.6"
+            }
+          ],
+          "sourceNote": "GitHub release 12月29日22:29北京时间。",
+          "publishedAt": "2026-12-29T22:29:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-19",
+          "category": "开发工具",
+          "title": "智谱ZCode 4.2.3更新工作流与多模态工具结果",
+          "what": "智谱ZCode 12月29日发布4.2.3，支持通过/workflow启用工作流、远程及WSL会话操作撤销与重做，改进截图小字识别输入，并让第三方工具返回的图片直接展示给AI，而不只提供文件路径。",
+          "why": "代理桌面端改进减少了跨设备工作和多模态工具结果的交互损耗；本次为客户端迭代，不是GLM新旗舰发布。",
+          "sources": [
+            {
+              "name": "ZCode官方更新日志",
+              "url": "https://zcode.z.ai/cn/changelog"
+            }
+          ],
+          "sourceNote": "12月29日官方版本记录，无准确发布小时。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-20",
+          "category": "金融监管",
+          "title": "英国FCA调查：12%受访成年人愿让AI代理投资而不逐笔批准",
+          "what": "英国金融行为监管局发布667名成年人的调查：假设有100英镑投资，12%愿让AI代理不经逐笔批准进行交易；18至24岁受访者30%曾用个人AI代理，全体16%。FCA提醒控制账户权限、了解允许代理自行采取的行动及保护条件。",
+          "why": "代理执行金融操作提升便利性的同时扩大授权和责任风险；调查是受访者态度，不代表实际资金交易或监管许可。",
+          "sources": [
+            {
+              "name": "FCA官方调查",
+              "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+            }
+          ],
+          "sourceNote": "12月29日FCA官方网站首次发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-21",
+          "category": "网络安全",
+          "title": "公安部刑侦局提示银企直联面临AI安全风险",
+          "what": "公安部刑侦局12月29日发布警示，指出已有多家机构银企直联端口被入侵、企业资金遭盗，提醒加强接入权限和支付审批、检查异常情况并保留日志、及时报案。",
+          "why": "银行和企业间的自动化连接已成为重点防护对象，AI能力越强，独立交易授权和人工复核越重要。",
+          "sources": [
+            {
+              "name": "公安部刑侦局警示全文转载",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34810358"
+            }
+          ],
+          "sourceNote": "12月29日下午公安部刑侦局公众号警示，澎湃转载官方全文。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-22",
+          "category": "产品应用",
+          "title": "韩国Kakao启动KakaoTalk内置AI助手Hearts小规模内测",
+          "what": "Kakao宣布29日下午向提前报名且被选中的少量用户逐步开放Hearts，计划2027年上半年正式推出；内测支持通过语音或文字调用KakaoTalk常用功能，包括消息、日程及经确认的转账等，更广泛的网页代理功能计划之后推出。",
+          "why": "与中国个人助手产品类似，韩国平台在聊天生态内试验行动型AI；此为封闭测试，不是广泛公开可用。",
+          "sources": [
+            {
+              "name": "Kakao Hearts官方入口",
+              "url": "https://hearts.kakao.com/"
+            },
+            {
+              "name": "韩国Asia Business Daily",
+              "url": "https://view.asiae.co.kr/en/article/science/2026122909075381884"
+            }
+          ],
+          "sourceNote": "12月29日韩国当地实际启动封闭内测。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-23",
+          "category": "产业并购",
+          "title": "Wolters Kluwer完成临床决策平台AgileMD收购",
+          "what": "Wolters Kluwer Health当地12月29日宣布收购AgileMD完成交割，将临床决策工具与UpToDate Expert AI的临床工作流结合；此前11月13日已宣布协议，本次未披露交易金额。",
+          "why": "医疗AI的竞争从独立问答扩展至医疗机构现有工作流与决策支持；完成收购并不意味着所有整合功能已可用。",
+          "sources": [
+            {
+              "name": "Wolters Kluwer新闻室",
+              "url": "https://www.wolterskluwer.com/en/news/wolters-kluwer-completes-acquisition-of-clinical-decision-support-platform-agilemd"
+            }
+          ],
+          "sourceNote": "12月29日Wolters Kluwer官网公告。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-24",
+          "category": "算力企业治理",
+          "title": "澳大利亚NEXTDC拒绝两大数据中心投资方的资产换股提案",
+          "what": "NEXTDC董事会一致拒绝Goodman Group与Digital Realty合资方Ackland提出的资产换股及两个董事席位方案；Ackland相关持股约19.9%，NEXTDC估算提案可能使其达到24%至30%，但认为其他股东未获控制权溢价。",
+          "why": "数据中心资源并购涉及资产估值、治理权限与控制权溢价；董事会表示愿评估向全体股东支付适当溢价的提案，当前交易没有达成。",
+          "sources": [
+            {
+              "name": "ASX公司公告",
+              "url": "https://announcements.asx.com.au/asxpdf/20261229/pdf/0789k41r18zx96.pdf"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/australias-nextdc-rebuffs-goodman-digital-realty-proposal-tells-them-pay-up-2026-12-28/"
+            }
+          ],
+          "sourceNote": "澳交所12月29日官方披露，Reuters北京时间06:23:15报道。",
+          "publishedAt": "2026-12-29T06:23:15+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-25",
+          "category": "公司治理",
+          "title": "NVIDIA CEO黄仁勋新披露93.3万股无偿赠与，职务未变",
+          "what": "NVIDIA CEO黄仁勋的Form 4披露，12月22日信托无偿赠与共933,000股，包含622,000股赠予基金会及311,000股赠予捐赠者建议基金；披露仍列其为总裁、CEO及董事。",
+          "why": "在NVIDIA治理持续受关注背景下，应区分股份赠与和出售套现、职务变更；本期未核实新的CEO任免或董事会重大改组。",
+          "sources": [
+            {
+              "name": "SEC Form 4",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000017/xslF345X06/wk-form4_1798494380.xml"
+            }
+          ],
+          "sourceNote": "SEC申报受理12月29日05:46:23北京时间。",
+          "publishedAt": "2026-12-29T05:46:23+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-26",
+          "category": "AI人物发言",
+          "title": "Elon Musk确认Grok 4.8仅在SpaceX、Tesla及可信伙伴中测试",
+          "what": "xAI创办人Elon Musk在X回应有关Grok 4.8即将公开发布的预测，明确目前仅在SpaceX、Tesla和可信合作伙伴中开展beta测试，没有给出公开上线日期、API定价或模型卡。",
+          "why": "已核实的是测试范围，不是正式发布；预测市场赔率与非公开性能传闻不能代替外部评测。",
+          "sources": [
+            {
+              "name": "Elon Musk X原帖",
+              "url": "https://x.com/elonmusk/status/2137710054447194571"
+            },
+            {
+              "name": "原帖存档",
+              "url": "https://elonmuskarchive.org/posts/2137710054447194571"
+            }
+          ],
+          "sourceNote": "本人X原帖北京时间12月29日08:39:28（由帖文ID时间换算）。",
+          "publishedAt": "2026-12-29T08:39:28+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-27",
+          "category": "AI人物发言",
+          "title": "Microsoft AI CEO Mustafa Suleyman发布2027年AI十五项预测",
+          "what": "Mustafa Suleyman在X发文预测2027年底AI能力可能远超个人，2027年8月可自动完成多数基于电脑的知识工作任务，头部三家实验室训练用电容量至少达3—4GW量级，并呼吁通过国际合作降低前沿AI风险。",
+          "why": "这些是发言者对模型能力、算力分化及治理的个人预测，不是Microsoft产品承诺或已证实的就业变化。",
+          "sources": [
+            {
+              "name": "Mustafa Suleyman X原文",
+              "url": "https://x.com/mustafasuleyman/status/2137942334503370810"
+            },
+            {
+              "name": "长文镜像",
+              "url": "https://www.techtwitter.com/articles/15-predictions-for-ai-in-2027-2137942334503370810"
+            }
+          ],
+          "sourceNote": "本人X长文北京时间12月30日00:02:28（帖文ID时间换算）。",
+          "publishedAt": "2026-12-30T00:02:28+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-30-28",
+          "category": "AI人物发言",
+          "title": "Meta首席AI官Alexandr Wang回应夏季闭门发言引发的争议",
+          "what": "《纽约时报》12月29日据录音报道Alexandr Wang在今年夏季私人聚会上讨论AI替代人类工作与创业的极端情景；Wang在本期向Reuters回应，称摘录脱离上下文，自己受邀探索假设性、具争议情景，并认为AI风险可以缓解。",
+          "why": "新增可确认的新闻是录音报道与本人回应，绝非夏季发言本期新作；其讨论不等于Meta正式裁员或产品政策。",
+          "sources": [
+            {
+              "name": "纽约时报原报道",
+              "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"
+            },
+            {
+              "name": "Reuters报道与本人回应",
+              "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/"
+            }
+          ],
+          "sourceNote": "12月29日当地媒体公开录音报道并刊载本人回应；原闭门发言发生在窗口之外。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-30-29",
+          "category": "市场传闻",
+          "title": "未证实｜Reuters称Google拟把2027年芯片产量拉近NVIDIA，Meta或租Crux AI TPU",
+          "what": "Reuters援引知情人士称Google预计2027年晶圆代工芯片产量接近NVIDIA，并称Meta近期同意租用Google与Blackstone合资Crux AI的大部分2027年TPU容量；Google及Crux拒绝评论、NVIDIA和Meta未回应，TSMC不评论传闻或单独客户。",
+          "why": "若属实，将体现芯片买方增加替代方案与算力采购议价空间；不能将产量计划写为实际出货，也不能把匿名访谈推导成NVIDIA领导层变化。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
+            }
+          ],
+          "sourceNote": "Reuters北京时间12月30日01:03:52发布；多项核心商业计划尚缺企业正式确认。",
+          "publishedAt": "2026-12-30T01:03:52+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-30-30",
+          "category": "政策跟踪",
+          "title": "存疑｜CXMT除名公告媒体称已正式刊登，正式公报未独立读回",
+          "what": "12月29日当地媒体称美国国防部依据1260H条款移除长鑫存储CXMT的通知已在《联邦公报》刊登；前期公开的官方PDF载明文件号2026-26493、预定刊登日期12月29日，并保留重新列名权利。",
+          "why": "这是昨日预公开决定的延续跟踪；正式刊登页未独立读回，不能把该事项解释为所有美国出口管制均取消。",
+          "sources": [
+            {
+              "name": "联邦公报预公开PDF",
+              "url": "https://public-inspection.federalregister.gov/2026-26493.pdf"
+            },
+            {
+              "name": "NarrowIT法律报道",
+              "url": "https://www.narrowit.com/news/pentagon-removes-cxmt-chinese-military-companies-list-without-prejudice-2026-12-29"
+            }
+          ],
+          "sourceNote": "官方预公开PDF已查；法律媒体北京时间12月30日01:06报道正式刊登，仍需核验正式公报。",
+          "publishedAt": "2026-12-30T01:06:00+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-30-31",
+          "category": "安全争议",
+          "title": "未证实｜研究人员称Amazon Health AI暴露内部信息，公司认为结果被夸大",
+          "what": "FT报道安全公司Rein声称在测试账户中发现Amazon Health AI暴露系统内部说明及潜在漏洞；Amazon回应测试结果夸大实际风险，称现有保护措施阻止用户数据泄露，并已修复相关问题。",
+          "why": "医疗智能体涉及高度敏感信息，测试指控有实际防护价值，但不能在没有独立证据时将内部信息暴露等同真实用户病历被盗。",
+          "sources": [
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b"
+            },
+            {
+              "name": "Quartz 12月29日报道",
+              "url": "https://qz.com/amazon-health-ai-assistant-researchers-code-patch-122926"
+            }
+          ],
+          "sourceNote": "12月28日当地报道、北京时间29日凌晨传播；具体技术范围和实际数据影响存在争议。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": [],
+      "note": "统计口径：以上为窗口内公开披露、发布及实质增量，来源时间不等于事件发生时间；企业测试、未来计划、个人观点与独立核验分列。已扫查主要模型、芯片企业新闻室、投资者关系与监管披露，以及X和微博、抖音第三方热榜等可访问的公开线索；未核实到OpenAI、Anthropic、Google、Meta、xAI、DeepSeek、阿里、字节、月之暗面、智谱在本窗口正式向公众新发通用旗舰模型或重大API价格变动。Grok 4.8仍为指定伙伴测试，未证实与存疑信息不计入确认条目。"
+    },
     {
       "id": "2026-12-29",
       "date": "2026-12-29",
