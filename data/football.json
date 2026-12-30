@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30 18:21",
+  "updatedAt": "2026-12-31 05:49",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-30",
   "plans": [
@@ -3806,9 +3806,12 @@
           "away": "布伦特福德",
           "pick": "客胜",
           "odds": 1.54,
-          "score": null,
+          "score": [
+            1,
+            3
+          ],
           "kickoff": "2026-12-31 03:30",
-          "source": "",
+          "source": "https://www.reuters.com/sports/soccer/arsenal-go-six-points-clear-with-win-fulham-man-utd-rise-2026-12-30/",
           "handicap": null,
           "finishedAt": null
         },
@@ -3818,9 +3821,12 @@
           "away": "阿森纳",
           "pick": "客胜",
           "odds": 1.32,
-          "score": null,
+          "score": [
+            1,
+            2
+          ],
           "kickoff": "2026-12-31 03:30",
-          "source": "",
+          "source": "https://www.reuters.com/sports/soccer/arsenal-go-six-points-clear-with-win-fulham-man-utd-rise-2026-12-30/",
           "handicap": null,
           "finishedAt": null
         }
