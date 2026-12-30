@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30 06:49",
+  "updatedAt": "2026-12-30 18:21",
   "timezone": "Asia/Shanghai",
-  "coverageEnd": "2026-12-29",
+  "coverageEnd": "2026-12-30",
   "plans": [
     {
       "id": "20261102-0",
@@ -3753,6 +3753,74 @@
           ],
           "kickoff": "2026-12-30 04:15",
           "source": "https://www.mancity.com/news/mens/everton-v-city-29-december-2026-63934169",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261230-0",
+      "date": "2026-12-30",
+      "label": "主推",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-30 18:16–18:18，竞彩猫与500彩票网国内第三方固定奖金交叉核验；官方奖金更新时间、实际终端销售状态及正式首发未核实。周三007记录15:43，周三008记录12:06。",
+      "note": "组合1.9880；维拉联赛13场不败、最近三轮零封，但利物浦客场进攻仍强，且维拉中场伤停，实际失利即不命中。伊普斯维奇联赛11轮不胜、近7轮5场未进球，切尔西上轮3:1考文垂但间隔约76小时、Joao Pedro膝伤待定及对手换帅。预计两场12月31日06:15结束，实际可能变化；与备选无重合。",
+      "legs": [
+        {
+          "number": "周三007",
+          "home": "阿斯顿维拉",
+          "away": "利物浦",
+          "pick": "让胜",
+          "odds": 1.4,
+          "score": null,
+          "kickoff": "2026-12-31 04:15",
+          "source": "",
+          "handicap": 1,
+          "finishedAt": null
+        },
+        {
+          "number": "周三008",
+          "home": "伊普斯维奇",
+          "away": "切尔西",
+          "pick": "客胜",
+          "odds": 1.42,
+          "score": null,
+          "kickoff": "2026-12-31 04:15",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "20261230-1",
+      "date": "2026-12-30",
+      "label": "备选",
+      "kind": "reference",
+      "snapshot": "北京时间2026-12-30 18:16–18:18，竞彩猫与500彩票网国内第三方固定奖金交叉核验；官方奖金更新时间、实际终端销售状态及正式首发未核实。周三003记录14:35，周三006记录13:48。",
+      "note": "组合2.0328；布伦特福德联赛7次零封，Kelleher解禁，但上轮0:0伊普斯维奇、Jensen伤缺，考文垂先领先的6次赢5次。阿森纳领跑，本季联赛只输1场，富勒姆近3轮未进球；阿森纳近7轮5平、近4个客场全平，Saka复出未确认。预计两场12月31日05:30结束，实际可能变化；与主推无重合。",
+      "legs": [
+        {
+          "number": "周三003",
+          "home": "考文垂",
+          "away": "布伦特福德",
+          "pick": "客胜",
+          "odds": 1.54,
+          "score": null,
+          "kickoff": "2026-12-31 03:30",
+          "source": "",
+          "handicap": null,
+          "finishedAt": null
+        },
+        {
+          "number": "周三006",
+          "home": "富勒姆",
+          "away": "阿森纳",
+          "pick": "客胜",
+          "odds": 1.32,
+          "score": null,
+          "kickoff": "2026-12-31 03:30",
+          "source": "",
           "handicap": null,
           "finishedAt": null
         }
