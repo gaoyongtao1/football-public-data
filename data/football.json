@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31 05:49",
+  "updatedAt": "2026-12-31 06:50",
   "timezone": "Asia/Shanghai",
   "coverageEnd": "2026-12-30",
   "plans": [
@@ -3772,9 +3772,12 @@
           "away": "利物浦",
           "pick": "让胜",
           "odds": 1.4,
-          "score": null,
+          "score": [
+            2,
+            5
+          ],
           "kickoff": "2026-12-31 04:15",
-          "source": "",
+          "source": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
           "handicap": 1,
           "finishedAt": null
         },
@@ -3784,9 +3787,12 @@
           "away": "切尔西",
           "pick": "客胜",
           "odds": 1.42,
-          "score": null,
+          "score": [
+            0,
+            4
+          ],
           "kickoff": "2026-12-31 04:15",
-          "source": "",
+          "source": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
           "handicap": null,
           "finishedAt": null
         }
