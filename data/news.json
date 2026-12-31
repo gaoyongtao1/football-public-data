@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-30 08:00",
+  "updatedAt": "2026-12-31 08:02",
   "issues": [
     {
       "id": "2026-12-30",
@@ -16106,6 +16106,716 @@
         }
       ],
       "images": []
+    },
+    {
+      "id": "2026-12-31",
+      "date": "2026-12-31",
+      "title": "AI圈新闻早报｜2026年12月31日",
+      "summary": "今日最值得关注：美国政府公布AI密码学风险的优先迁移清单，SK hynix计划采购65.3亿欧元光刻设备，Qwen语音和图像模型相继推出；基础设施扩张与AI安全治理同时推进。",
+      "windowStart": "2026-12-30T00:00:00+08:00",
+      "windowEnd": "2026-12-31T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2026-12-31-01",
+          "category": "政策与安全",
+          "title": "美国五部门公布后量子密码迁移优先清单，AI密码学警告进入实施阶段",
+          "what": "NIST等五部门12月30日发布联合声明，明确DSA、已弃用的Diffie-Hellman群及基于配对的密码算法应优先防护，并建议多数素域椭圆曲线方案加快向后量子密码标准迁移。",
+          "why": "这是12月2日美国政府警告的具体实施指引，影响长周期敏感数据和信任基础设施；声明未公开具体研究成果，也不意味着全部公钥加密已被破解。",
+          "sources": [
+            {
+              "name": "NIST联合声明",
+              "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"
+            }
+          ],
+          "sourceNote": "NIST公告12月30日；Reuters报道北京时间12月31日06:02:06。",
+          "publishedAt": "2026-12-31T06:02:06+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-02",
+          "category": "芯片与算力",
+          "title": "SK hynix拟斥65.3亿欧元采购ASML DUV光刻设备",
+          "what": "SK hynix提交监管公告，计划采购约65.3亿欧元、9.3135万亿韩元（约69亿美元）的ASML深紫外光刻设备，2027至2028年分批接收并支付，预计2028年末完成，金额约占其2025年底总资产5.3%。",
+          "why": "AI内存扩产需要持续投入上游制造设备；该订单为DUV而非EUV，付款、交付尚未全部发生，最终时间和金额可能改变。",
+          "sources": [
+            {
+              "name": "SK hynix SEC 6-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/"
+            }
+          ],
+          "sourceNote": "12月30日公司监管公告；Reuters北京时间16:11:23。",
+          "publishedAt": "2026-12-30T16:11:23+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-03",
+          "category": "模型与API",
+          "title": "阿里Qwen-Audio-4发布Live、TTS、ASR三款语音模型",
+          "what": "阿里云开放三款API：Live支持原生全双工语音与后台任务协同，可实时追加、修改或取消任务，价格低至每分钟0.18元；ASR支持153种语言、说话人区分和视觉上下文，TTS支持声音风格控制与克隆。 阿里称部分后训练在自研真武810芯片完成。",
+          "why": "语音助手从轮流问答走向边听边执行，便于接入实时服务；API开放不等于权重开源，语音榜单为特定任务评测。",
+          "sources": [
+            {
+              "name": "阿里云百炼更新日志",
+              "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/newly-released-models"
+            },
+            {
+              "name": "Alibaba Cloud英文文档",
+              "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/674.htm"
+            }
+          ],
+          "sourceNote": "官方模型上线记录12月30日，具体时刻未披露。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-04",
+          "category": "模型与API",
+          "title": "Qwen-Image-3.5支持10张参考图及RGBA透明图",
+          "what": "Qwen发布新一代图像模型，支持文生图、图生图、连续编辑、最多10张参考图及透明背景图；官方演示连续100多轮编辑的像素一致性；API输入每张0.008美元、输出1K每张0.012美元、2K每张0.024美元。",
+          "why": "多参考图和透明图可减少商品图、设计素材的手工合成环节；100轮一致性是厂商展示，不代表任意图像稳定且未开放权重。",
+          "sources": [
+            {
+              "name": "Qwen官方博客",
+              "url": "https://qwen.ai/blog?id=qwen-image-3.5"
+            },
+            {
+              "name": "Qwen Cloud更新日志",
+              "url": "https://docs.qwencloud.com/changelog/models"
+            },
+            {
+              "name": "Qwen官方X",
+              "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281"
+            }
+          ],
+          "sourceNote": "官方X北京时间12月30日16:05，价格以API计费文档为准。",
+          "publishedAt": "2026-12-30T16:05:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-05",
+          "category": "具身智能",
+          "title": "小米发布Xiaomi-Robotics-2，称双机20小时折叠3294个料箱",
+          "what": "小米公开新一代通用机器人基座模型，披露一套权重覆盖200多种未见环境任务、两台机器人在汽车厂20小时折叠3294个料箱，家庭任务连续超过25分钟，计划近期开放权重和API。",
+          "why": "机器人基座模型跨任务和较长时间运行开始有工程示例；目前数据为小米展示，不代表独立评测或已全面商业部署，权重尚未开放。",
+          "sources": [
+            {
+              "name": "小米机器人官网",
+              "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/986.htm"
+            }
+          ],
+          "sourceNote": "12月30日官方发布；雷军官微15:01披露厂内测试，18:18发布模型消息。",
+          "publishedAt": "2026-12-30T18:18:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-06",
+          "category": "模型与API",
+          "title": "Sand AI发布MAGI-2.5视频模型，京东云灵境同步接入",
+          "what": "MAGI-2.5国内公开使用，参考素材上限由20增至70（50张图、10段视频、10段音频，各有时长限制），1080p即时输出每秒0.5元、参考视频每秒0.3元，Batch输出每秒0.3元、输入参考视频每秒0.18元；京东云同日提供国产算力推理和API接入。",
+          "why": "多模态素材编排扩展电商、影视制作的可控性，计费维持原档；已开放使用不等于2.5权重开源，亦非全球首次可用。",
+          "sources": [
+            {
+              "name": "Sand AI官方定价",
+              "url": "https://platform.sandai.cn/docs/model-pricing/"
+            },
+            {
+              "name": "第一财经",
+              "url": "https://www.yicai.com/brief/103512971.html"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/695.htm"
+            }
+          ],
+          "sourceNote": "第一财经12月30日09:37报道京东云接入；公司称当天凌晨发布。",
+          "publishedAt": "2026-12-30T09:37:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "category": "政策与算力",
+          "title": "韩国批准前沿AI项目，2027年政府拟投入4.645万亿韩元",
+          "what": "韩国科学技术部长级会议12月30日审议通过前沿AI计划，拟于2027年投入4.645万亿韩元（其中4.625万亿用于前沿AI项目、200亿用于AGI项目），成立公私合资公司，私营持股至少70%，计划次年7月启动公司。",
+          "why": "相较此前披露总体战略，本期新增实施方案与联合体遴选要求，包括万张Vera Rubin GPU及2万亿参数级模型的能力规划；这些是规划、非已采购或训练完成。",
+          "sources": [
+            {
+              "name": "MLex转引科技部官方声明",
+              "url": "https://www.mlex.com/mlex/articles/2571347/south-korea-approves-project-to-develop-world-class-frontier-ai-models"
+            },
+            {
+              "name": "Korea Times",
+              "url": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer"
+            },
+            {
+              "name": "Herald Business",
+              "url": "https://biz.heraldcorp.com/article/10984517"
+            }
+          ],
+          "sourceNote": "12月30日会议通过；MLex转引政府声明北京时间15:00。",
+          "publishedAt": "2026-12-30T15:00:00+08:00",
+          "timeStatus": "confirmed",
+          "id": "2026-12-31-07"
+        },
+        {
+          "id": "2026-12-31-08",
+          "category": "模型与开源",
+          "title": "蚂蚁开放LLaDA3.0-Air-Preview视觉语言模型权重",
+          "what": "inclusionAI官方模型卡公布124B总参数、5.5B激活的MoE预览模型，MIT许可；同一模型结合块扩散起草与自回归验证，厂商自测相同BF16模型普通任务端到端加速3.27倍，智能体每模型步骤2.44倍。",
+          "why": "无需独立草稿模型的混合解码路线值得跟踪；智能体数据不含工具延迟，原生262144上下文、扩至近1M时多模态准确性未验证，实际部署需要多卡资源。",
+          "sources": [
+            {
+              "name": "inclusionAI Hugging Face模型卡",
+              "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+            }
+          ],
+          "sourceNote": "12月30日权重及部署说明可核对，具体首发钟点未确认。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "category": "模型与开源",
+          "title": "ByteDance上传DreamLite2端侧图像生成模型Base和Mobile权重",
+          "what": "字节团队在Hugging Face实际上传两套权重共5.88GB，去噪主干0.39B，Mobile四步生成1024px图像并支持最多4张参考图；作者在iPhone 17 Pro测试文生图1.926秒、单图编辑2.782秒、双参考3.685秒。",
+          "why": "端侧生成与编辑可降低传输和云推理需求；速度为作者特定设备测试，双参考任务并非3秒内，CC BY-NC 4.0许可不允许商业使用。",
+          "sources": [
+            {
+              "name": "ByteDance Hugging Face",
+              "url": "https://huggingface.co/ByteDance/DreamLite2"
+            },
+            {
+              "name": "权重提交记录",
+              "url": "https://huggingface.co/ByteDance/DreamLite2/commits/main"
+            },
+            {
+              "name": "项目页",
+              "url": "https://echrao.github.io/DreamLite2/"
+            }
+          ],
+          "sourceNote": "Hugging Face提交fbe01c4，北京时间12月30日21:32；论文较早，本期新增是实际权重。",
+          "publishedAt": "2026-12-30T21:32:00+08:00",
+          "timeStatus": "confirmed",
+          "id": "2026-12-31-09"
+        },
+        {
+          "category": "模型与开放权重",
+          "title": "蚂蚁GroovaMusic发布研究用Producer权重",
+          "what": "inclusionAI在Hugging Face上传GroovaMusic约12.4GB文件，发布根据文本风格与结构化歌词生成48kHz立体声的Producer组件，不含完整Composer及智能体编排组件。",
+          "why": "研究人员可检验连续声学表示的音乐生成架构；许可仅限非商业学术研究，禁止商用、生产及对外API，不应称为完整商业开源产品。",
+          "sources": [
+            {
+              "name": "inclusionAI模型卡",
+              "url": "https://huggingface.co/inclusionAI/GroovaMusic"
+            },
+            {
+              "name": "权重提交记录",
+              "url": "https://huggingface.co/inclusionAI/GroovaMusic/commits/main"
+            },
+            {
+              "name": "研究许可",
+              "url": "https://huggingface.co/inclusionAI/GroovaMusic/blob/main/LICENSE.txt"
+            }
+          ],
+          "sourceNote": "Hugging Face初始提交e8be8fe，北京时间12月30日23:47。",
+          "publishedAt": "2026-12-30T23:47:00+08:00",
+          "timeStatus": "confirmed",
+          "id": "2026-12-31-10"
+        },
+        {
+          "id": "2026-12-31-11",
+          "category": "监管与司法",
+          "title": "最高法知识产权法庭解读DABUS案：AI系统不能列为发明人",
+          "what": "最高法知识产权法庭12月30日发布裁判解读，说明AI系统不属于民事主体，不能成为专利法意义上的发明人；并未禁止人类利用AI辅助发明或说明AI生成内容。",
+          "why": "这为AI参与科研和发明的署名、权利归属划定边界；判决本身12月28日已公布，今日新增的是法院解读。",
+          "sources": [
+            {
+              "name": "最高法知产法庭裁判解读",
+              "url": "https://ipc.court.gov.cn/zh-cn/news/view-6410.html"
+            },
+            {
+              "name": "判决原文",
+              "url": "https://ipc.court.gov.cn/zh-cn/news/view-6386.html"
+            }
+          ],
+          "sourceNote": "法院解读北京时间12月30日16:38:23。",
+          "publishedAt": "2026-12-30T16:38:23+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-12",
+          "category": "产业与治理",
+          "title": "华为预计2026年销售收入逾1万亿元，2027年聚焦AI工厂",
+          "what": "华为轮值董事长徐直军发布2027年新年致辞，称2026年销售收入预计超过1万亿元，昇腾950开始规模化服务互联网与模型企业，2027年继续构筑AI工厂竞争力并聚焦算力基础设施。",
+          "why": "反映华为对算力产业的投入方向；万亿元为公司预计总销售收入，不是AI业务收入，也非经审计的年度业绩。",
+          "sources": [
+            {
+              "name": "华为新年致辞",
+              "url": "https://www.huawei.com/cn/special-release/new-year-message-2027"
+            }
+          ],
+          "sourceNote": "12月30日公司发布，具体时刻未披露。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-13",
+          "category": "科研与应用",
+          "title": "Kimi生命科学套件早期版本上线，连接10余个生物医学数据库",
+          "what": "月之暗面在Kimi Work及Web加入约20个科研Skills，连接10余个生物医学库，支持资料检索、组学分析、科研绘图等任务。",
+          "why": "科研智能体向专业数据库及可复用工作流延伸；这不等于自动完成真实实验，研究结论仍需专业复核。",
+          "sources": [
+            {
+              "name": "Kimi官方新闻",
+              "url": "https://www.kimi.com/news/open-model-for-science"
+            },
+            {
+              "name": "Kimi英文官方说明",
+              "url": "https://www.kimi.ai/news/open-model-for-science"
+            }
+          ],
+          "sourceNote": "12月30日公司公告，具体时刻未披露。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-14",
+          "category": "应用与产品",
+          "title": "豆包工作新增创作入口，支持批量商品图片和带货视频",
+          "what": "豆包工作12月30日上线创作功能，提供电商、社交媒体、品牌视觉模板，支持效果参考、平台语言选择、批量商品图和视频，以及作品库。",
+          "why": "把内容生产工具与已有协作工作区整合，便于小团队复用创作流程；本次是产品功能更新，非新基础模型发布。",
+          "sources": [
+            {
+              "name": "第一财经",
+              "url": "https://www.yicai.com/brief/103513175.html"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/595.htm"
+            }
+          ],
+          "sourceNote": "第一财经北京时间12月30日10:45。",
+          "publishedAt": "2026-12-30T10:45:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-15",
+          "category": "开源与算力",
+          "title": "vLLM-Omni新增Cloud TPU后端，支持四类图像和视频扩散模型",
+          "what": "Google及Inferact团队发布vllm-omni-torchtpu 0.34.0，支持TPU v7x Ironwood，FLUX、Qwen-Image、Wan、LTX-2无需改模型代码即可运行扩散阶段，单主机最高8设备；首次请求需按形状编译。",
+          "why": "推理框架进一步向非GPU硬件开放，有助于降低迁移成本；目前仍是首版，性能计量应区分预热与正常运行，不意味着所有多模态模型均支持。",
+          "sources": [
+            {
+              "name": "vLLM官方博客",
+              "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu"
+            },
+            {
+              "name": "GitHub代码",
+              "url": "https://github.com/vllm-project/vllm-omni-torchtpu"
+            }
+          ],
+          "sourceNote": "官方12月30日发布，具体小时未标明。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-16",
+          "category": "科研与评测",
+          "title": "RealCodeBench多轮编码评测：最高模型完整达标率22%",
+          "what": "预印本RealCodeBench基于100个真实贡献者与代理会话重建多轮评测，测试9个编码代理；作者报告最佳GPT-6.2 Sol最终均分88.81/100，但仅22%任务满足全部要求。",
+          "why": "多轮编辑中的约束遗漏、回归和过时状态会被一次性分数掩盖；22%只针对该测试，不代表全部现实任务成功率，尚需同行检验。",
+          "sources": [
+            {
+              "name": "arXiv预印本",
+              "url": "https://arxiv.org/abs/2612.46964"
+            }
+          ],
+          "sourceNote": "arXiv v1提交北京时间12月30日01:06:59。",
+          "publishedAt": "2026-12-30T01:06:59+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-17",
+          "category": "开源与开发工具",
+          "title": "Qwen Code 0.35.0升级工作区技能与多会话调度",
+          "what": "Qwen Code新版本新增受控、可审计和可回滚的工作区技能草稿安装，允许中断生成并插入队列消息，Web Shell加入默认关闭的实验性Swarm多会话调度、守护进程日志及空闲资源释放。",
+          "why": "长任务开发工具在提升并行性之余开始加强可控变更；实验功能尚不是默认稳定能力。",
+          "sources": [
+            {
+              "name": "GitHub v0.35.0发布",
+              "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0"
+            }
+          ],
+          "sourceNote": "GitHub发布时间北京时间12月30日13:02。",
+          "publishedAt": "2026-12-30T13:02:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-18",
+          "category": "政策与安全",
+          "title": "中国支付清算协会回应银企直联安全事件，督促机构排查",
+          "what": "中国支付清算协会向新华社回应，初步核实遭零星攻击的是与银行或支付机构直连的企业端财务系统，支付机构未接入企业和银行间的直连付款通道；将督促相关机构排查隐患、加强异常交易监测。",
+          "why": "相比此前公安部警示，本次明确了初步调查范围；不能推断全部银行或支付机构遭入侵，企业应重视财务系统安全与付款权限。",
+          "sources": [
+            {
+              "name": "新华社",
+              "url": "https://www3.xinhuanet.com/20261230/631a535505c641c585c10fcc10da0d67/c.html"
+            }
+          ],
+          "sourceNote": "新华社北京时间12月30日12:23:50。",
+          "publishedAt": "2026-12-30T12:23:50+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-19",
+          "category": "监管与金融",
+          "title": "韩国拟于2027年一季度分阶段试点金融AI智能体",
+          "what": "韩国金融委员会12月30日召开公私联合工作组会议，计划通过监管沙盒优先试点本人账户之间转账、付款日期调整及限额内一般消费付款，并研制支付协议、数据记录和安全验证标准。",
+          "why": "金融代理将逐步进入真实业务，但初期是受控试点，决策和支付执行分离、需要用户批准；并非开放无授权交易。",
+          "sources": [
+            {
+              "name": "韩国政府新闻发布",
+              "url": "https://www.korea.net/Government/Briefing-Room/Press-Releases/view?articleId=2020529&insttCode=A260302&type=N"
+            },
+            {
+              "name": "Asia Business Daily",
+              "url": "https://view.asiae.co.kr/en/article/2026123009595110617"
+            }
+          ],
+          "sourceNote": "韩国政府公告12月30日；正式试点计划2027年一季度。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-20",
+          "category": "融资与具身智能",
+          "title": "普渡机器人获约1.5亿美元新融资，投后估值超20亿美元",
+          "what": "Pudu Robotics公司宣布获得约1.5亿美元新融资，投后估值超过20亿美元，用于研发新的机器人、制造扩产、供应链及全球运营，并称累计出货超过15万台。",
+          "why": "商业服务机器人扩张仍需制造及渠道资金；估值不是收入，新一轮未披露投资方，区别于4月融资。",
+          "sources": [
+            {
+              "name": "Pudu Robotics公司新闻稿",
+              "url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html"
+            }
+          ],
+          "sourceNote": "公司新闻稿北京时间12月30日22:00。",
+          "publishedAt": "2026-12-30T22:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-21",
+          "category": "算力与融资",
+          "title": "Sharon AI签9.2亿美元GPU合同并宣布3.3亿美元融资",
+          "what": "公司称与未具名美国AI客户签4.75年、10.6MW协议，合同总值9.2亿美元、需25%预付；另签3.3亿美元战略融资协议，首期80MW澳洲Albury项目拟2027下半年就绪。",
+          "why": "算力收入合同和融资需分别计算；因BIS规则终止部分客户后，公司合同总值由11月16日的96亿美元降至89亿美元，并非净增长25亿美元或已收到全部资金。",
+          "sources": [
+            {
+              "name": "Sharon AI合同公告",
+              "url": "https://www.prnewswire.com/news-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years-302976349.html"
+            },
+            {
+              "name": "公司融资公告",
+              "url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html"
+            }
+          ],
+          "sourceNote": "两份公司公告北京时间12月30日20:00，融资计划2027年1月初交割。",
+          "publishedAt": "2026-12-30T20:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-22",
+          "category": "算力与政策",
+          "title": "欧盟AI Gigafactory招标收到四国五份联合体投标",
+          "what": "欧盟委员会发言人向Reuters确认德国、意大利、西班牙、葡萄牙提交五份AI巨型工厂工业联合体投标；报道引知情人士称Domyn领衔意大利竞标。",
+          "why": "在TIM撤销有关董事会后，意大利仍提交投标；欧盟目标建设7座、总投资超过300亿欧元，但投标不等于获批或建设完成，Domyn具体身份仍据媒体信源。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/"
+            },
+            {
+              "name": "EuroHPC官方招标",
+              "url": "https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en?prefLang=sv"
+            }
+          ],
+          "sourceNote": "Reuters北京时间12月31日04:32:55。",
+          "publishedAt": "2026-12-31T04:32:55+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-23",
+          "category": "融资与应用",
+          "title": "无人货运平台原子跳动完成Pre-A轮融资，累计融资过亿元",
+          "what": "36氪报道原子跳动完成Pre-A轮，千方科技、鼎晖VGC、九合创投、南山战新投资，累计融资突破亿元，资金用于无人货运运力调度、系统建设及市场拓展。",
+          "why": "企业尝试将自动驾驶运力做成可订阅的物流服务；过亿元是累计融资，并非本轮独立披露金额。",
+          "sources": [
+            {
+              "name": "36氪",
+              "url": "https://eu.36kr.com/zh/newsflashes/4134070231557636"
+            },
+            {
+              "name": "千方科技公告转引",
+              "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfynvs0408144.shtml"
+            }
+          ],
+          "sourceNote": "36氪北京时间12月30日10:04；千方科技确认战略投资。",
+          "publishedAt": "2026-12-30T10:04:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-24",
+          "category": "机器人与应用",
+          "title": "Deliverz.AI发布医院和园区物理运营智能体Quailo AI",
+          "what": "公司宣布Quailo AI初版，为医院和工业园区提供自然语言查询、运行分析和待人工批准的操作建议，可用于药品调度、延误及机器人状态查询。",
+          "why": "具身智能与运营软件结合开始从单机器人命令走向流程管理；公司所称以往9000次院内配送属于原平台，并非新智能体已完成的成果。",
+          "sources": [
+            {
+              "name": "Deliverz.AI官方稿",
+              "url": "https://www.globenewswire.com/news-release/2026/12/30/3428497/0/en/gix-internet-subsidiary-deliverz-ai-introduces-its-first-agentic-ai-for-physical-operations-in-hospitals-and-industrial-campuses.html"
+            }
+          ],
+          "sourceNote": "公司公告北京时间12月30日21:05。",
+          "publishedAt": "2026-12-30T21:05:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-25",
+          "category": "监管与算力",
+          "title": "印尼经济统筹部长称当地NVIDIA芯片不向外再出口",
+          "what": "印尼经济统筹部长Airlangga Hartarto表示当地数据中心的NVIDIA芯片用于国内需求、不向其他国家转售，并表示正筹备高性能计算硬件治理规定。",
+          "why": "在先进芯片流向受到监管关注的背景下，该表态显示当地政府政策方向；不是对所有企业交易的独立核查，也不代表具体法规已发布。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/indonesia-says-it-does-not-re-export-nvidia-chips-2026-12-30/"
+            }
+          ],
+          "sourceNote": "Reuters12月30日报道，具体源页时刻未确认。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-26",
+          "category": "科研与安全",
+          "title": "Redwood Research讨论训练知识产权泄露风险",
+          "what": "Redwood Research发表分析，区分模型权重与代码、数据管线、研究经验等知识产权，认为即便权重安全，后者泄露也可能缩短竞争者追赶时间；文章给出不同情景的估计。",
+          "why": "这是一项情景推演，不是对任何特定攻击者、确实失窃范围或现实追赶速度的验证，但说明实验室安全应覆盖研发流程而非只保护权重。",
+          "sources": [
+            {
+              "name": "Redwood Research原文",
+              "url": "https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the"
+            }
+          ],
+          "sourceNote": "12月30日文章，具体发布时间未标明。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "category": "监管与芯片",
+          "title": "前期存疑核实：长鑫存储移出美国1260H清单的正式公报可查",
+          "what": "本期从美国政府GovInfo的正式《联邦公报》第91卷247期核实，12月29日刊登的第2026-26493号通知确将ChangXin Memory Technologies移出1260H清单，依据8月18日相关上诉法院判决，并保留补充依据后重新列入的可能。",
+          "why": "这是前期仅能核实预发布稿的后续确认；不能理解为取消对其全部出口管制、联邦采购限制或其他部门措施。",
+          "sources": [
+            {
+              "name": "GovInfo正式联邦公报第86986页",
+              "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/FR-2026-12-29.pdf#page=192"
+            },
+            {
+              "name": "联邦公报预发布文件",
+              "url": "https://public-inspection.federalregister.gov/2026-26493.pdf"
+            }
+          ],
+          "sourceNote": "正式公报美国日期12月29日，具体发布小时未确认；本期更新的是正式刊载核验，并非12月30日新出台措施。",
+          "publishedAt": null,
+          "timeStatus": "confirmed",
+          "id": "2026-12-31-27"
+        },
+        {
+          "id": "2026-12-31-28",
+          "category": "AI人物发言",
+          "title": "何小鹏预测机器人利润可能在三至四年内超过汽车",
+          "what": "小鹏汽车CEO何小鹏接受TechCrunch采访，预计机器人业务利润未来三至四年可能超过汽车，并称IRON预期2027年1月启动量产，交付晚于量产。",
+          "why": "这是创始人的业务展望而非已实现的利润或订单，机器人量产业务还需验证成本、质量与需求。",
+          "sources": [
+            {
+              "name": "TechCrunch原始专访",
+              "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+            }
+          ],
+          "sourceNote": "采访报道于北京时间12月30日04:15。",
+          "publishedAt": "2026-12-30T04:15:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-29",
+          "category": "AI人物发言",
+          "title": "Musk回应Grok训练数据争议，称暂停Claude访问是其主动决定",
+          "what": "纽约时报12月30日报道SpaceX工程师被指用Claude生成内容训练Grok；Musk于X回应称暂停由他决定、争议数日内解决，Tesla上周签了长期使用协议，并称少量代码示例相对于130万亿token训练规模影响很小。",
+          "why": "应区分本人陈述与媒体匿名信源；发言不等于证实或否定训练数据指控，合同细节及是否违规尚未独立核实，Anthropic未立即回应。",
+          "sources": [
+            {
+              "name": "Musk本人X",
+              "url": "https://x.com/elonmusk/status/2138338069463912780"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+            }
+          ],
+          "sourceNote": "本人X北京时间12月31日02:14:58。",
+          "publishedAt": "2026-12-31T02:14:58+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2026-12-31-30",
+          "category": "AI人物发言",
+          "title": "Meta首席AI官Alexandr Wang就旧言论公开道歉",
+          "what": "Alexandr Wang在X公开承认去年夏季私人活动中的部分措辞不当并道歉，重申讨论属于假设性情境，摘录省略语境，称Meta专注个人赋能。",
+          "why": "本期增量为其本人公开道歉，不是旧录音内容本身；私人言论不等同于Meta现行公司政策。",
+          "sources": [
+            {
+              "name": "Alexandr Wang本人X",
+              "url": "https://x.com/alexandr_wang/status/2138041488231879045"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/meta-slur-apology-alexandr-wang-3f0b8c36c831a234ffcac6d7232b4bb6"
+            }
+          ],
+          "sourceNote": "本人X北京时间12月30日06:36:28；需与上一期此前回应区分。",
+          "publishedAt": "2026-12-30T06:36:28+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "category": "AI人物发言",
+          "title": "OpenAI Codex负责人Tibo称节日用量重置进入阶段性尾声",
+          "what": "Thibault Sottiaux在X表示12月30日09:37（北京时间）额度重置开始陆续生效，预计当日10:00前传播完成，同时称这将是接下来一段时间内的最后一次。",
+          "why": "用户应根据自己的用量页面管理配额，不把短期节日福利当作固定每日重置，也不能据此确认某个账号或Dot额度已刷新。",
+          "sources": [
+            {
+              "name": "Tibo本人X",
+              "url": "https://x.com/thsottiaux/status/2138086935554113935"
+            },
+            {
+              "name": "Codex Reset Log原帖备份",
+              "url": "https://codex-reset.com.cn/en/announcements/auto-2138086935554113935"
+            }
+          ],
+          "sourceNote": "原帖北京时间12月30日09:37；账号实际到账未核实。",
+          "publishedAt": "2026-12-30T09:37:00+08:00",
+          "timeStatus": "confirmed",
+          "id": "2026-12-31-31"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2026-12-31-32",
+          "category": "未证实｜算力融资",
+          "title": "媒体称Oracle拟借Broadcom最高157亿美元购OpenAI定制芯片",
+          "what": "The Information援引知情人士称Oracle拟利用供应商授信采购OpenAI的Jalapeño推理芯片，或持有后租给OpenAI；Oracle 10-Q确实披露最高157亿美元供应商融资额度，利率5.5%，截至11月30日未提款，但未点名供应商或芯片。",
+          "why": "额度是已披露事实；资金用途、供应商、出租安排及实际提款仍待确认，不能写成已完成的157亿美元采购。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
+            },
+            {
+              "name": "Oracle SEC 10-Q",
+              "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+            }
+          ],
+          "sourceNote": "Reuters北京时间12月30日10:51:07。存疑为交易关联与用途。",
+          "publishedAt": "2026-12-30T10:51:07+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-31-33",
+          "category": "未证实｜模型安全",
+          "title": "媒体称Anthropic阻断与Google事件同期的攻击企图",
+          "what": "Reuters援引知情人士报道，Anthropic在Google遭入侵相近时段发现并阻断类似攻击企图，未发现源代码、客户或员工数据、模型或权重受损。",
+          "why": "未有独立可核实的公司披露，是否同一攻击者也不能确定；不能写成Anthropic发生已证实泄露。",
+          "sources": [
+            {
+              "name": "Reuters报道",
+              "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+            }
+          ],
+          "sourceNote": "Reuters报道北京时间12月31日02:34:03；事件事实存疑。",
+          "publishedAt": "2026-12-31T02:34:03+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-31-34",
+          "category": "存疑｜科研与开源",
+          "title": "匿名朗兰兹证明：独立机器检查增至6/8通过",
+          "what": "MIT数学家Andrew Sutherland更新匿名GitHub项目constantterm/gln检查结果：8项中6项形式验证通过、2项因检查器大小限制无结果、0项拒绝；项目包含129496个Lean文件、18164373行代码。",
+          "why": "通过的是作者自定义形式挑战，尚未确认与经典数学猜想表述等价；作者身份、是否使用AI及具体模型仍未知，不代表AI已经解决朗兰兹纲领。",
+          "sources": [
+            {
+              "name": "MIT独立核验页",
+              "url": "https://math.mit.edu/~drew/gln/"
+            },
+            {
+              "name": "匿名公开代码",
+              "url": "https://github.com/constantterm/gln"
+            }
+          ],
+          "sourceNote": "独立核验页北京时间12月30日23:40更新；新检查21:01通过。结论等价性、作者和AI参与存疑。",
+          "publishedAt": "2026-12-30T23:40:00+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2026-12-31-35",
+          "category": "未证实｜产品",
+          "title": "Android Authority发现Gemini Live前台应用控制线索",
+          "what": "媒体拆解Google Android应用17.88版，发现Gemini Live输入区域出现指针按钮及前台屏幕控制相关代码；测试时未能启动相关会话。",
+          "why": "如果正式上线可能支持边对话边控制当前应用；尚无Google官宣，具体支持应用、可用范围和发布时间均未确认。",
+          "sources": [
+            {
+              "name": "Android Authority原始拆解",
+              "url": "https://www.androidauthority.com/gemini-live-real-time-android-app-voice-control-3750849/"
+            }
+          ],
+          "sourceNote": "北京时间12月30日15:50（原报道12月30日02:50 ET），功能存疑。",
+          "publishedAt": "2026-12-30T15:50:00+08:00",
+          "timeStatus": "uncertain"
+        },
+        {
+          "category": "未证实｜芯片与并购",
+          "title": "媒体称Intel讨论投资数据中心CPU初创RosaicLabs",
+          "what": "The Information引述知情人士称Intel曾讨论投资RosaicLabs、并考虑提供技术支持，相关人士称未来可能发生收购。CEO Lip-Bu Tan上月谈及潜在的初创企业收购，但未公开点名；早在7月Reuters已报道该初创获部分Intel技术支持。",
+          "why": "数据中心CPU正随智能体计算需求受到关注；目前没有正式投资或收购公告，既有技术支持不等同于新交易已经签署。",
+          "sources": [
+            {
+              "name": "The Information原始报道",
+              "url": "https://www.theinformation.com/articles/intel-ceo-talks-startup-acquisition-help-cpu-slump"
+            },
+            {
+              "name": "Reuters 7月背景",
+              "url": "https://www.reuters.com/world/intel-providing-chip-technology-startup-led-by-co-investor-tan-rare-deal-2026-07-29/"
+            }
+          ],
+          "sourceNote": "The Information 12月30日报道；融资、收购及条件尚未核实，具体首发钟点未确认。",
+          "publishedAt": null,
+          "timeStatus": "uncertain",
+          "id": "2026-12-31-36"
+        }
+      ],
+      "images": [],
+      "note": "统计以北京时间为准，确认条目指有可追溯发布或报道的事实，厂商数据、预计业绩和人物判断均单独归因；存疑条目不计作确认新闻。专项核查NVIDIA新闻室、投资者关系与SEC披露，未发现窗口内新增CEO或董事会任免公告，既有调查不推断新结论。已核对OpenAI、Anthropic等公开发布，未将旧闻或无官宣产品上线视为新旗舰发布。"
     }
   ]
 }
