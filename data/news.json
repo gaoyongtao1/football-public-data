@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-31 08:02",
+  "updatedAt": "2027-01-01T08:06:21+08:00",
   "issues": [
     {
       "id": "2026-12-30",
@@ -16816,6 +16816,340 @@
       ],
       "images": [],
       "note": "统计以北京时间为准，确认条目指有可追溯发布或报道的事实，厂商数据、预计业绩和人物判断均单独归因；存疑条目不计作确认新闻。专项核查NVIDIA新闻室、投资者关系与SEC披露，未发现窗口内新增CEO或董事会任免公告，既有调查不推断新结论。已核对OpenAI、Anthropic等公开发布，未将旧闻或无官宣产品上线视为新旗舰发布。"
+    },
+    {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "title": "AI圈新闻早报｜2027年1月1日",
+      "summary": "今日最值得关注：中国人工智能法草案公开征求意见，River AI开放2.66T参数基座，Xcel Energy拟以4.4GW新增发电支撑长期算力需求；AI安全治理与智能体基础设施继续升温。",
+      "note": "统计依据为北京时间2026年12月31日00:00至2027年1月1日08:00已公开信息。与上期重合的消息仅收录实质新进展；厂商自报、计划、观点与独立验证分开，未证实内容不计入已确认新闻。主要芯片公司公告与监管披露已核查，未核实到NVIDIA本窗口新任免公告。",
+      "windowStart": "2026-12-31T00:00:00+08:00",
+      "windowEnd": "2027-01-01T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2027-01-01-01",
+          "category": "政策监管",
+          "title": "人工智能法草案公开征求意见，直至1月29日",
+          "what": "继12月28日首次提请审议后，12月31日公布草案全文，拟对通用性和行业性关键AI实施更高等级安全义务，并涉及生成合成物权属、智能体代理行为和重大事件应急措施。",
+          "why": "从原则到制度细目进入公开讨论，尚未通过或生效。",
+          "sources": [
+            {
+              "name": "NPC Observer",
+              "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
+            },
+            {
+              "name": "征求意见稿PDF",
+              "url": "https://npcobserver.com/wp-content/uploads/2026/12/Artificial-Intelligence-Law-Draft.pdf"
+            }
+          ],
+          "sourceNote": "12月31日公开；征求意见至2027年1月29日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-01-02",
+          "category": "开放模型",
+          "title": "River AI开放2.66T参数基座River-1-Base",
+          "what": "River AI披露4人约60天在2304张GB300上完成15.42万亿训练token；模型总参数2.66T、激活52.8B（非嵌入矩阵口径），原生100万上下文，完整权重约5.32TB。",
+          "why": "57.3% MFU与约750万美元GPU成本为厂商口径或估算，纯基座不是聊天模型；许可证允许商用但对衍生命名有要求。",
+          "sources": [
+            {
+              "name": "River AI",
+              "url": "https://river.ai/river-1-base"
+            },
+            {
+              "name": "Hugging Face提交",
+              "url": "https://huggingface.co/riverai-org/River-1-Base/commits/main"
+            }
+          ],
+          "sourceNote": "权重首发北京时间12月31日20:30，官网12月31日公告。",
+          "publishedAt": "2026-12-31T20:30:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-01-03",
+          "category": "算力能源",
+          "title": "Xcel Energy签20年供电协议，拟新增4.4GW",
+          "what": "Xcel Energy向监管方披露与未具名大型云商签订数据中心供电协议，计划新增自有发电3GW、购电1.4GW，新增资本投资约80亿美元。",
+          "why": "电力已成为扩建AI算力的核心约束之一；投资为计划，2027年拟申请审批，并非已供电或已实现收入。",
+          "sources": [
+            {
+              "name": "SEC 8-K",
+              "url": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/"
+            }
+          ],
+          "sourceNote": "Reuters北京时间12月31日19:36报道。",
+          "publishedAt": "2026-12-31T19:36:28+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-01-04",
+          "category": "公司战略",
+          "title": "腾讯年度全员信披露混元每日调用超过100万亿token",
+          "what": "媒体获得腾讯管理层年度信：混元Hy日调用达100T以上，称WorkBuddy表现领先，2027年将推进核心业务AI化并调整组织层级。",
+          "why": "数据为内部口径，未公开独立排名方法或财务审计；从单独模型转向全业务部署。",
+          "sources": [
+            {
+              "name": "证券时报",
+              "url": "https://egs.stcn.com/news/detail/2379580.html"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/232.htm"
+            }
+          ],
+          "sourceNote": "12月31日上午媒体报道。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-01-05",
+          "category": "安全治理",
+          "title": "Anthropic CEO确认本周攻击未遂，安全资源将增加",
+          "what": "Dario Amodei本人确认公司未受本周攻击所损，称已将部分能力研究人员转向安全，2027年优先加强安全工作，即使放缓模型开发。",
+          "why": "相较昨日匿名消息源，这是本人公开回应；具体攻击者、攻击过程和独立取证结论仍未公布。",
+          "sources": [
+            {
+              "name": "Dario Amodei 原帖",
+              "url": "https://x.com/DarioAmodei/status/2138418069097906601"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+            }
+          ],
+          "sourceNote": "延续话题；本人北京时间12月31日07:32发帖。",
+          "publishedAt": "2026-12-31T07:32:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-01-06",
+          "category": "行业应用",
+          "title": "FAA与Air Space Intelligence达成AI航线规划协议",
+          "what": "美国联邦航空管理局宣布获得相关技术优先访问及认股权，SMART系统辅助工作人员制定航线规划，不直接连接空管系统，人员保留决策。",
+          "why": "把AI引入航空流程同时保留人类安全责任；媒体所报潜在10%股权并非已完成投资。",
+          "sources": [
+            {
+              "name": "FAA",
+              "url": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/"
+            }
+          ],
+          "sourceNote": "Reuters北京时间1月1日03:17:42。",
+          "publishedAt": "2027-01-01T03:17:42+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-01-07",
+          "category": "开放模型",
+          "title": "中国电信Xing4.1-Flash模型权重与文档更新",
+          "what": "Xing4.1-Flash为285B总参数、17B激活的MoE模型，原生100万上下文；Apache 2.0，团队披露使用8192张昇腾910C和MindSpore训练。",
+          "why": "模型权重约572GB，适合服务器级部署，不是端侧模型；本次是Flash权重与文档增量，区别11月Preview。",
+          "sources": [
+            {
+              "name": "Hugging Face模型",
+              "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash"
+            },
+            {
+              "name": "提交记录",
+              "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash/commits/main"
+            }
+          ],
+          "sourceNote": "12月30日19:26最后一批权重；12月31日11:50文档及配置更新。",
+          "publishedAt": "2026-12-31T11:50:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-01-08",
+          "category": "智能体基础设施",
+          "title": "腾讯云预览Cube Sandbox 1.0",
+          "what": "腾讯云宣布预览即将正式推出的开源智能体沙箱，基于轻量虚拟机提供隔离、任务状态保留和突发并发支持；底层技术生产环境调用约100亿次为厂商口径。",
+          "why": "长程代理需要可恢复、隔离的执行环境；预览不等于1.0正式普遍开放。",
+          "sources": [
+            {
+              "name": "腾讯云公告",
+              "url": "https://www.prnewswire.com/news-releases/tencent-cloud-previews-cube-sandbox-1-0--an-open-source-sandbox-platform-for-ai-agents-at-scale-302975794.html"
+            },
+            {
+              "name": "Cube Sandbox",
+              "url": "https://cubesandbox.com/"
+            }
+          ],
+          "sourceNote": "北京时间12月31日13:00。",
+          "publishedAt": "2026-12-31T13:00:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-01-09",
+          "category": "产品调整",
+          "title": "百度文心智能体平台按公告停运",
+          "what": "官方公告明确自12月31日0点终止旧平台服务，原创建的智能体、插件、工作流和知识库等将无法继续访问；公司此前称能力已整合至百度一镜。",
+          "why": "是旧平台关停而非文心大模型整体下线，也不代表存量资产自动迁移。",
+          "sources": [
+            {
+              "name": "百度开发者社区停服公告",
+              "url": "https://agents.baidu.com/community/list.html?categoryId=3"
+            },
+            {
+              "name": "澎湃新闻",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34713420"
+            }
+          ],
+          "sourceNote": "本期为先前已预告的实际停服节点，不是首次宣布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-01-10",
+          "category": "资本融资",
+          "title": "流形空间Manifold AI宣布完成逾3亿元A1轮",
+          "what": "公司披露新增三家北京相关基金，计划2027年一季度发布两个物理智能模型，参数分别逾1000亿、300亿，计划首日适配国产芯片。",
+          "why": "融资完成与模型未来发布要区分；仍待权重、性能与落地验证。",
+          "sources": [
+            {
+              "name": "中国证券报",
+              "url": "https://www.cs.com.cn/ssgs/01/2026/12/31/detail_2026123110063455.html"
+            }
+          ],
+          "sourceNote": "北京时间12月31日10:06报道。",
+          "publishedAt": "2026-12-31T10:06:34+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-01-11",
+          "category": "算力部署",
+          "title": "Hyperscale Data称密歇根园区首批B300服务器已安装",
+          "what": "公司称一名现有专业云客户完成第一批NVIDIA B300服务器安装，未披露首批数量。该客户与此前披露的20MW、20年12亿美元协议客户不同。",
+          "why": "从合同到设备安装出现实质进展，但不是全园区正式投产。",
+          "sources": [
+            {
+              "name": "公司公告",
+              "url": "https://www.prnewswire.com/news-releases/hyperscale-datas-alliance-cloud-services-announces-existing-neocloud-customer-has-completed-first-installation-of-nvidia-b300-servers-at-michigan-data-center-302976784.html"
+            }
+          ],
+          "sourceNote": "北京时间12月31日19:45。",
+          "publishedAt": "2026-12-31T19:45:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-01-12",
+          "category": "网络安全",
+          "title": "弗吉尼亚州因持续网络攻击宣布紧急状态",
+          "what": "州长Spanberger宣布启动州国民警卫队网络响应支持，认为AI提高攻击速度和规模；未公布攻击者身份或完整损害范围。",
+          "why": "公共服务面临的新型网络风险推动应急响应升级，不能据此断言所有攻击由AI实施。",
+          "sources": [
+            {
+              "name": "州政府公告",
+              "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131771-en.html"
+            },
+            {
+              "name": "Washington Post",
+              "url": "https://www.washingtonpost.com/dc-md-va/2026/12/31/virginia-declares-state-emergency-deploys-national-guard-over-cyberattacks/"
+            }
+          ],
+          "sourceNote": "媒体北京时间1月1日01:47:03。",
+          "publishedAt": "2027-01-01T01:47:03+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-01-13",
+          "category": "开源工具",
+          "title": "Microsoft发布AI风险评估框架PyRIT 1.3.0",
+          "what": "新版增加启动前配置检查、测试异常隔离、政策转测试和代理接入等能力，并新增Claude适配。",
+          "why": "扩展授权安全评测的可重复性，不代表模型已通过安全认证。",
+          "sources": [
+            {
+              "name": "GitHub发布页",
+              "url": "https://github.com/microsoft/PyRIT/releases/tag/v1.3.0"
+            }
+          ],
+          "sourceNote": "12月31日发布。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "category": "模型更新",
+          "title": "Qwen-Audio-4官方补充TTS覆盖138种语言",
+          "what": "在12月30日三款语音API上线后，千问官方账号进一步确认ASR覆盖153种语言、TTS覆盖138种语言，面向全球可用。",
+          "why": "这是语音系列上线后的新规格披露，而非重复发布；覆盖语种不等于每种语言都有同等效果。",
+          "sources": [
+            {
+              "name": "Alibaba Qwen官方账号",
+              "url": "https://x.com/Alibaba_Qwen/status/2138470285439598687"
+            }
+          ],
+          "sourceNote": "北京时间12月31日11:00。",
+          "publishedAt": "2026-12-31T11:00:00+08:00",
+          "timeStatus": "confirmed",
+          "id": "2027-01-01-14"
+        },
+        {
+          "category": "评测与应用",
+          "title": "Pangram短文本检测结果引发争议，CEO回应",
+          "what": "The Decoder报道公开测试显示，仅改动极少文字即可使Pangram对同一内容的判定从100% AI变为100%人类；CEO Max Spero表示正在改进训练数据与短文本检测。",
+          "why": "单个案例不能衡量整体准确率，也不能据此判定作者身份；学术与法律等高风险场景不能只凭检测分数。",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/"
+            }
+          ],
+          "sourceNote": "12月31日媒体报道，公开案例与公司回应。",
+          "publishedAt": null,
+          "timeStatus": "confirmed",
+          "id": "2027-01-01-15"
+        },
+        {
+          "id": "2027-01-01-16",
+          "category": "AI人物发言",
+          "title": "马斯克称下一代命名Grok 5，少量用户参与测试",
+          "what": "Elon Musk在本人账号称下一代Grok 5已经向少数用户开放beta，内部部分工程基准优于若干公开前沿模型。",
+          "why": "本期新增命名及测试范围信息，与此前Grok内部测试线索有别；未公布独立测试数据或全面上线时间。",
+          "sources": [
+            {
+              "name": "Elon Musk原帖",
+              "url": "https://x.com/elonmusk/status/2138440381725319215"
+            },
+            {
+              "name": "原帖档案",
+              "url": "https://elonmuskarchive.org/posts/2138440381725319215"
+            }
+          ],
+          "sourceNote": "北京时间12月31日09:01发言；属本人说法。",
+          "publishedAt": "2026-12-31T09:01:00+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2027-01-01-17",
+          "category": "热门消息｜未证实",
+          "title": "韩国媒体称NVIDIA拟投资三星电机FC-BGA基板9万亿韩元",
+          "what": "《韩国经济日报》12月31日报道可能约68亿美元，分配世宗和釜山产能、预期1月签约及2029投产。",
+          "why": "10月双方已确认共同投资扩产与供货协议，但此次金额、融资形式、签约及投产日期没有正式确认。",
+          "sources": [
+            {
+              "name": "韩国经济日报",
+              "url": "https://www.hankyung.com/article/202612313542i"
+            },
+            {
+              "name": "三星电机10月公告",
+              "url": "https://www.samsungsem.co.kr/global/newsroom/news/view.do?id=10614"
+            }
+          ],
+          "sourceNote": "存疑为金额及最新协议；12月31日报道，不能计作已成交。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": []
     }
   ]
 }
