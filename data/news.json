@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2027-01-01T08:06:21+08:00",
+  "updatedAt": "2027-01-02T08:08:38.050+08:00",
   "issues": [
     {
       "id": "2026-12-30",
@@ -17145,6 +17145,412 @@
             }
           ],
           "sourceNote": "存疑为金额及最新协议；12月31日报道，不能计作已成交。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        }
+      ],
+      "images": []
+    },
+    {
+      "id": "2027-01-02",
+      "date": "2027-01-02",
+      "title": "每日AI圈新闻早报｜2027年1月2日",
+      "summary": "今日最值得关注：Grok 5正式进入Beta，前沿模型竞争延伸至复杂工程；OpenAI与Anthropic接连回应数据收集问题，隐私治理同样成为行业焦点。",
+      "note": "编读说明：本期以北京时间1月1日00:00至1月2日08:00为统计窗口，发布、媒体报道及实际生效时间分别说明。NVIDIA及主要模型、算力企业新闻室、投资者关系和监管披露专项扫查，未核实新的CEO离任/继任、董事会重大变动或正式调查公告；美国S.6088成法状态未获正式确认。节日期间新闻较少，旧闻不重复；厂商自测、演示及人物观点不等于独立验证。",
+      "windowStart": "2027-01-01T00:00:00+08:00",
+      "windowEnd": "2027-01-02T08:00:00+08:00",
+      "items": [
+        {
+          "id": "2027-01-02-01",
+          "category": "大模型",
+          "title": "Grok 5正式进入Beta，官方上下文576K、API测试期半价",
+          "what": "SpaceX Super Intelligence公布Grok 5：公司称1.8T参数循环架构、以100T词元在22万块NVIDIA GPU上训练11天；官方文档上下文576K、默认最大输出128K。标准每百万输入/缓存/输出词元2/0.20/6美元，长提示词达到256K费率翻倍；Beta需申请且API半价。",
+          "why": "独立Artificial Analysis报告上下文500K，与官方576K口径不同；综合60分、AA-Briefcase为1822 Elo，high与max同为60分但前者测试任务成本低57%，不等于所有任务领先。",
+          "sources": [
+            {
+              "name": "SpaceXSI官网",
+              "url": "https://spacexsi.com/news/grok-5"
+            },
+            {
+              "name": "Artificial Analysis",
+              "url": "https://artificialanalysis.ai/articles/grok-5"
+            },
+            {
+              "name": "SpaceXSI官方X",
+              "url": "https://x.com/SpaceXSI/status/2138737888007487986"
+            },
+            {
+              "name": "Grok官方模型文档",
+              "url": "https://docs.grok.com/developers/models/grok-5-beta"
+            }
+          ],
+          "sourceNote": "北京时间1月1日04:43官方账号宣布；官网标当地12月31日。",
+          "publishedAt": "2027-01-01T04:43:42+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-02",
+          "category": "隐私安全",
+          "title": "Anthropic承认误向反欺诈供应商发送Claude标题",
+          "what": "Anthropic披露2024年6月至2026年12月间Claude网页和桌面端的聊天、项目、制品标题被误发给Sift，部分标题可能包含原始提示词；部分曾授权位置的移动端用户也可能受影响。公司称未共享完整对话或API请求响应。",
+          "why": "公司正在修复、要求供应商删除相关数据；CTO Rahul Patil承诺审查供应商和数据收集实践。这提醒企业区分训练许可与第三方数据处理。",
+          "sources": [
+            {
+              "name": "Anthropic帮助中心",
+              "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+            },
+            {
+              "name": "Reuters/The Star",
+              "url": "https://www.thestar.com.my/tech/tech-news/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude"
+            }
+          ],
+          "sourceNote": "1月1日11:19，Reuters由The Star转载；删除尚未确认完成。",
+          "publishedAt": "2027-01-01T11:19:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-03",
+          "category": "科研",
+          "title": "OpenAI公开四族数学研究稿，覆盖NS方程与数论",
+          "what": "OpenAI数学仓库新增3D无外力Navier–Stokes有限时爆破、牛顿N体运动、真空时空宇宙监督、算术张量曲线四族研究稿件，含声称广义黎曼及Langlands相关结果，并为部分结果提供Lean形式化材料。",
+          "why": "这是值得关注的机器辅助数学研究输出，形式化覆盖、假设和完整证明仍需专家独立核查；不能将内部稿件当成已获数学界确认的千禧难题解答。",
+          "sources": [
+            {
+              "name": "OpenAI/math研究历史",
+              "url": "https://github.com/openai/math/blob/main/history.md"
+            },
+            {
+              "name": "合并请求#12",
+              "url": "https://github.com/openai/math/pull/12"
+            }
+          ],
+          "sourceNote": "12月31日仓库历史注明新增，合并发生在北京时间1月1日早间。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-04",
+          "category": "算力",
+          "title": "美国FCC附条件批准Starcloud最多8.8万颗算力卫星",
+          "what": "FCC批准Starcloud低轨轨道数据中心星座，要求2033年12月30日前开始部署和运行、2040年12月30日前完成部署。公司此前曾用单颗卫星的H100进行AI实验。",
+          "why": "轨道算力进入监管许可阶段，但8.8万颗为授权上限，不等于已部署；散热、发射成本与轨道交通均有现实约束。",
+          "sources": [
+            {
+              "name": "FCC决定文件",
+              "url": "https://docs.fcc.gov/public/attachments/DA-26-1400A1.pdf"
+            },
+            {
+              "name": "GeekWire",
+              "url": "https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/"
+            }
+          ],
+          "sourceNote": "GeekWire当地12月31日11:45（太平洋时间），即北京时间1月1日03:45。",
+          "publishedAt": "2027-01-01T03:45:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-05",
+          "category": "隐私安全",
+          "title": "Codex Desktop关闭分析仍误传代码差分，OpenAI启动删除",
+          "what": "开发者在隔离环境用合成无效凭据测试发现，关闭analytics仍可能上传本地Git差分；Codex负责人Thibault Sottiaux承认6月引入错误、称功能已停用、服务器拦截后续事件，数据未用于训练。",
+          "why": "其1月1日下午更新称批量删除已开始，预计约5天完成；真实凭据受影响规模与删除完成状态未独立确认。不要把关闭分析或训练选项视为所有数据流都已隔绝。",
+          "sources": [
+            {
+              "name": "GitHub原始问题#71902",
+              "url": "https://github.com/openai/codex/issues/71902"
+            },
+            {
+              "name": "Tibo首回应",
+              "url": "https://x.com/thsottiaux/status/2138705110570336332"
+            },
+            {
+              "name": "Tibo删除进度",
+              "url": "https://x.com/thsottiaux/status/2138880492208574536"
+            }
+          ],
+          "sourceNote": "北京时间1月1日02:33首回应、14:10更新，删除时限为估计。",
+          "publishedAt": "2027-01-01T02:33:28+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-06",
+          "category": "政策",
+          "title": "纽约与伊利诺伊前沿AI安全规则进入生效期",
+          "what": "纽约RAISE Act与伊利诺伊AI Safety Measures Act自当地1月1日起施行，前者要求适用前沿开发者在72小时内报告严重安全事件，并公开模型透明度报告；大型开发者还有安全框架与注册要求，伊州另设2028年起的第三方审计要求。",
+          "why": "美国州级AI监管从立法走向执行，开展前沿模型业务需按州、适用规模及条款安排合规，不是全国统一禁令。",
+          "sources": [
+            {
+              "name": "纽约州参议院法文",
+              "url": "https://www.nysenate.gov/legislation/bills/2025/S8828"
+            },
+            {
+              "name": "伊利诺伊州法文",
+              "url": "https://www.ilga.gov/documents/legislation/PublicActs/104/104-0538.htm"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/"
+            }
+          ],
+          "sourceNote": "法定生效日为当地1月1日；Reuters当日19:10左右北京时报道。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-07",
+          "category": "机器人",
+          "title": "Tesla公开Optimus Gen3实机演示",
+          "what": "Tesla发布第三代Optimus实机演示视频，展示足球、双机器人协同搬沙发及货物拣选；官方称借助本体摄像头与AI自主执行，无人工遥控。",
+          "why": "展示能力覆盖运动、协作和操作任务，但自主性由公司自述，演示不等于通用工况可靠性或量产交付。",
+          "sources": [
+            {
+              "name": "Tesla官方视频",
+              "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg"
+            }
+          ],
+          "sourceNote": "官方视频当地12月31日公布；北京时间1月1日03:05左右媒体报道。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-08",
+          "category": "国内政策",
+          "title": "广州AI发展条例正式施行",
+          "what": "《广州市人工智能发展促进条例》1月1日起施行，共22条，涉及算力、数据、产业场景、首试首用及分类分级监管，明确生成内容标识、安全干预和责任追溯等规则。",
+          "why": "广州形成地方产业促进与治理结合的制度安排，企业应用侧须同时考虑场景创新与安全责任；条例此前已经通过，本期变化是正式生效。",
+          "sources": [
+            {
+              "name": "广州市人大常委会公告",
+              "url": "https://www.rd.gz.cn/zyfb/cwhgg/content/post_271551.html"
+            },
+            {
+              "name": "广州市政府",
+              "url": "https://www.gz.gov.cn/szgzkfgx/zdgz/content/post_11167771.html"
+            }
+          ],
+          "sourceNote": "法定施行日1月1日；2026年10月23日通过、11月27日批准。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-09",
+          "category": "开放权重",
+          "title": "Arcee发布Neo系列两个基础模型",
+          "what": "Arcee公开Neo-Flash-Base（426B MoE，单遍激活7.04B，循环层重复计算后每词元共13.19B权重激活）和Neo-Lite-Base（206B/4.07B激活），均原生512K上下文，自报分别训练18T、65T词元。",
+          "why": "循环架构尝试以较少活跃参数换取计算深度；当前是纯预训练基座，未指令微调或聊天优化，OpenMDW1.1许可需单独阅读。",
+          "sources": [
+            {
+              "name": "Neo-Flash官方模型卡",
+              "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base"
+            },
+            {
+              "name": "提交记录",
+              "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base/commits/main"
+            },
+            {
+              "name": "Neo-Lite官方模型卡",
+              "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base"
+            }
+          ],
+          "sourceNote": "北京时间1月2日00:48，Neo-Flash权重仓提交。",
+          "publishedAt": "2027-01-02T00:48:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-10",
+          "category": "开源算力",
+          "title": "是石科技开放Meta-Infer长上下文推理引擎",
+          "what": "是石科技公开面向生产环境PCIe GPU的Meta-Infer，采用Apache 2.0许可，含550余项补丁；官方四模型匹配并发自测中，输出吞吐达到SGLang v1.0.1的1.66至2.79倍，P99每输出词元延迟降低23.2%至89.6%。",
+          "why": "低比特通信与KV缓存优化有望提升长上下文推理效率；比较仅限所列模型与硬件配置，并非所有部署近十倍增益。",
+          "sources": [
+            {
+              "name": "Meta-Infer GitHub",
+              "url": "https://github.com/Meta-Stone-AI/Meta-Infer"
+            },
+            {
+              "name": "量子位",
+              "url": "https://www.qbitai.com/2027/01/520603.html"
+            }
+          ],
+          "sourceNote": "量子位1月1日16:22报道，代码已公开；首个仓提交时刻未确认。",
+          "publishedAt": "2027-01-01T16:22:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-11",
+          "category": "API服务",
+          "title": "阿里云百炼指定旧版Kimi及MiniMax接口到期下线",
+          "what": "官方退役表规定1月1日下线指定Moonshot提供的K2.6、K2.7-code/highspeed、K2.8-preview，以及指定MiniMax M2.7、M2.5、M2.1等接口，推荐迁移至Kimi K3.2或M4。",
+          "why": "使用列明模型ID的应用应检查路由和兼容性；仅限百炼表所列provider/model ID，不能推断原厂或其他渠道均已退役。",
+          "sources": [
+            {
+              "name": "阿里云Model Studio退役表",
+              "url": "https://help.aliyun.com/en/model-studio/model-depreciation"
+            }
+          ],
+          "sourceNote": "官方提前公告，本期是1月1日到期日。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-12",
+          "category": "科研模型",
+          "title": "Apodex Flash 1.0开始提供科研API",
+          "what": "Apodex官方1月1日宣布支持地区的API接入，200B MoE、约7B激活，面向数学、科学证据、代码与工具调用，每百万输入/缓存/输出词元0.15/0.003/0.60美元。",
+          "why": "其发布前评估中AA为31分、FrontierPhysics为4%，仍有明显提升空间；完整技术报告预计1月发布，不能当独立终评。",
+          "sources": [
+            {
+              "name": "Apodex Flash",
+              "url": "https://www.apodex.com/flash"
+            },
+            {
+              "name": "API模型文档",
+              "url": "https://platform.apodex.ai/docs/models"
+            }
+          ],
+          "sourceNote": "官网1月1日标注开放API。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-13",
+          "category": "国内政策",
+          "title": "海南算力券政策正式生效",
+          "what": "海南算力券支持符合条件的实际结算智能算力费用20%，单家每年最高200万元，单次费用不低于1万元，通用算力及存储网络等费用不计入。",
+          "why": "中小企业研发及落地的采购成本可获有限补助，仍需符合申请条件，不是所有AI使用费用都自动减免。",
+          "sources": [
+            {
+              "name": "中国新闻网",
+              "url": "https://www.chinanews.com/gn/2027/01-01/10758480.shtml"
+            }
+          ],
+          "sourceNote": "中新网1月1日15:59报道政策生效。",
+          "publishedAt": "2027-01-01T15:59:00+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-14",
+          "category": "网络安全",
+          "title": "意大利公用事业A2A确认AI辅助攻击导致客户资料失窃",
+          "what": "A2A于1月1日确认近期网络攻击造成部分客户资料被盗、在线服务中断；攻击发生于12月24日，受影响客户将获通知。",
+          "why": "公共基础设施面临AI辅助网络攻击新风险；具体AI角色、受影响人数暂未披露，不能外推出全面失控。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/italian-utility-a2a-says-customer-data-stolen-ai-assisted-cyberattack-2027-01-01/"
+            }
+          ],
+          "sourceNote": "Reuters北京时间1月1日晚报道，新增的是数据失窃确认。",
+          "publishedAt": null,
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-15",
+          "category": "AI产品",
+          "title": "Codex负责人宣布新年全量使用额度重置",
+          "what": "Thibault Sottiaux于北京时间1月1日09:10在X宣布一次全量使用额度重置，给新年开发任务提供更多可用额度。",
+          "why": "未明确覆盖套餐和账号范围，实际到账以应用中显示为准；这不是长期提高限额或新订阅承诺。",
+          "sources": [
+            {
+              "name": "Tibo原帖",
+              "url": "https://x.com/thsottiaux/status/2138805081932001443"
+            }
+          ],
+          "sourceNote": "本人X原帖。",
+          "publishedAt": "2027-01-01T09:10:43+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-16",
+          "category": "AI人物发言",
+          "title": "Yann LeCun详述离开Meta原因，继续推进世界模型",
+          "what": "Meta前首席AI科学家Yann LeCun发长文称，离职并非不愿向年轻上司汇报，而与FAIR资源向语言模型倾斜、机器人研究组织变化、论文与开源限制等有关；其AMI Labs将推进JEPA与世界模型。",
+          "why": "这是本人对离职和研发路线的说明，不等同于Meta确认全部细节。世界模型与传统LLM路线的竞争将继续受到关注。",
+          "sources": [
+            {
+              "name": "Yann LeCun原帖",
+              "url": "https://x.com/ylecun/status/2139008066280399215"
+            }
+          ],
+          "sourceNote": "LeCun本人X于北京时间1月1日22:37发文。",
+          "publishedAt": "2027-01-01T22:37:18+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-17",
+          "category": "AI人物发言",
+          "title": "Musk称Grok 5未刻意削弱AI研发能力",
+          "what": "Elon Musk于1月1日表示Grok 5未针对AI与超级智能研究工作削弱能力，并援引FrontierRSI基准排名；该模型当日已进入Beta。",
+          "why": "这是负责人对能力设计的主张，不能据此推断允许所有用途，尤其不等同于对企业协议中训练其他模型等限制的取消。",
+          "sources": [
+            {
+              "name": "Elon Musk原帖",
+              "url": "https://x.com/elonmusk/status/2138751939575746665"
+            },
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1"
+            }
+          ],
+          "sourceNote": "Musk本人X；Business Insider补充企业协议背景。",
+          "publishedAt": "2027-01-01T05:39:33+08:00",
+          "timeStatus": "confirmed"
+        },
+        {
+          "id": "2027-01-02-18",
+          "category": "AI人物发言",
+          "title": "美国候任众议院议长Jeffries主张暂停先进AI开发",
+          "what": "Hakeem Jeffries接受Financial Times采访，主张在能够保障安全之前暂停先进AI模型开发，并关注AI投资泡沫风险。",
+          "why": "这是政治人物的监管倡议，体现美国AI安全政策争论，不是已通过法律、行政令或实际暂停。",
+          "sources": [
+            {
+              "name": "Financial Times原采访",
+              "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/"
+            }
+          ],
+          "sourceNote": "Reuters北京时间1月2日02:34报道采访。",
+          "publishedAt": "2027-01-02T02:34:45+08:00",
+          "timeStatus": "confirmed"
+        }
+      ],
+      "uncertainItems": [
+        {
+          "id": "2027-01-02-19",
+          "category": "机器人｜未证实",
+          "title": "章鱼动力北京中试产线据报开工",
+          "what": "界面新闻1月1日援引消息人士称，章鱼动力北京海淀中试产线近期开工，设计月产数百台，计划6月形成规模化能力、全年2万台产能。",
+          "why": "开工日期、规划产能与实际投产尚待公司或项目公告确认，不能用目标替代实际产能。",
+          "sources": [
+            {
+              "name": "界面新闻",
+              "url": "https://www.jiemian.com/article/15513247.html"
+            }
+          ],
+          "sourceNote": "事实及时间待核实；1月1日界面独家报道。",
+          "publishedAt": null,
+          "timeStatus": "uncertain"
+        },
+        {
+          "id": "2027-01-02-20",
+          "category": "大模型｜待确认",
+          "title": "MiniMax M4权重仍处于开放倒计时",
+          "what": "ModelScope页面出现开放权重倒计时指向北京时间1月5日00:00；截稿尚未确认实际权重文件可下载。",
+          "why": "这是计划，不能视为已经开放；最终许可、模型文件与正式发布时刻仍待核实。",
+          "sources": [
+            {
+              "name": "ModelScope模型页面",
+              "url": "https://modelscope.cn/models/MiniMax/MiniMax-M4"
+            }
+          ],
+          "sourceNote": "截稿时权重未确认发布；倒计时可变化。",
           "publishedAt": null,
           "timeStatus": "uncertain"
         }
